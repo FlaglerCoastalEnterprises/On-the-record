@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "publisher": "Flagler Coastal Enterprises LLC",
  "policy": "Official records come first. News reports are used as leads and are confirmed against the official record before On The Record publishes. Every item names its source.",
  "tiers": {
@@ -25,7 +25,7 @@
    "tier_label": "Official record",
    "covers": "County services, news releases, budgets",
    "watch": "News releases, budget documents",
-   "verified": "2026-11-27"
+   "verified": "2026-11-29"
   },
   {
    "name": "Flagler County Emergency Management",
@@ -36,7 +36,7 @@
    "tier_label": "Official record",
    "covers": "Emergency orders, storm and flood response, damage reporting",
    "watch": "Emergency notices, local declarations, road closures, damage assessment",
-   "verified": "2026-11-27"
+   "verified": "2026-11-29"
   },
   {
    "name": "Flagler County Commission agendas and minutes",
@@ -80,7 +80,7 @@
    "tier_label": "Official record",
    "covers": "Elections, candidates, results, voter data",
    "watch": "Qualifying, results, election dates",
-   "verified": "2026-11-26"
+   "verified": "2026-11-29"
   },
   {
    "name": "Flagler County Property Appraiser",
@@ -146,7 +146,7 @@
    "tier_label": "Official record",
    "covers": "City news, projects, budget",
    "watch": "News releases, project updates",
-   "verified": "2026-11-27"
+   "verified": "2026-11-29"
   },
   {
    "name": "City of Bunnell agendas and minutes",
@@ -168,7 +168,7 @@
    "tier_label": "Official record",
    "covers": "City news and services",
    "watch": "News, notices",
-   "verified": "2026-11-28"
+   "verified": "2026-11-29"
   },
   {
    "name": "Flagler Beach meeting portal",
@@ -223,7 +223,7 @@
    "tier_label": "Established newsroom",
    "covers": "Daily local news across the county",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-11-27"
+   "verified": "2026-11-29"
   },
   {
    "name": "Palm Coast Observer",
@@ -234,7 +234,7 @@
    "tier_label": "Established newsroom",
    "covers": "Weekly local news for Palm Coast and Flagler",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-11-26"
+   "verified": "2026-11-29"
   },
   {
    "name": "Daytona Beach News-Journal",
@@ -333,7 +333,7 @@
    "tier_label": "Official record",
    "covers": "State road projects, lane closures in Flagler and Volusia",
    "watch": "New projects, closures, hearings",
-   "verified": "2026-11-28"
+   "verified": "2026-11-29"
   },
   {
    "name": "FDOT District 5 public meeting notices",
@@ -410,7 +410,7 @@
    "tier_label": "Established newsroom",
    "covers": "Nonprofit Jacksonville-area news",
    "watch": "Regional leads",
-   "verified": "2026-11-26"
+   "verified": "2026-11-29"
   },
   {
    "name": "WJCT News",
@@ -476,7 +476,29 @@
    "tier_label": "Established newsroom",
    "covers": "Central Florida news, including Flagler and Volusia counties",
    "watch": "Flagler County, weather and emergency coverage",
-   "verified": "2026-11-27"
+   "verified": "2026-11-29"
+  },
+  {
+   "name": "Spectrum News 13",
+   "url": "https://mynews13.com",
+   "region": "region",
+   "area": "Central Florida",
+   "tier": 3,
+   "tier_label": "Established newsroom",
+   "covers": "Central Florida local news, including Flagler and Volusia",
+   "watch": "Flagler County government and development stories",
+   "verified": "2026-11-29"
+  },
+  {
+   "name": "Action News Jax (WJAX/WFOX)",
+   "url": "https://www.actionnewsjax.com",
+   "region": "region",
+   "area": "Northeast Florida",
+   "tier": 3,
+   "tier_label": "Established newsroom",
+   "covers": "Jacksonville-area TV news, Northeast Florida and state laws",
+   "watch": "State law changes and Northeast Florida stories with a Flagler link",
+   "verified": "2026-11-29"
   },
   {
    "name": "City of Jacksonville",
@@ -597,7 +619,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for South Florida",
    "watch": "State leads",
-   "verified": "2026-11-26"
+   "verified": "2026-11-29"
   },
   {
    "name": "Executive Office of the Governor",
