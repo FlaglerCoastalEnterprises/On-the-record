@@ -799,5 +799,22 @@
   "slug": "flagler-county-fire-rescue",
   "meets": "<p class=\"m-who\">No public board meets here</p><p>Flagler County Fire Rescue — county department with 13 stations across 571 square miles. Decisions and the Dec 7 assessment hearing are before the County Commission — see the Government Services Building card.</p>",
   "shareLine": "Flagler County Fire Rescue: Dec 7, 9:30 a.m. hearing on using the tax bill for fire-rescue assessments (from Oct 1, 2027); the department passed its 2026 state EMS inspection in full."
+ },
+ {
+  "id": 47,
+  "icon": "🌉",
+  "name": "U.S. 1 Bridges over Pellicer Creek",
+  "short": "Bridge replacement · Flagler–St. Johns line",
+  "devStatus": "Under construction",
+  "address": "U.S. 1 at Pellicer Creek, Palm Coast",
+  "type": "Road Project · FDOT",
+  "lat": 29.6555,
+  "lng": -81.2875,
+  "cats": [
+   "development"
+  ],
+  "mapsQ": "U.S. 1 Pellicer Creek Bridge Palm Coast FL",
+  "slug": "us-1-pellicer-creek-bridge",
+  "shareLine": "FDOT is replacing both U.S. 1 bridges over Pellicer Creek at the Flagler–St. Johns line — northbound traffic is on the southbound bridge, with completion expected in fall 2027."
  }
 ]

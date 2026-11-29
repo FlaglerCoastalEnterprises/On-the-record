@@ -1101,6 +1101,35 @@
      "t": "Free county CPR class (next: Dec 19)"
     }
    ]
+  },
+  {
+   "facilityId": 47,
+   "active": true,
+   "badge": "UNDER CONSTRUCTION",
+   "headline": "U.S. 1 bridges over Pellicer Creek are being replaced — northbound traffic rides the southbound bridge until fall 2027.",
+   "bullets": [
+    "FDOT is replacing both U.S. 1 bridges over Pellicer Creek at the Flagler–St. Johns County line (project 447118-1, $12.6 million). Work started in spring 2026 and is expected to finish in fall 2027. (Official record: <a href=\"https://www.cflroads.com/project/447118-1\" target=\"_blank\" rel=\"noopener\">FDOT project page</a>)",
+    "The northbound bridge is closed while the new northbound bridge is built: all northbound traffic is shifted onto the southbound bridge. Once the new northbound bridge is done and the old bridge demolished, all traffic moves onto it so crews can replace the southbound bridge. (Official record: <a href=\"https://www.cflroads.com/project/447118-1\" target=\"_blank\" rel=\"noopener\">FDOT project page</a>)",
+    "During the traffic shift the outside shoulders are narrowed to 1 foot, and the median opening between Pellicer Creek Campground and Shantytown Village is closed. Boat access on the creek is maintained. (Official record: <a href=\"https://www.cflroads.com/project/447118-1\" target=\"_blank\" rel=\"noopener\">FDOT project page</a>)",
+    "The new bridges keep similar clearance with wider openings, plus rebuilt approaches, drainage work and wider shoulders for bicycles — 5-foot paved outside shoulders on the roadway and 10-foot shoulders on the bridges. (Official record: <a href=\"https://www.cflroads.com/project/447118-1\" target=\"_blank\" rel=\"noopener\">FDOT project page</a>)",
+    "The City of Palm Coast shared FDOT's plan on May 22, 2026: a 45 mph work-zone speed limit, six construction phases, and completion expected in fall 2027. The city notes the project is outside city limits but affects daily travel between Palm Coast and St. Augustine. (Official record: <a href=\"https://www.palmcoast.gov/newsroom/home/details/traffic-pellicer-creek\" target=\"_blank\" rel=\"noopener\">City of Palm Coast</a>, May 22, 2026)",
+    "This is the only Flagler traffic impact on FDOT's current lane-closure list, which gives no specific December dates. (Official record: <a href=\"https://www.cflroads.com/laneclosures/County/Flagler\" target=\"_blank\" rel=\"noopener\">FDOT lane closures — Flagler County</a>)"
+   ],
+   "next": "Expected completion fall 2027 — northbound traffic stays on the southbound bridge until the new northbound bridge is built.",
+   "timeline": [
+    {
+     "d": "Spring 2026",
+     "t": "Construction starts — FDOT begins replacing both U.S. 1 bridges over Pellicer Creek"
+    },
+    {
+     "d": "May 22, 2026",
+     "t": "City of Palm Coast shares FDOT traffic plan; 45 mph work-zone speed limit"
+    },
+    {
+     "d": "Fall 2027",
+     "t": "Expected completion"
+    }
+   ]
   }
  ]
 }
