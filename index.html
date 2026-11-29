@@ -4109,5 +4109,41 @@ document.addEventListener("keydown",function(e){
 .btn-hero,.btn-hero-ghost,.btn,.btn-follow-topic,.nav-toggle{border-radius:0}
 .map-preview{background:var(--navy);border-radius:0;box-shadow:none}
 </style>
+<style id="ux-2026-11-29">
+/* UX refinement pass 2026-11-29 (Jetmir's approved list, in his order).
+   #7 One label system: every section eyebrow/label shares one treatment. */
+.eyebrow,.section-label{font-size:11px;letter-spacing:.14em;font-weight:700;text-transform:uppercase}
+/* #6 Key dates as scan lines: flat rows, fixed date block, hairline dividers —
+   same pattern as the home combined calendar, which is aligned to match. */
+.key-dates{grid-template-columns:1fr;gap:0;margin-top:6px}
+.key-date-card{background:transparent;border:none;border-top:1px solid var(--line);border-radius:0;padding:13px 0;display:flex;align-items:baseline;gap:14px}
+.kd-date{flex:0 0 128px;font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--navy)}
+.key-date-card h4{flex:1;margin:0;font-size:15.5px;line-height:1.4}
+.key-date-card .follow-btn{margin-top:0;border-radius:0;flex-shrink:0}
+.calendar-list{gap:0;margin-top:6px}
+.calendar-row{background:transparent;border:none;border-top:1px solid var(--line);border-radius:0;padding:12px 0}
+.c-date{min-width:128px}
+/* #12 Selected states: per-tab gold segment on the bottom bar (bar's top line
+   flattened from a gradient to solid gold), chips square like the rest. */
+.tabbar:before{background:var(--gold)}
+.tab{position:relative}
+.tab.active:before{content:"";position:absolute;top:0;left:22%;right:22%;height:2px;background:var(--gold)}
+.chip{border-radius:0}
+/* #4 Even story cards: summaries clamp to one measure on every card. */
+.story-card p{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+/* #13 Tap feedback: a solid pressed state, no playfulness. */
+.btn-hero:active,.btn-ghost:active,.follow-btn:active{background:var(--navy2)}
+.place-row:active,.story-card:active,.glance-card:active{border-color:var(--gold)}
+.chip:active{background:#EDEAE2}
+/* #5 News/quiet badges in the house palette: cream + gold dot for news,
+   quiet stays grey; labels square like everything else. */
+.badge,.status-label{border-radius:0}
+.badge-news{background:#FBF7EC;color:var(--gold-dark);border:1px solid #E3D5B8}
+.badge-news:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+/* #15 Partner cards: flat, square, same finish as the rest of the site. */
+.partner-card{border-radius:0;box-shadow:none}
+/* Quiet surfaces square to match. */
+.quiet-line,.quiet-list{border-radius:0}
+</style>
 </body>
 </html>
