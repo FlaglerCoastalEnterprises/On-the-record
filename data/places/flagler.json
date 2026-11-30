@@ -42,7 +42,7 @@
   "money": "Mon Dec 7, 9:30 a.m. — fire-rescue assessment hearing",
   "development": "Tue Dec 1, 6 p.m. — Palm Coast City Council",
   "safety": "Mon Dec 7, 9:30 a.m. — fire-rescue assessment hearing",
-  "schools": "Tue Dec 8, 3 p.m. — School Board agenda workshop",
+  "schools": "Mon Dec 14, 6 p.m. — School Board regular meeting",
   "community": "Library Board of Trustees — monthly, date not yet posted"
  },
  "keyDates": {
@@ -94,16 +94,16 @@
     "follow": "Palm Coast City Council Dec 1"
    },
    {
+    "date": "Wed Dec 2",
+    "time": "5:30 p.m.",
+    "title": "Planning Board — special meeting, wastewater treatment plant expansion",
+    "follow": "Planning Board special meeting Dec 2"
+   },
+   {
     "date": "Tue Dec 8",
     "time": "9 a.m.",
     "title": "Palm Coast City Council — workshop",
     "follow": "Palm Coast City Council workshop Dec 8"
-   },
-   {
-    "date": "Tue Dec 15",
-    "time": "9 a.m.",
-    "title": "Palm Coast City Council — business meeting",
-    "follow": "Palm Coast City Council Dec 15"
    }
   ],
   "safety": [
@@ -134,10 +134,10 @@
     "follow": "School Board workshop Dec 8"
    },
    {
-    "date": "Tue Dec 22",
+    "date": "Mon Dec 14",
     "time": "6 p.m.",
-    "title": "School Board — regular meeting (confirm on BoardDocs)",
-    "follow": "School Board meeting Dec 22"
+    "title": "School Board — regular meeting",
+    "follow": "School Board meeting Dec 14"
    },
    {
     "date": "Tue Aug 10, 2027",
@@ -161,6 +161,12 @@
    "time": "6 p.m.",
    "board": "Palm Coast City Council",
    "title": "business meeting"
+  },
+  {
+   "date": "Wed Dec 2",
+   "time": "5:30 p.m.",
+   "board": "Palm Coast Planning Board",
+   "title": "special meeting — wastewater treatment plant expansion"
   },
   {
    "date": "Mon Dec 7",
@@ -194,6 +200,12 @@
   },
   {
    "date": "Mon Dec 14",
+   "time": "6 p.m.",
+   "board": "School Board",
+   "title": "regular meeting"
+  },
+  {
+   "date": "Mon Dec 14",
    "time": "7 p.m.",
    "board": "Bunnell City Commission",
    "title": "regular meeting"
@@ -209,17 +221,11 @@
    "time": "5 p.m.",
    "board": "County Commission",
    "title": "regular meeting"
-  },
-  {
-   "date": "Tue Dec 22",
-   "time": "6 p.m.",
-   "board": "School Board",
-   "title": "regular meeting"
   }
  ],
  "calendarNote": "Dates follow each board’s published regular schedule — confirm on the board’s agenda page before you go.",
  "schoolsWeek": {
-  "headline": "No School Board meeting this week (Nov 23-29). Last week the board reorganized and cleared the YMCA’s final hurdle.",
+  "headline": "No School Board meeting this week (Nov 30–Dec 6). The board reorganized Nov. 17 and cleared the YMCA’s final hurdle.",
   "votes": [
    "Nov 17 — Ramirez chair / Ruddy vice chair",
    "Nov 17 — $3M YMCA share approved unanimously (35-year lease)",
@@ -229,7 +235,7 @@
    "District grade A in 2026, first A since 2019 — first in six years (FLDOE)",
    "Every graded school earned an A or B except iFlagler, graded Incomplete"
   ],
-  "next": "Workshop Tue Dec 8, 3 p.m.; regular meeting Tue Dec 22, 6 p.m. (usual schedule — confirm on BoardDocs)"
+  "next": "Regular meeting Mon Dec 14, 6 p.m.; workshop Tue Dec 8, 3 p.m. (confirm on BoardDocs)"
  },
  "budgetWatch": {
   "text": "The Budget Tracker is coming soon. Until it launches, the county’s current budget documents are on the County Commission’s CivicClerk portal.",
