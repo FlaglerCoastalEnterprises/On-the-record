@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "publisher": "Flagler Coastal Enterprises LLC",
  "policy": "Official records come first. News reports are used as leads and are confirmed against the official record before On The Record publishes. Every item names its source.",
  "tiers": {
@@ -1171,6 +1171,28 @@
    "covers": "Neighboring school district: board meetings, notices, district news",
    "watch": "School Board meeting notices and Board Bites recaps",
    "verified": "2026-11-30"
+  },
+  {
+   "name": "Florida Department of Environmental Protection",
+   "url": "https://floridadep.gov/news",
+   "region": "state",
+   "area": "State of Florida",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "State environmental regulator: wastewater and drinking water permits, consent orders, beach and land conservation",
+   "watch": "News releases; consent orders and permits involving Flagler utilities (e.g., Palm Coast wastewater)",
+   "verified": "2026-12-01"
+  },
+  {
+   "name": "Flagler County public meetings calendar",
+   "url": "https://www.flaglercounty.gov/Events",
+   "region": "flagler",
+   "area": "Flagler County",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "Dates, times and places of County Commission meetings, workshops, advisory boards and hearings, including cancellations",
+   "watch": "New and canceled meetings in the next 14 days",
+   "verified": "2026-12-01"
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
