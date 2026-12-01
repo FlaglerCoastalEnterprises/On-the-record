@@ -204,6 +204,17 @@
    "verified": "2026-11-26"
   },
   {
+   "name": "Flagler Cares",
+   "url": "https://flaglercares.org",
+   "region": "flagler",
+   "area": "Flagler County",
+   "tier": 2,
+   "tier_label": "Official data and notices",
+   "covers": "Community assistance, utility help, family support programs",
+   "watch": "Seasonal assistance campaigns",
+   "verified": "2026-12-01"
+  },
+  {
    "name": "Business Observer legal notices (Flagler)",
    "url": "https://legals.businessobserverfl.com",
    "region": "flagler",
