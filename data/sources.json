@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "publisher": "Flagler Coastal Enterprises LLC",
  "policy": "Official records come first. News reports are used as leads and are confirmed against the official record before On The Record publishes. Every item names its source.",
  "tiers": {
@@ -47,7 +47,7 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners meetings",
    "watch": "New agendas, minutes, votes",
-   "verified": "2026-11-26"
+   "verified": "2026-12-03"
   },
   {
    "name": "Flagler County Clerk of Court and Comptroller",
@@ -58,7 +58,7 @@
    "tier_label": "Official record",
    "covers": "Court records, official records, county finances",
    "watch": "Audits, official records",
-   "verified": "2026-11-26"
+   "verified": "2026-12-03"
   },
   {
    "name": "Flagler County Sheriff's Office",
@@ -102,7 +102,7 @@
    "tier_label": "Official record",
    "covers": "Tax bills, collections, annual report",
    "watch": "Annual report, tax deadlines",
-   "verified": "2026-11-26"
+   "verified": "2026-12-03"
   },
   {
    "name": "Flagler Schools",
@@ -135,7 +135,7 @@
    "tier_label": "Official record",
    "covers": "City Council and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-11-26"
+   "verified": "2026-12-03"
   },
   {
    "name": "City of Palm Coast",
@@ -157,7 +157,7 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-11-26"
+   "verified": "2026-12-03"
   },
   {
    "name": "City of Flagler Beach",
@@ -190,7 +190,7 @@
    "tier_label": "Official record",
    "covers": "Town Commission, budget",
    "watch": "Agendas, budget",
-   "verified": "2026-11-26"
+   "verified": "2026-12-03"
   },
   {
    "name": "Town of Marineland",
@@ -201,7 +201,7 @@
    "tier_label": "Official record",
    "covers": "Town Commission agendas",
    "watch": "New agendas",
-   "verified": "2026-11-26"
+   "verified": "2026-12-03"
   },
   {
    "name": "Flagler Cares",
@@ -356,6 +356,17 @@
    "covers": "Public hearings on state road projects",
    "watch": "New hearings",
    "verified": "2026-11-26"
+  },
+  {
+   "name": "River to Sea TPO (Volusia-Flagler transportation planning)",
+   "url": "https://www.r2ctpo.org",
+   "region": "region",
+   "area": "Volusia County and eastern Flagler County",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "Regional transportation planning, project priorities and funding for Volusia County, Flagler Beach and Beverly Beach",
+   "watch": "TPO Board agendas and minutes, project priority lists",
+   "verified": "2026-12-03"
   },
   {
    "name": "St. Johns River Water Management District",
