@@ -21,6 +21,7 @@
     "Amendment 3 does not change 2026 property tax bills, the Flagler County Tax Collector says: bills already issued remain due as issued, the larger exemption starts with 2027 bills, and school taxes and non-ad valorem charges such as solid waste and stormwater fees remain. Exemption questions go to the Property Appraiser at 386-313-4150. (Official record: <a href=\"https://www.flaglertax.gov/property-tax-reform-amendment-3/\" target=\"_blank\" rel=\"noopener\">Flagler County Tax Collector, Property Tax Reform – Amendment 3</a>, posted Nov. 5, 2026)",
     "County unemployment held steady at 5.2% in October (vs. 4.3% statewide, 4.1% nationally), though the workforce shrank by more than 200. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/unemployment-housing-october-2026/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 23, 2026)",
     "County meetings Dec. 2–15: Special Magistrate hearings Wed Dec. 2 at 1 p.m., a Community Preparedness Workshop Thu Dec. 3 at the Emergency Operations Center, regular Commission meetings Mon Dec. 7 at 9 a.m. and Mon Dec. 14 at 5 p.m., the Planning and Development Board Tue Dec. 8 at 6 p.m., and on Mon Dec. 15 the quarterly Local Mitigation Strategy meeting at 10:30 a.m. and the Industrial Development Authority at 1 p.m. The 1 p.m. Commission workshops on Dec. 7 and Dec. 14 are canceled. Meetings are at the Government Services Complex, 1769 E. Moody Blvd., Bunnell. (Official record: <a href=\"https://www.flaglercounty.gov/Events\" target=\"_blank\" rel=\"noopener\">Flagler County public meetings calendar</a>; agendas: <a href=\"https://flaglercofl.portal.civicclerk.com/\" target=\"_blank\" rel=\"noopener\">CivicClerk portal</a>) The River to Sea TPO has canceled all its December board and committee meetings for the winter break. (Official record: <a href=\"https://www.r2ctpo.org\" target=\"_blank\" rel=\"noopener\">River to Sea TPO</a>)",
+    "At its Mon Dec. 7 regular meeting, the County Commission holds the adoption hearing for the draft Flagler 2050 Comprehensive Plan — the county’s long-range policy for land use and growth. The county’s Planning and Zoning page posts the draft plan’s goals, objectives and policies, data and analysis, and map series, with a link to the meeting agenda; the meeting starts at 9 a.m. in the Board Chambers, 1769 E. Moody Blvd., Bunnell. (Official record: <a href=\"https://www.flaglercounty.gov/Growth-Building/Planning-and-Zoning\" target=\"_blank\" rel=\"noopener\">Flagler County, Planning and Zoning — Draft Flagler 2050 Comprehensive Plan: December 7, 2026 (For Adoption)</a>; agenda: <a href=\"https://flaglercofl.portal.civicclerk.com/event/1015/files/agenda/3123\" target=\"_blank\" rel=\"noopener\">CivicClerk, Dec. 7 agenda</a>.)",
     "Flagler Cares opens applications Mon Dec. 1 for its third annual “Keep the Holiday Lights On” campaign: $100 toward December electric or water bills for 100 households, reviewed by financial need on a first-come, first-served basis while funds last. The organization cites ALICE data that 44% of Flagler households live below the ALICE threshold. (Official record: <a href=\"http://flaglercares.org/holiday\" target=\"_blank\" rel=\"noopener\">Flagler Cares, Keep the Holiday Lights On</a>; reported by Staff, <a href=\"https://flaglerlive.com/holkiday-lights-2026/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 9, 2026)",
     "Week 1 at this building (Nov 16–17): the BOCC approved the 1-year, $350,000 Humane Society animal-control contract 5–0, and the County Commission unanimously selected Kim Carney as chair and Pam Richardson as vice chair — full record in the timeline below."
    ],
@@ -71,6 +72,10 @@
      "t": "County Commission regular meeting (1 p.m. workshop canceled)"
     },
     {
+     "d": "Mon Dec 7 · 9am",
+     "t": "Adoption hearing — draft Flagler 2050 Comprehensive Plan"
+    },
+    {
      "d": "Tue Dec 8 · 6pm",
      "t": "Planning and Development Board meeting"
     },
@@ -90,20 +95,23 @@
   },
   {
    "facilityId": 2,
-   "active": false,
+   "active": true,
    "badge": "ALWAYS ON",
-   "headline": "Live court docket — same campus as the GSB, offset on the map so both pins stay clickable.",
+   "headline": "Dec. 2: Mumby sentenced to 15 years for fatal I-95 crash",
    "bullets": [
     "Clerk's live court docket updates every few minutes during the day.",
     "Hearings drop off the public list about 2 hours after they end — so what you see is what's actually in session or coming up.",
-    "No single “news item” this week — included so residents can check hearings by place, not just meetings.",
-    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+    "Circuit Judge Dawn Nichols sentenced Leigha Catherine Marie Mumby, 25, to 15 years in state prison Dec. 2 — the maximum for vehicular homicide — for the Feb. 9, 2025 crash on I-95 in Flagler County that killed her boyfriend, Daniel Waterman, 22. A jury found Mumby guilty Oct. 14 of vehicular homicide and reckless driving with serious bodily injury; the judge also permanently revoked her driver’s license, and Mumby plans to appeal. (First reported by Frank Fernandez, <a href=\"https://www.news-journalonline.com/story/news/courts/2026/12/02/leigha-mumby-woman-sentenced-crash-killed-boyfriend-flagler-county/93032113007/\" target=\"_blank\" rel=\"noopener\">Daytona Beach News-Journal</a>, Dec. 2, 2026; also reported by <a href=\"https://flaglercountybuzz.com/leigha-mumby-sentenced-to-15-years-in-prison-in-i-95-crash-that-killed-daniel-waterman/\" target=\"_blank\" rel=\"noopener\">Flagler County Buzz</a>, Dec. 3, 2026.)"
    ],
    "next": "Open weekdays. Check the Clerk's docket for today's hearings before you go.",
    "timeline": [
     {
      "d": "Weekdays",
      "t": "Court in session — docket refreshes every few minutes"
+    },
+    {
+     "d": "Tue Dec 2",
+     "t": "Mumby sentenced to 15 years for fatal Feb. 9, 2025 I-95 crash; license revoked"
     }
    ]
   },
@@ -116,7 +124,7 @@
     "At the Dec. 1 business meeting, Mayor Mike Norris won consensus to rewrite the city's salary ordinance to remove all council member benefits, such as health and dental insurance, leaving only salary, and the council also agreed to remove the automatic annual cost-of-living increase on its pay, following a Charter Review Committee recommendation. Salaries stay as set — $24,000 for council members and $33,797 for the mayor, plus a $1,200 annual car allowance — and the proposal did not address the car allowance; no council member currently draws the benefits. (Reported by Kim Hunt, <a href=\"https://flaglercountybuzz.com/animal-welfare-stormwater-and-amendment-3-dominate-palm-coast-council-meeting/\" target=\"_blank\" rel=\"noopener\">Flagler County Buzz</a>, Dec. 2, 2026; reported by Pierre Tristam, <a href=\"https://flaglerlive.com/salary-change/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Dec. 2, 2026)",
     "Council Member Joel Stevens moved to direct the city manager to cut the $514 million budget by 2.5 percent — nearly $13 million — to cover the Amendment 3 shortfall, which he put at about $12.5 million. The city attorney advised the motion could not be heard without public notice, and Stevens withdrew it; the council agreed to take the issue up soon, possibly at a workshop, and discuss it further at its Dec. 15 meeting. City Manager Mike McGlothlin said the city is planning for a $17 million cut in the coming budget. The State Revenue Estimating Conference projects the general fund will lose $12.4 million next year, which McGlothlin said the city will have to find in savings. (Reported by Kim Hunt, <a href=\"https://flaglercountybuzz.com/animal-welfare-stormwater-and-amendment-3-dominate-palm-coast-council-meeting/\" target=\"_blank\" rel=\"noopener\">Flagler County Buzz</a>, Dec. 2, 2026; reported by Pierre Tristam, <a href=\"https://flaglerlive.com/stevens-amendment/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Dec. 2, 2026; also Chris Gollon, AskFlagler, Dec. 2, 2026)",
     "The council unanimously approved the consent agenda, including a $77,000 change order for additional construction engineering and inspection on the P-1 Weir Replacement Project, after a manufacturer found a design flaw in the metal riser that forced a six-to-seven-month delay; retainage is being held in anticipation of liquidated damages. In a separate item, the council approved about $1.85 million in contracts for multi-site stormwater pipe lining, a method that slips a hardening liner inside aging metal pipes, with repairs lasting 40 to 50 years. The council also approved its annual Community Development Block Grant report, due to HUD by Dec. 29. The Seminole Woods Boulevard corridor study with the River to Sea TPO passed 4–1, with Stevens opposed; the study is funded largely by a federal grant with a 10% local match, at a city cost of about $40,000. (Reported by Kim Hunt, <a href=\"https://flaglercountybuzz.com/animal-welfare-stormwater-and-amendment-3-dominate-palm-coast-council-meeting/\" target=\"_blank\" rel=\"noopener\">Flagler County Buzz</a>, Dec. 2, 2026; also Palm Coast Storylines, Dec. 1 meeting record)",
-    "Residents urged the council to fix after-hours animal control after a Thanksgiving morning hoarding case. Mayor Norris said the city is cross-training code enforcement officers to cover animal control around the clock and will review a stronger animal ordinance at the Dec. 15 workshop; a joint meeting with Flagler County on animal control and a new shelter will follow. (Reported by Kim Hunt, <a href=\"https://flaglercountybuzz.com/animal-welfare-stormwater-and-amendment-3-dominate-palm-coast-council-meeting/\" target=\"_blank\" rel=\"noopener\">Flagler County Buzz</a>, Dec. 2, 2026)",
+    "Residents urged the council to fix after-hours animal control after a Thanksgiving morning hoarding case. Mayor Norris said the city is cross-training code enforcement officers to cover animal control around the clock and will review a stronger animal ordinance at the Dec. 15 workshop; a joint meeting with Flagler County on animal control and a new shelter will follow. FlaglerLive reported Dec. 3 that budget cuts ahead of Amendment 3 left the division with one active officer and ended its 24-hour emergency response; volunteers handled the loose dog and 14 neglected cats on Thanksgiving. (Reported by Kim Hunt, <a href=\"https://flaglercountybuzz.com/animal-welfare-stormwater-and-amendment-3-dominate-palm-coast-council-meeting/\" target=\"_blank\" rel=\"noopener\">Flagler County Buzz</a>, Dec. 2, 2026; also reported by Pierre Tristam, <a href=\"https://flaglerlive.com/animal-cuts/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Dec. 3, 2026; the Thanksgiving incident was first reported by the <a href=\"https://www.observerlocalnews.com/news/2026/dec/01/thanksgiving-day-animal-hoarding-incident-sparks-calls-for-24-hour-animal-control-in-palm-coast-11/\" target=\"_blank\" rel=\"noopener\">Palm Coast Observer</a>, Dec. 1, 2026.)",
     "Correction: the Seminole Trace land-use votes did not return on Dec. 1. The council denied the land-use map amendment — raising the unit cap from 416 to 743 homes on 331 acres — 5–0 on first reading Oct. 6, and the developer withdrew the companion rezoning application immediately after. (Reported by Brenno Carillo, <a href=\"https://www.news-journalonline.com/story/news/local/flagler/2026/10/07/palm-coast-denies-seminole-trace-push-for-more-homes/92116473007/\" target=\"_blank\" rel=\"noopener\">Daytona Beach News-Journal</a>, Oct. 7, 2026; also Palm Coast Storylines, Oct. 6 meeting record)",
     "The Planning and Land Development Regulation Board met in special session Wed Dec. 2 at 5:30 p.m. in the Jon Nettis Community Wing at City Hall, with one public-hearing item: the Technical Site Plan – Tier 2 for the Wastewater Treatment Plant #1 expansion, Application No. 6800. The plant, built in 1973 at 25 Utility Drive, handles about 6.83 million gallons a day; the expansion would add about 4 million gallons a day, for a maximum of about 10.83 million. The staff report notes dry-month use averaged 5.5 million gallons a day in June 2024, wet-month use neared 6 million in December 2024, and flows spiked to nearly 19 million during Hurricane Milton. The work follows a 2024 state consent decree requiring increased sewer capacity by 2028, and staff recommends approval, subject to conditions. (Official record: <a href=\"https://agendas.palmcoastgov.com/meetings/2026/12/123_A_Planning___Land_Development_Regulation_Board_26-12-02.pdf\" target=\"_blank\" rel=\"noopener\">City of Palm Coast, Dec. 2, 2026 Planning Board agenda packet</a>; first reported by Pierre Tristam, <a href=\"https://flaglerlive.com/woodlands-plant/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 30, 2026. FlaglerLive reports the project at $185 million; no dollar amount appears in the agenda packet.) The board's decision has not been confirmed yet.",
     "The city closed in November on its $17 million purchase of 23 parcels — about 259 acres — in Town Center, settling its lawsuit with Palm Coast Holdings/Allete. Council approved the deal 4–1 on Aug. 19, 2026; an $11 million loan to pay for it was approved Oct. 20. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/palm-coast-landlord/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 9, 2026; purchase details also reported by David Stanley Realtor and Coastal Homes & Properties)",
@@ -287,7 +295,8 @@
     "Flagler Beach’s Holiday at the Beach runs Fri Dec. 4–Sat Dec. 5. First Friday in Veterans Park on Dec. 4, 6–9 p.m., with the lighting of the park at 6 p.m., pictures with Santa 6:20–8:30 p.m., and live music and performances by local schools and community groups 6:20–9 p.m. The parade, presented by the Rotary Club of Flagler Beach, starts Sat Dec. 5 at 1 p.m., when skydiving Santa lands, running south on A1A from North 6th Street to South 6th Street, followed by a Santa Claus party 2–4 p.m. in the Commission Chamber. Police detours on A1A start at 12:15 p.m. and last about two hours. (Official record: <a href=\"https://cityofflaglerbeach.com/DocumentCenter/View/7822/2026-Holiday-at-the-beach-Flier-posted-11042026\" target=\"_blank\" rel=\"noopener\">City of Flagler Beach holiday flier</a> and <a href=\"https://cityofflaglerbeach.com/DocumentCenter/View/7835/2026---Public-Safety-Announcement----Holiday-at-the-Beach---Parade-Traffic-Plan-posted-11252026\" target=\"_blank\" rel=\"noopener\">Flagler Beach Police Department parade traffic plan</a>; reported by Staff, <a href=\"https://flaglerlive.com/flagler-beach-holiday/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 29, 2026)",
     "March election news: Mayor Patti King and Commissioner Eric Cooley are stepping down; Trey Jones and Ken Bryan are running (Bryan for mayor). (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/bryan-cooley-king/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 16, 2026)",
     "Paid parking: FlaglerLive reported commissioners were leery of a next step on the Laz Parking paid-parking presentation at the Nov. 12 meeting. The vote on the $545,785.95 lift-station rehabilitation contract (Lift Station 4 / Pump Station 8) is still unconfirmed. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/laz-parking/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 13, 2026; Flagler Beach Nov. 12 agenda)",
-    "Still open from Nov. 12: Ordinance 2026-28, first reading — rewriting trailer/RV parking on private property: allow driveway parking, limit the expanded allowance to trailers under 25 ft, require sight-triangle visibility. Outcome of the first reading not confirmed in sources checked."
+    "Still open from Nov. 12: Ordinance 2026-28, first reading — rewriting trailer/RV parking on private property: allow driveway parking, limit the expanded allowance to trailers under 25 ft, require sight-triangle visibility. Outcome of the first reading not confirmed in sources checked.",
+    "Mayor Patti King invites any resident within the Flagler Beach city limits to sign up for a Christmas meal delivered to their home on Christmas Eve. Call 386-517-2040 by 8 p.m. Thu Dec. 11 and leave a detailed message with your name, phone number, address and number of meals; include the gender of each adult recipient so a small gift can come with the meal. (Official record: <a href=\"https://www.cityofflaglerbeach.com/DocumentCenter/View/7891/2026-Christmas-Eve-Mayor-posted-12032026\" target=\"_blank\" rel=\"noopener\">City of Flagler Beach, Christmas Dinner flyer</a>, Dec. 3, 2026.)"
    ],
    "next": "No City Commission meeting this week. Next regular meeting Thu Dec. 10, 2026, 5:30 p.m. — the only December meeting; the agenda has not been posted yet. (Official record: <a href=\"https://cityofflaglerbeach.com/DocumentCenter/View/6796/2026-Regular-Commission-Meeting-Schedule\" target=\"_blank\" rel=\"noopener\">City of Flagler Beach 2026 Regular Commission Meeting Schedule</a>)",
    "timeline": [
@@ -314,6 +323,10 @@
     {
      "d": "Thu Dec 10 · 5:30pm",
      "t": "Next Commission meeting"
+    },
+    {
+     "d": "Thu Dec 11 · 8pm",
+     "t": "Deadline to sign up for a Christmas Eve meal delivery (call 386-517-2040)"
     }
    ]
   },
@@ -371,6 +384,7 @@
    "bullets": [
     "The Sheriff's Office returned $4 million in unspent funds to county government at the end of October, including $3.2 million in excess federal payments from housing undocumented migrants for ICE — the first public disclosure of the size of the Sheriff–ICE detention contracts. The money goes into a capital reserve for the Sheriff's Office. (First reported by Pierre Tristam, <a href=\"https://flaglerlive.com/reversion-ice/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 23, 2026)",
     "Amendment 3 fallout: Sheriff Rick Staly ordered staff to prepare drastic cuts — 'everything is on the table,' from the helicopter to body cams to service cuts. He expects the agency to lose about $15.5 million next fiscal year, has canceled its patrol car order, enacted a hiring freeze, and frozen every vacant position; he has proposed a dedicated property tax to offset the loss. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/sheriff-orders/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 10, 2026; Frank Fernandez, <a href=\"https://www.news-journalonline.com/story/news/local/flagler/2026/11/10/flagler-sheriff-staly-budget-cuts-amendment-3-hiring-freeze/92707067007/\" target=\"_blank\" rel=\"noopener\">Daytona Beach News-Journal</a>, Nov. 10, 2026; Craig Patrick, <a href=\"https://fox13news.com/news/amendment-3-property-tax-cut-legal-questions-local-fees-unfinished-rules-watch\" target=\"_blank\" rel=\"noopener\">FOX 13</a>, Nov. 22, 2026)",
+    "Sheriff Rick Staly is backing a countywide special taxing district for law enforcement, citing an estimated $15 million shortfall in the Sheriff’s Office 2027–28 budget after Amendment 3 — but only if countywide taxes fall by the same amount, so there is no net tax increase. State law requires a county taxing district to win approval from the municipalities it covers, and Palm Coast — which has no police department and contracts with the Sheriff for about $12 million a year — would need a say; county and Sheriff’s staff will ask the Legislature to change the law so a countywide district can cover a city without its own law enforcement agency. Palm Coast Vice Mayor Ty Miller said Palm Coast residents must have a say in how they are taxed, noting the city pays about 85% of the Sheriff’s budget. (Reported by Staff, <a href=\"https://www.news-journalonline.com/story/news/local/flagler/2026/12/04/stalys-sheriff-taxing-district-plan-faces-palm-coast-concerns/92823951007/\" target=\"_blank\" rel=\"noopener\">Daytona Beach News-Journal</a>, Dec. 4, 2026.)",
     "On Nov. 24, two groups of teenagers exchanged gunfire at Seminole Woods Neighborhood Park off Sesame Boulevard in Palm Coast. No one was injured. Deputies detained four teens and recovered a handgun, and one adult was arrested on charges including furnishing weapons to minors. The Sheriff's Office says the investigation is still open and more charges may follow. Sheriff Rick Staly used the case to urge parents to know where their children are and who they are with. (Official record: <a href=\"https://flaglersheriff.com/news/fcso-investigating-shots-fired-at-palm-coast-park/\" target=\"_blank\" rel=\"noopener\">Flagler County Sheriff's Office, release #2026-252</a>, Nov. 25, 2026; first reported by Pierre Tristam, <a href=\"https://flaglerlive.com/seminole-park-shooting/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 24, 2026; also reported by Madilyn Destefano, <a href=\"https://www.wesh.com/article/man-arrested-after-shots-fired-at-park-flagler-county/74511221\" target=\"_blank\" rel=\"noopener\">WESH 2</a>, Nov. 25, 2026)",
     "The Sheriff's Office received another $2.4 million in state grant money through the Florida Department of Law Enforcement. Nearly $1.5 million replaces the county's 20-year-old 911 dispatch system, and the rest pays for a Rapid DNA system, jail body and X-ray scanners, narcotics detection devices and other equipment. The agency says its state grant awards this year total more than $8.1 million, paid by the state rather than local taxpayers. (Official record: <a href=\"https://flaglersheriff.com/news\" target=\"_blank\" rel=\"noopener\">Flagler County Sheriff's Office news releases</a>; reported by Chris Wright, <a href=\"https://www.wftv.com/news/local/flagler-county-sheriffs-office-secures-24-million-state-grant-tech-upgrades/CTPRX3CC5NAV7BSPUHEWU6AYJQ/\" target=\"_blank\" rel=\"noopener\">WFTV Channel 9</a>, Nov. 16, 2026)"
    ],
@@ -403,6 +417,10 @@
     {
      "d": "Tue Nov 24",
      "t": "Shots fired at Seminole Woods Neighborhood Park — no injuries; four teens detained, one adult arrested; investigation open"
+    },
+    {
+     "d": "Thu Dec 4",
+     "t": "Staly backs countywide law-enforcement taxing district with no net tax hike; cites $15M shortfall"
     }
    ]
   },
@@ -546,20 +564,20 @@
   },
   {
    "facilityId": 18,
-   "active": false,
-   "badge": "QUIET THIS WEEK",
-   "headline": "The city's community center on Palm Coast Parkway NE.",
+   "active": true,
+   "badge": "NEWS THIS WEEK",
+   "headline": "City releases 2027 winter/spring recreation guide",
    "bullets": [
+    "The city released its 2027 Winter/Spring Parks and Recreation Activity Guide, with classes and events for early 2027 — including the Luck of the Pickle Pickleball Tournament Mar. 13–14 at the Southern Recreation Center and Egg’Stravaganza Mar. 20, 10 a.m.–1 p.m., in Central Park Town Center. Registration is through CivicRec, and early registration is encouraged because some programs fill up. (Official record: <a href=\"https://www.palmcoast.gov/newsroom/home/details/city-of-palm-coast-releases-the-2027-winter-spring-parks-and-recreation-activity-guide\" target=\"_blank\" rel=\"noopener\">City of Palm Coast, 2027 Winter/Spring Parks & Recreation Activity Guide</a>.)",
     "City-run community center — events, programs and rentals.",
     "Hours: Monday–Friday, 8 a.m.–6 p.m. (City of Palm Coast).",
-    "Source: City of Palm Coast community center page (palmcoast.gov).",
-    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+    "Source: City of Palm Coast community center page (palmcoast.gov)."
    ],
    "next": "Open Mon–Fri 8 a.m.–6 p.m.",
    "timeline": [
     {
-     "d": "This week",
-     "t": "No items — quiet"
+     "d": "Dec 2026",
+     "t": "City releases 2027 Winter/Spring Activity Guide"
     }
    ]
   },
@@ -785,7 +803,7 @@
     "Pin sits at the town's USGS place point by Marina Drive.",
     "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
    ],
-   "next": "Commission meetings at GTMNERR, 9741 N Oceanshore Blvd — dates on townofmarineland.org.",
+   "next": "Next meeting Thu Dec. 17, 2026, 6:00 p.m. — Monthly Commission Meeting. Commission meetings are at the GTMNERR main conference room, 9741 N Oceanshore Blvd. (Official record: <a href=\"https://www.townofmarineland.org/Calendar.aspx?EID=291\" target=\"_blank\" rel=\"noopener\">Town of Marineland calendar</a>.)",
    "timeline": [
     {
      "d": "1940",
@@ -794,6 +812,10 @@
     {
      "d": "This week",
      "t": "No items — quiet"
+    },
+    {
+     "d": "Thu Dec 17 · 6pm",
+     "t": "Next Town Commission meeting"
     }
    ]
   },
@@ -1143,9 +1165,9 @@
     "Nov 17 organizational meeting — Lauren Ramirez elected chair, Janie Ruddy vice chair; Cathy Moon and Rob Wood seated, Christy Chong re-elected. Members: Cathy Moon (District 1), Rob Wood (District 2), Janie Ruddy (District 3), Christy Chong (District 4), Lauren Ramirez (District 5). Chair: Lauren Ramirez. Vice chair: Janie Ruddy. Superintendent: LaShakia Moore. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/ramirez-reorg/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 18, 2026)",
     "Nov 17 — $3M YMCA share approved unanimously, 35-year lease toward the roughly $14M Palm Coast YMCA. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/schools-ymca/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 18, 2026; Brent Woronoff, <a href=\"https://www.observerlocalnews.com/news/2026/nov/18/palm-coast-ymca-clears-final-hurdle-as-school-board-approves-lease-agreement/\" target=\"_blank\" rel=\"noopener\">Palm Coast Observer</a>, Nov. 18, 2026; first reported by the Palm Coast Observer)",
     "2027-28 school calendar approved 4-1, Ruddy opposed, 179 student days, first day Aug 10. (Official record: <a href=\"https://go.boarddocs.com/fla/flcsd/Board.nsf/Public\" target=\"_blank\" rel=\"noopener\">Flagler Schools BoardDocs</a>, Nov. 17, 2026)",
-    "The School Board’s December regular meeting is Mon Dec. 14 at 6 p.m. The district’s own meeting-dates document lists Dec. 14; there is no Dec. 22 meeting. An agenda workshop is expected Tue Dec. 8 at 3 p.m. — confirm on BoardDocs. (Official record: Flagler Schools, School Board Meeting Dates document)"
+    "The School Board’s December regular meeting is Mon Dec. 14 at 6 p.m. The district’s own meeting-dates document lists Dec. 14; there is no Dec. 22 meeting. An agenda workshop is scheduled Tue Dec. 8 at 3 p.m., per the School Board’s official calendar. (Official record: Flagler Schools, School Board Meeting Dates document; <a href=\"https://go.boarddocs.com/fla/flcsd/Board.nsf/Public\" target=\"_blank\" rel=\"noopener\">BoardDocs</a>.)"
    ],
-   "next": "Next: regular meeting Mon Dec 14, 6 p.m.; agenda workshop Tue Dec 8, 3 p.m. (confirm on BoardDocs).",
+   "next": "Next: agenda workshop Tue Dec 8, 3 p.m.; regular meeting Mon Dec 14, 6 p.m.",
    "timeline": [
     {
      "d": "Tue Nov 17",
@@ -1161,7 +1183,7 @@
     },
     {
      "d": "Tue Dec 8 · 3pm",
-     "t": "Next agenda workshop (usual schedule — confirm on BoardDocs)"
+     "t": "Agenda workshop"
     },
     {
      "d": "Mon Dec 14 · 6pm",
