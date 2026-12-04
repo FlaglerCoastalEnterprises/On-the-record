@@ -36,7 +36,7 @@ header{border-bottom:1px solid var(--rule)}
 h1{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.12;letter-spacing:-.01em;color:var(--navy)}
 .book{padding:44px 0 40px;display:grid;gap:32px}
 .cover{max-width:280px}
-.cover img{width:100%;height:auto;display:block;border:1px solid var(--rule);box-shadow:0 12px 32px rgba(11,35,66,.14)}
+.cover img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
 .byline{margin:0 0 16px;font-size:16px;color:var(--muted)}
 .byline b{color:var(--navy);font-weight:600}
 .lede{margin:0 0 26px;font-size:17px;color:var(--muted);max-width:34em}
@@ -62,7 +62,7 @@ h2{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:28px;line-
 .slot{aspect-ratio:16/9;background:var(--tile);border:1px dashed #C6CCD6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:20px}
 .slot b{font-family:var(--serif);font-weight:600;font-size:16.5px;color:var(--navy)}
 .slot span{font-size:13.5px;color:var(--muted)}
-.slot.vid{aspect-ratio:9/16;padding:0;border:1px solid var(--rule);background:#000;overflow:hidden}
+.slot.vid{aspect-ratio:9/16;padding:0;border:1px solid var(--rule);background:#000;overflow:hidden;width:100%;max-width:340px;margin-inline:auto}
 .slot.vid video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
 .feature{border-top:2px solid var(--navy);padding:26px 24px;background:var(--cream)}
 .f-eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
@@ -96,8 +96,8 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
       <p class="byline">by <b>Jetmir Syla</b></p>
       <p class="lede">A plain-language guide to how local government works — and how to get involved. Twelve chapters on the meetings, budgets and votes that shape daily life in a place like Flagler County, and every chapter ends with a &ldquo;Try this&rdquo; action you can take the same week.</p>
       <div class="buy">
-        <a class="btn" href="https://www.amazon.com/dp/B0HCTW39S1" target="_blank" rel="noopener">Get it on Amazon — Kindle, $2.99 <span aria-hidden="true">&rarr;</span></a>
-        <p class="buy-note">The Kindle edition is live now on Amazon. The paperback is still in Amazon&rsquo;s review and is coming soon.</p>
+        <a class="btn" href="https://www.amazon.com/dp/B0HCTW39S1" target="_blank" rel="noopener">Get it on Amazon — Kindle $2.99 &middot; Paperback $12.99 <span aria-hidden="true">&rarr;</span></a>
+        <p class="buy-note">Both editions are live now on Amazon — Kindle $2.99 and paperback $12.99. The link opens the book&rsquo;s Amazon page, where you can pick either format.</p>
       </div>
     </div>
   </div>
@@ -133,9 +133,9 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
     <h2 id="h-watch">Watch the walkthroughs</h2>
     <p class="sec-lede">Short videos — one for each tool, showing exactly how to use it.</p>
     <div class="slots">
-      <div class="slot vid"><video controls preload="metadata" playsinline src="/videos/promo-records.mp4" aria-label="Walkthrough: Public Records Request Email"></video></div>
-      <div class="slot vid"><video controls preload="metadata" playsinline src="/videos/promo-three-minutes.mp4" aria-label="Walkthrough: Your Three Minutes Worksheet"></video></div>
-      <div class="slot vid"><video controls preload="metadata" playsinline src="/videos/promo-weekly-scan.mp4" aria-label="Walkthrough: The 15-Minute Weekly Scan"></video></div>
+      <div class="slot vid"><video controls preload="metadata" playsinline poster="/videos/promo-records-poster.jpg" src="/videos/promo-records.mp4" aria-label="Walkthrough: Public Records Request Email"></video></div>
+      <div class="slot vid"><video controls preload="metadata" playsinline poster="/videos/promo-three-minutes-poster.jpg" src="/videos/promo-three-minutes.mp4" aria-label="Walkthrough: Your Three Minutes Worksheet"></video></div>
+      <div class="slot vid"><video controls preload="metadata" playsinline poster="/videos/promo-weekly-scan-poster.jpg" src="/videos/promo-weekly-scan.mp4" aria-label="Walkthrough: The 15-Minute Weekly Scan"></video></div>
     </div>
   </section>
 
