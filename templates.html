@@ -75,6 +75,38 @@ footer nav a{color:var(--navy);text-decoration:none;font-weight:500}
 footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:420px){.brand span{font-size:15px}.brand img{width:36px}.bar nav a{margin-left:12px;font-size:13.5px}}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* Record tools — Dec 4, 2026: Print / Share / Download bar in the On The
+   Record framing ("Take the record with you") + a print stylesheet so the
+   page prints as a clean black-on-white record. Flat, square, no shadows. */
+.record-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin:0 0 26px}
+.rt-label{font-family:var(--serif);font-size:16.5px;font-weight:600;color:var(--navy)}
+.rt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.rt-btn{display:inline-flex;align-items:center;gap:7px;background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:0;padding:8px 14px;font-family:var(--sans);font-size:13.5px;font-weight:600;cursor:pointer;min-height:40px}
+.rt-btn svg{width:16px;height:16px;flex:none}
+.rt-btn:hover{background:#13345F}
+.rt-btn-ghost{background:#fff;color:var(--navy)}
+.rt-btn-ghost:hover{background:var(--cream)}
+.rt-note{flex-basis:100%;font-size:13px;color:var(--muted)}
+.rt-note:empty{display:none}
+.rt-dl{position:relative;display:inline-block}
+.rt-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:60;background:#fff;border:1px solid var(--rule);min-width:290px;display:flex;flex-direction:column}
+.rt-menu[hidden]{display:none}
+.rt-menu a{padding:11px 14px;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;border-top:1px solid var(--rule)}
+.rt-menu a:first-child{border-top:none}
+.rt-menu a:hover{background:var(--cream);text-decoration:underline;text-underline-offset:3px}
+@media print{
+  @page{margin:16mm 13mm}
+  header,footer,.record-tools,.buy,section[aria-labelledby="h-watch"]{display:none!important}
+  html,body{background:#fff!important}
+  body{color:#000!important;font-size:12pt;line-height:1.5}
+  *{background:transparent!important;box-shadow:none!important;text-shadow:none!important}
+  a{color:#000!important}
+  h1,h2,h3,.f-title{color:#000!important}
+  .card,.feature{border:1px solid #999;break-inside:avoid}
+  .cover img{border-color:#999}
+  section{border-top:1px solid #999}
+}
 </style>
 </head>
 <body>
@@ -106,6 +138,7 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
     <p class="eyebrow">Free downloads</p>
     <h2 id="h-tools">Three free tools from the book</h2>
     <p class="sec-lede">Three of the book&rsquo;s working tools, free to download. Print them, fill them in, and take them to the meeting.</p>
+    <div class="record-tools" role="group" aria-label="Record tools"><span class="rt-label">Take the record with you</span><div class="rt-actions"><button type="button" class="rt-btn" data-rt-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this page</button><button type="button" class="rt-btn rt-btn-ghost" data-rt-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>Share</button><span class="rt-dl"><button type="button" class="rt-btn rt-btn-ghost" data-rt-downloads aria-expanded="false" aria-haspopup="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>Download a tool</button><span class="rt-menu" hidden role="menu"><a href="/downloads/template-records-request.pdf" download role="menuitem">Public Records Request Email (PDF)</a><a href="/downloads/template-comment-worksheet.pdf" download role="menuitem">Your Three Minutes &mdash; Comment Worksheet (PDF)</a><a href="/downloads/template-weekly-scan.pdf" download role="menuitem">The 15-Minute Weekly Scan (PDF)</a></span></span></div><span class="rt-note" role="status" aria-live="polite"></span></div>
     <div class="cards">
       <div class="card">
         <p class="ch">From Chapter 7</p>
@@ -157,5 +190,40 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
   </div>
 </footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c68d8265fc6d4f238d67c9b7cf71df1e"}'></script><!-- End Cloudflare Web Analytics -->
+
+<script id="record-tools-js-2026-12-04">
+/* Record tools: Print (window.print), Share (Web Share API with copy-link
+   fallback), and the Download-a-tool menu for this page's three PDFs. */
+(function(){
+  function noteFor(btn){ var bar=btn.closest(".record-tools"); return bar?bar.querySelector(".rt-note"):null; }
+  function copied(btn){ var n=noteFor(btn); if(!n) return; n.textContent="Link copied \u2014 pass it to a neighbor."; setTimeout(function(){ n.textContent=""; },4500); }
+  function fallbackCopy(btn,url){
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(function(){copied(btn);},function(){copied(btn);}); return; }
+    var ta=document.createElement("textarea"); ta.value=url; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); }catch(e){} ta.remove(); copied(btn);
+  }
+  function share(btn){
+    var url=window.location.href;
+    var data={title:document.title,text:"Know Before They Vote \u2014 a plain-language guide to how local government works, plus three free tools from the book.",url:url};
+    if(navigator.share){ navigator.share(data).catch(function(err){ if(err&&err.name==="AbortError") return; fallbackCopy(btn,url); }); }
+    else fallbackCopy(btn,url);
+  }
+  function closeMenus(except){
+    var menus=document.querySelectorAll(".rt-menu");
+    for(var i=0;i<menus.length;i++){ if(menus[i]!==except) menus[i].hidden=true; }
+    var btns=document.querySelectorAll("[data-rt-downloads]");
+    for(var j=0;j<btns.length;j++){ if(!except||!except.parentElement.contains(btns[j])) btns[j].setAttribute("aria-expanded","false"); }
+  }
+  document.addEventListener("click",function(e){
+    var t=e.target; if(!t.closest) return;
+    var p=t.closest("[data-rt-print]"); if(p){ window.print(); return; }
+    var sh=t.closest("[data-rt-share]"); if(sh){ share(sh); return; }
+    var d=t.closest("[data-rt-downloads]");
+    if(d){ var menu=d.parentElement.querySelector(".rt-menu"); if(menu){ var willOpen=menu.hidden; closeMenus(menu); menu.hidden=!willOpen; d.setAttribute("aria-expanded",String(willOpen)); } return; }
+    if(!t.closest(".rt-dl")) closeMenus(null);
+  });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeMenus(null); });
+})();
+</script>
 </body>
 </html>

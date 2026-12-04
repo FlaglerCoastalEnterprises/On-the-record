@@ -1014,6 +1014,7 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
 </nav>
 
 <div class="view" id="view-home">
+  <div class="print-masthead" aria-hidden="true"><span class="pm-name">On The Record</span><span class="pm-line">Flagler County government &mdash; what was decided, what it costs, and what&rsquo;s next. Every story names its source. on-the-record.coastalenterprises386.workers.dev</span></div>
   <section class="home-hero">
     <p class="hero-meta">Week of Nov 30–Dec 6 <span class="hero-updated">Updated Dec. 3</span></p>
     <h1>Know before they vote.</h1>
@@ -1021,6 +1022,7 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
     <div class="hero-cta-row"><a class="btn-hero" href="#/map">Open the map →</a><a class="btn-hero-ghost" href="#/week">Read the briefing</a></div>
     <p class="hero-trust">Free and nonpartisan — every story names its source.</p>
   </section>
+  <div class="record-tools record-tools-home" role="group" aria-label="Record tools"><span class="rt-label">Take the record with you</span><div class="rt-actions"><button type="button" class="rt-btn" data-rt-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this page</button><button type="button" class="rt-btn rt-btn-ghost" data-rt-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>Share</button></div><span class="rt-note" role="status" aria-live="polite"></span></div>
   <section class="home-section" aria-label="This week's top stories">
     <div class="eyebrow">This week · Nov 30–Dec 6</div>
     <h2 class="home-h2">This week’s top stories</h2>
@@ -1170,9 +1172,11 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
 
 <div class="view" id="view-week" hidden>
   <div class="page-wrap">
+    <div class="print-masthead" aria-hidden="true"><span class="pm-name">On The Record</span><span class="pm-line">Flagler County government &mdash; what was decided, what it costs, and what&rsquo;s next. Every story names its source. on-the-record.coastalenterprises386.workers.dev</span></div>
     <div class="eyebrow">The weekly briefing</div>
     <h1>This Week in Flagler Government — Nov 30–Dec 6, 2026</h1>
     <p class="updated-line updated-dark">Last updated: December 3, 2026</p>
+    <div class="record-tools record-tools-week" role="group" aria-label="Record tools"><span class="rt-label">Take the record with you</span><div class="rt-actions"><button type="button" class="rt-btn" data-rt-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print the briefing</button><button type="button" class="rt-btn rt-btn-ghost" data-rt-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>Share</button></div><span class="rt-note" role="status" aria-live="polite"></span></div>
     <div id="weekArticle"></div>
     <div class="quiet-line" style="margin-top:22px"><strong>Want this by email?</strong> The briefing goes out free every Sunday. <a href="#/newsletter" style="color:var(--navy);font-weight:700">Subscribe to the newsletter →</a></div>
   </div>
@@ -4244,5 +4248,71 @@ document.addEventListener("keydown",function(e){
    start button flattened to solid gold, square like every other button. */
 .how-start{background:var(--gold);border-radius:0}
 </style>
+<style id="record-tools-2026-12-04">
+/* Record tools — Dec 4, 2026 (Jetmir's order): a Print / Share bar framed for
+   On The Record ("Take the record with you"), plus a print stylesheet so any
+   page prints as a clean black-on-white public record handout. House rules:
+   flat, square, navy/gold, no shadows, no gradients, no animation. */
+.record-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
+.record-tools-home{max-width:1180px;margin:20px auto 0;padding-left:20px;padding-right:20px}
+@media(max-width:900px){.record-tools-home{padding-left:14px;padding-right:14px}}
+.record-tools-week{margin:18px 0 8px}
+.rt-label{font-family:var(--serif);font-size:16.5px;font-weight:600;color:var(--navy)}
+.rt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+.rt-btn{display:inline-flex;align-items:center;gap:7px;background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:0;padding:8px 14px;font-size:13.5px;font-weight:600;cursor:pointer;min-height:40px}
+.rt-btn svg{width:16px;height:16px;flex:none}
+.rt-btn:active{background:var(--navy2)}
+.rt-btn-ghost{background:var(--paper);color:var(--navy)}
+.rt-btn-ghost:active{background:#EDEAE2}
+.rt-note{flex-basis:100%;font-size:13px;color:var(--muted)}
+.rt-note:empty{display:none}
+.print-masthead{display:none}
+@media print{
+  @page{margin:16mm 13mm}
+  .site-nav,.tabbar,.tab-more-menu,.install-banner,.record-tools,.topbar-actions,.toolbar,.map-wrap,#map,.how-overlay,.nav-scrim,.hero-cta-row,.footer-nav,.footer-social,#globeHero,.sheet-handle,.follow-btn,.map-legend,.search-wrap{display:none!important}
+  html,body{background:#fff!important}
+  body{color:#000!important;padding:0!important;font-size:12pt;line-height:1.5}
+  *{background:transparent!important;box-shadow:none!important;text-shadow:none!important}
+  a{color:#000!important}
+  h1,h2,h3,h4,.home-hero h1,.page-wrap h1{color:#000!important}
+  .home-hero,.home-section{max-width:none;padding-left:0;padding-right:0}
+  .page-wrap{max-width:none;padding:0}
+  .print-masthead{display:block;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:18px}
+  .print-masthead .pm-name{display:block;font-family:var(--serif);font-size:20pt;font-weight:700;color:#000}
+  .print-masthead .pm-line{display:block;font-size:10pt;color:#333;margin-top:3px}
+  #weekArticle a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;color:#333;word-break:break-all}
+  .glance-card,.story-card,.calendar-row,.key-date-card,.decision-row,.partner-card{break-inside:avoid}
+  .map-listcol{position:static!important;transform:none!important;max-height:none!important}
+  .sheet-scroll{overflow:visible!important;max-height:none!important}
+  footer{border-top:1px solid #000;margin-top:24px}
+}
+</style>
+
+<script id="record-tools-js-2026-12-04">
+/* Record tools: Print (window.print) and Share (Web Share API with a
+   copy-link fallback). One delegated listener serves every .record-tools bar. */
+(function(){
+  function noteFor(btn){ var bar=btn.closest(".record-tools"); return bar?bar.querySelector(".rt-note"):null; }
+  function copied(btn){ var n=noteFor(btn); if(!n) return; n.textContent="Link copied \u2014 pass it to a neighbor."; setTimeout(function(){ n.textContent=""; },4500); }
+  function fallbackCopy(btn,url){
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(function(){copied(btn);},function(){copied(btn);}); return; }
+    var ta=document.createElement("textarea"); ta.value=url; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); }catch(e){} ta.remove(); copied(btn);
+  }
+  function share(btn){
+    var url=window.location.href;
+    var data={title:document.title,text:"On The Record \u2014 Flagler County government: what was decided, what it costs, and what\u2019s next.",url:url};
+    if(navigator.share){ navigator.share(data).catch(function(err){ if(err&&err.name==="AbortError") return; fallbackCopy(btn,url); }); }
+    else fallbackCopy(btn,url);
+  }
+  document.addEventListener("click",function(e){
+    var t=e.target;
+    var p=t.closest?t.closest("[data-rt-print]"):null;
+    if(p){ window.print(); return; }
+    var sh=t.closest?t.closest("[data-rt-share]"):null;
+    if(sh){ share(sh); }
+  });
+})();
+</script>
 </body>
 </html>
