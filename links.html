@@ -64,6 +64,17 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 .f-btn span{color:#D8C094;margin-left:4px}
 .f-btn:hover{background:#13345F}
 .f-note{margin:14px 0 0;font-size:13px;color:var(--muted)}
+.nl-text{margin:0 0 16px;font-size:15.5px;color:var(--muted);max-width:30em}
+.nl-form{display:flex;gap:10px;flex-wrap:wrap}
+.nl-form input{flex:1 1 220px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--navy);padding:12px 14px;border-radius:0}
+.nl-form button{background:var(--navy);color:#fff;border:1px solid var(--navy);font:inherit;font-weight:600;font-size:15px;padding:12px 20px;cursor:pointer}
+.nl-form button:disabled{opacity:.6;cursor:default}
+.nl-status{margin:12px 0 0;font-size:14px;color:var(--navy)}
+.nl-status:empty{margin:0}
+.nl-status.err{color:#7A1F1A}
+.nl-note{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.nl-note a{color:var(--navy)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 </style>
 </head>
 <body>
@@ -117,6 +128,18 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
       <a href="/templates"><div><b>Free book tools</b><span>Three free downloads from Know Before They Vote</span></div><i aria-hidden="true">&rarr;</i></a>
     </div>
   </section>
+
+  <section aria-labelledby="h-briefing">
+    <h2 id="h-briefing">The Sunday briefing, by email</h2>
+    <p class="nl-text">PublicDocket Weekly and On The Record — the week in Flagler County government, free every Sunday. Leave your email and we will add you to the list.</p>
+    <form class="nl-form" id="nlForm" novalidate>
+      <input type="email" id="nlEmail" placeholder="you@example.com" aria-label="Email address for the Sunday briefing" autocomplete="email">
+      <span class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="nlHp" name="company_website" tabindex="-1" autocomplete="off"></label></span>
+      <button type="submit" id="nlGo">Add me</button>
+    </form>
+    <p class="nl-status" id="nlStatus" role="status"></p>
+    <p class="nl-note">We add new addresses to our Substack list in batches, so your first briefing may take a week or so to arrive. Want it right away? <a href="https://flaglercoastalenterprises.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a>.</p>
+  </section>
 </main>
 
 <footer>
@@ -125,6 +148,26 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
     © 2026 Flagler Coastal Enterprises LLC · Palm Coast, Florida
   </div>
 </footer>
+<script>
+(function(){
+  var form=document.getElementById("nlForm"); if(!form) return;
+  var st=document.getElementById("nlStatus"), btn=document.getElementById("nlGo");
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var addr=document.getElementById("nlEmail").value.trim();
+    st.className="nl-status";
+    if(!addr||addr.indexOf("@")<0){ st.textContent="Please enter your email address first."; st.classList.add("err"); return; }
+    btn.disabled=true; st.textContent="Saving…";
+    fetch("https://fce-forms.coastalenterprises386.workers.dev/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({type:"newsletter",email:addr,company_website:document.getElementById("nlHp").value})}).then(function(r){
+      return r.json().catch(function(){ return {ok:false,errors:["That didn't save. Please try again."]}; }).then(function(j){
+        btn.disabled=false;
+        if(r.ok&&j.ok){ st.textContent="Thanks — your email is saved. We add new addresses in batches, so watch for the next Sunday briefing."; form.reset(); }
+        else { st.textContent=(j.errors&&j.errors[0])||"That didn't save. Please try again."; st.classList.add("err"); }
+      });
+    }).catch(function(){ btn.disabled=false; st.textContent="That didn't save. Please try again."; st.classList.add("err"); });
+  });
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c68d8265fc6d4f238d67c9b7cf71df1e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

@@ -575,6 +575,19 @@ footer{max-width:1180px;margin:0 auto;padding:20px 20px 30px}
 .form-submit:hover{transform:none;background:#13345F}
 .form-thanks{display:none;font-size:14.5px;line-height:1.55;color:var(--navy);background:#F5F1E8;border:1px solid var(--gold2);border-radius:4px;padding:12px 14px;margin:0}
 .form-thanks.show{display:block}
+.form-status{display:none;font-size:14.5px;line-height:1.55;color:#7A1F1A;background:#FBEFEA;border:1px solid #D8A49C;border-radius:4px;padding:12px 14px;margin:0}
+.form-status.show{display:block}
+.form-status.sending{color:#475569;background:#F5F1E8;border-color:var(--line)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.follow-status{font-size:13px;color:#F0A79E;margin:8px 0 0}
+.follow-status:empty{display:none}
+.kd-status{font-size:13px;color:#7A1F1A;margin:8px 0 0}
+.kd-status:empty{display:none}
+.kd-follow .follow-row{margin-top:0}
+.kd-follow input{flex:1;min-width:160px;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid #D6CFC0;border-radius:4px;padding:9px 12px}
+.panel-report .report-form{margin-top:12px;background:rgba(255,255,255,.07);border:1px solid rgba(216,192,148,.45);border-radius:4px;padding:14px;text-align:left}
+.panel-report .report-form .follow-row{margin-top:0}
+.panel-report textarea{display:block;width:100%;box-sizing:border-box;margin-top:8px;font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1.5px solid rgba(216,192,148,.6);border-radius:4px;padding:11px 13px;min-height:76px;resize:vertical}
 .follow-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .follow-row input{flex:1;min-width:180px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid rgba(216,192,148,.6);border-radius:4px;padding:11px 15px}
 .follow-row input:focus{outline:none;border-color:var(--gold2);box-shadow:0 0 0 4px rgba(178,141,87,.25)}
@@ -1223,8 +1236,9 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
       <div id="topicFollowPanel" hidden>
         <p class="follow-copy">Alerts go out when news is posted for this topic — sent personally by the Flagler Coastal team, not an automated blast.</p>
         <div class="follow-row"><input type="email" id="topicFollowEmail" placeholder="you@example.com" aria-label="Email address for topic alerts" autocomplete="email"><button class="btn-follow-topic" id="topicFollowGo" type="button">Follow by email</button></div>
-        <p class="follow-note">This opens your email app with a pre-addressed follow request — nothing is stored on this site.</p>
-        <p class="follow-thanks" id="topicFollowThanks" hidden>Thanks — your email app should open with the follow request addressed to us.</p>
+        <p class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="topicFollowHp" name="company_website" tabindex="-1" autocomplete="off"></label></p>
+        <p class="follow-note">We store your email address to send these alerts, and for nothing else.</p>
+        <p class="follow-thanks" id="topicFollowThanks" hidden>Thanks — you are following this topic.</p>
       </div>
     </div>
     <div class="topic-places"><h2>Places in this topic</h2><div id="topicPlaces"></div></div>
@@ -1321,10 +1335,10 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
   <div class="eyebrow">Privacy</div>
   <h2>Privacy policy</h2>
   <ul>
-    <li><strong>No accounts on this site.</strong> On The Record has no sign-ups, logins or profiles, and the site itself does not collect personal information.</li>
+    <li><strong>No accounts on this site.</strong> On The Record has no sign-ups, logins or profiles. The only personal information we receive is what you type into a form on this site — an error report, a follow signup, a coverage request or a partner inquiry.</li>
     <li><strong>Newsletter subscriptions are handled by Substack</strong> under Substack’s own privacy policy; if you subscribe, your email address is held by Substack, not by this page.</li>
     <li><strong>Visit counting:</strong> We use Cloudflare Web Analytics, which doesn't use cookies or track individual visitors.</li>
-    <li><strong>Error reports, forms and follow signups</strong> open your own email app with a pre-addressed message to our contact email — nothing is sent until you press send, and nothing is stored on this site.</li>
+    <li><strong>Forms are stored by us.</strong> When you send a form on this site, your message goes straight to Flagler Coastal Enterprises and is stored by us so the team can read it and reply. We do not use a third-party email or form service for these forms, and we never sell your information.</li>
   </ul>
 </section>
 </div>
@@ -1345,9 +1359,11 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
         <label>Your email<input type="email" id="covEmail" autocomplete="email" required></label>
         <label>Area / city / county requested<input type="text" id="covArea" placeholder="e.g. Daytona Beach, Volusia County" required></label>
         <label>Anything we should know? (optional)<textarea id="covNote" placeholder="A board, a project, a neighborhood — anything that matters where you are."></textarea></label>
-        <p class="form-disclosure">This opens your email app to send the request — no account, nothing stored on this site.</p>
+        <p class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="covHp" name="company_website" tabindex="-1" autocomplete="off"></label></p>
+        <p class="form-disclosure">The request goes straight to the Flagler Coastal Enterprises team — no account needed. We keep what you type here so we can read it and plan.</p>
         <button class="form-submit" type="submit">Send the request →</button>
-        <p class="form-thanks" id="covThanks" role="status">Thanks — your email app should open with the request addressed to us. Just press send there and we’ll have it.</p>
+        <p class="form-status" id="covStatus" role="status"></p>
+        <p class="form-thanks" id="covThanks" role="status">Thanks — your request is in. Requests are how we choose what opens next.</p>
       </form>
     </section>
   </div>
@@ -1405,9 +1421,11 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
           </select>
         </label>
         <label>Message<textarea id="parMessage" placeholder="What are you working on, and what would help?"></textarea></label>
-        <p class="form-disclosure">This opens your email app to send the inquiry — no account, nothing stored on this site.</p>
+        <p class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="parHp" name="company_website" tabindex="-1" autocomplete="off"></label></p>
+        <p class="form-disclosure">The inquiry goes straight to the Flagler Coastal Enterprises team — no account needed. We keep what you type here so we can read it and reply.</p>
         <button class="form-submit" type="submit">Send the inquiry →</button>
-        <p class="form-thanks" id="parThanks" role="status">Thanks — your email app should open with the inquiry addressed to us. Just press send there and we’ll reply.</p>
+        <p class="form-status" id="parStatus" role="status"></p>
+        <p class="form-thanks" id="parThanks" role="status">Thanks — your inquiry is in. We’ll reply by email.</p>
       </form>
     </section>
   </div>
@@ -2207,7 +2225,6 @@ function cardSourceHTML(f){
   if(p) return 'Source: <a href="'+p.url+'" target="_blank" rel="noopener">Official record ↗</a>';
   return "Source: On The Record research";
 }
-function reportMailto(f){ return "mailto:coastalenterprises386@gmail.com?subject="+encodeURIComponent("Error report: "+f.name); }
 function renderPanel(f){
   var panel=document.getElementById("detailPanel");
   var tags=f.cats.map(function(c){ return '<span class="tag">'+CAT_LABEL[c]+'</span>'; }).join("");
@@ -2224,7 +2241,7 @@ function renderPanel(f){
   '<div class="section-label">Who meets here</div><div class="meets">'+(MEETS[f.id]||'<p>Meeting info not verified yet.</p>')+'</div>'+
   '<div class="section-label">What\'s next</div><div class="next-box"><span class="nb-label">Next</span>'+f.next+'</div>'+(typeof calPanelHTML==="function"?calPanelHTML(f.id):"")+
   '<div class="section-label">Timeline</div><div class="timeline">'+tl+'</div>'+
-  '<div class="panel-actions"><button class="btn btn-share" id="shareBtn" type="button">↗ Share this building</button><button class="btn btn-follow" id="followBtn" type="button" aria-expanded="false">＋ Follow this building</button><button class="btn btn-follow btn-alerts" type="button" data-alert-toggle="'+f.slug+'" aria-pressed="false" hidden>Browser alerts <span class="alert-pill">Off</span></button><a class="btn btn-gold" target="_blank" rel="noopener" href="'+mapsLink(f.mapsQ)+'">Open in Maps ↗</a>'+(hasCoords(f)?'<button class="btn" id="zoomBtn" type="button">Zoom to pin</button>':'')+'</div><div class="alert-note" data-alert-note="'+f.slug+'" role="status" aria-live="polite"></div><div class="share-note" id="shareNote" role="status" aria-live="polite"></div><div class="follow-panel" id="followPanel" hidden><p style="margin:0"><strong>Follow '+f.name+' by email.</strong></p><p style="margin:8px 0 0">Alerts go out when news is posted for this building — sent personally by the Flagler Coastal team, not an automated blast.</p><div class="follow-row"><input type="email" id="followEmail" placeholder="you@example.com" aria-label="Email address for alerts about this building" autocomplete="email"><button class="follow-mail" id="followGo" type="button" style="border:none;cursor:pointer">Follow by email</button></div><p class="follow-note">This opens your email app with a pre-addressed follow request — nothing is stored on this site.</p><p class="follow-thanks" id="followThanks" hidden>Thanks — your email app should open with the follow request addressed to us.</p></div><div class="panel-report"><a href="'+reportMailto(f)+'">Report an error on this card</a></div></div></div>';
+  '<div class="panel-actions"><button class="btn btn-share" id="shareBtn" type="button">↗ Share this building</button><button class="btn btn-follow" id="followBtn" type="button" aria-expanded="false">＋ Follow this building</button><button class="btn btn-follow btn-alerts" type="button" data-alert-toggle="'+f.slug+'" aria-pressed="false" hidden>Browser alerts <span class="alert-pill">Off</span></button><a class="btn btn-gold" target="_blank" rel="noopener" href="'+mapsLink(f.mapsQ)+'">Open in Maps ↗</a>'+(hasCoords(f)?'<button class="btn" id="zoomBtn" type="button">Zoom to pin</button>':'')+'</div><div class="alert-note" data-alert-note="'+f.slug+'" role="status" aria-live="polite"></div><div class="share-note" id="shareNote" role="status" aria-live="polite"></div><div class="follow-panel" id="followPanel" hidden><p style="margin:0"><strong>Follow '+f.name+' by email.</strong></p><p style="margin:8px 0 0">Alerts go out when news is posted for this building — sent personally by the Flagler Coastal team, not an automated blast.</p><div class="follow-row"><input type="email" id="followEmail" placeholder="you@example.com" aria-label="Email address for alerts about this building" autocomplete="email"><button class="follow-mail" id="followGo" type="button" style="border:none;cursor:pointer">Follow by email</button></div><p class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="followHp" name="company_website" tabindex="-1" autocomplete="off"></label></p><p class="follow-note">We store your email address to send these alerts, and for nothing else.</p><p class="follow-status" id="followStatus" role="status"></p><p class="follow-thanks" id="followThanks" hidden>Thanks — you are following this building.</p></div><div class="panel-report"><a href="#" id="reportToggle">Report an error on this card</a><div class="report-form" id="reportForm" hidden><div class="follow-row"><input type="email" id="reportEmail" placeholder="Your email (optional)" aria-label="Your email (optional)" autocomplete="email"></div><textarea id="reportMsg" placeholder="What looks wrong on this card?" aria-label="What looks wrong on this card?"></textarea><p class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="reportHp" name="company_website" tabindex="-1" autocomplete="off"></label></p><div style="margin-top:10px"><button class="follow-mail" id="reportGo" type="button" style="border:none;cursor:pointer">Send the report</button></div><p class="follow-status" id="reportStatus" role="status"></p></div></div></div></div>';
   refreshMapSize(80); /* panel opening changes the map's box (F) */
   var pcb=document.getElementById("panelClose");
   if(pcb) pcb.addEventListener("click",function(){ closePanel(); });
@@ -2239,10 +2256,18 @@ function renderPanel(f){
   if(fgo) fgo.addEventListener("click",function(){
     var em=document.getElementById("followEmail");
     var addr=em?em.value.trim():"";
-    var body="Please send me an email alert when "+f.name+" ("+f.address+") has news."+(addr?("\n\nAlert this address: "+addr):"");
-    var _ma=document.createElement("a"); _ma.href="mailto:coastalenterprises386@gmail.com?subject="+encodeURIComponent("Follow: "+f.name)+"&body="+encodeURIComponent(body); document.body.appendChild(_ma); _ma.click(); _ma.remove();
-    var th=document.getElementById("followThanks"); if(th) th.hidden=false;
+    var st=document.getElementById("followStatus");
+    var th=document.getElementById("followThanks");
+    if(!addr||addr.indexOf("@")<0){ if(st) st.textContent="Please enter your email address first."; if(em) em.focus(); return; }
+    fgo.disabled=true; if(st) st.textContent="Sending…";
+    postToForms({type:"follow",email:addr,subject:f.name,context:"building",company_website:fieldVal("followHp")}).then(function(){
+      fgo.disabled=false; if(st) st.textContent="";
+      if(th){ th.textContent="Thanks — you are following "+f.name+". Alerts will come to "+addr+"."; th.hidden=false; }
+    }).catch(function(err){
+      fgo.disabled=false; if(st) st.textContent=(err&&err.message)||"That didn't send. Please try again.";
+    });
   });
+  wireReportForm(f.name);
   if(window.__otrPushAlerts) window.__otrPushAlerts.refresh();
 }
 function bouncePin(id){
@@ -2372,7 +2397,7 @@ function renderCards(){
     var bc=f.active?"badge-news":(f.badge.indexOf("UP NEXT")===0?"badge-next":"badge-quiet");
     var cardUpdate=f.active?f.headline:"No new activity this week.";
     var addrLine=hasCoords(f)?(f.address+' · '+f.short):'Location pending verification';
-    return '<div class="card-cell"><button class="card'+(f.id===selectedId?' active':'')+'" data-id="'+f.id+'" style="animation-delay:'+(i*0.05)+'s"><div class="ic" aria-hidden="true">'+facIcon(f)+'</div><div class="card-top"><h4>'+f.name+'</h4><span class="badge '+bc+'">'+(SCHOOL_SITES[f.id]&&f.id!==43?'<a class="grade-link" href="'+FLDOE_URL+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">'+f.badge+'</a>':f.badge)+'</span></div><p>'+cardUpdate+'</p>'+(f.moneyAmount?'<span class="money-amount">'+moneyDisplayHTML(f)+'</span>':'')+(f.devStatus?'<span class="status-label">'+f.devStatus+'</span>':'')+'<span class="card-src">'+cardSourceHTML(f)+'</span><div class="addr">'+addrLine+'</div></button><a class="report-link" href="'+reportMailto(f)+'">Report an error</a></div>';
+    return '<div class="card-cell"><button class="card'+(f.id===selectedId?' active':'')+'" data-id="'+f.id+'" style="animation-delay:'+(i*0.05)+'s"><div class="ic" aria-hidden="true">'+facIcon(f)+'</div><div class="card-top"><h4>'+f.name+'</h4><span class="badge '+bc+'">'+(SCHOOL_SITES[f.id]&&f.id!==43?'<a class="grade-link" href="'+FLDOE_URL+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">'+f.badge+'</a>':f.badge)+'</span></div><p>'+cardUpdate+'</p>'+(f.moneyAmount?'<span class="money-amount">'+moneyDisplayHTML(f)+'</span>':'')+(f.devStatus?'<span class="status-label">'+f.devStatus+'</span>':'')+'<span class="card-src">'+cardSourceHTML(f)+'</span><div class="addr">'+addrLine+'</div></button><a class="report-link" href="#" data-report-for="'+f.id+'">Report an error</a></div>';
   }).join("");
   wrap.querySelectorAll(".card").forEach(function(btn){
     btn.addEventListener("click",function(){ selectFacility(parseInt(btn.getAttribute("data-id"),10),true); });
@@ -2403,7 +2428,7 @@ function renderList(){
     var updateLine=f.active?f.headline:"No new activity this week.";
     var subLine=f.active?"":'<span class="lcard-empty">'+f.headline+'</span>';
     var lAddr=hasCoords(f)?('<span class="lcard-addr">'+f.address+'</span>'):'<span class="lcard-addr lcard-pending">Location pending verification</span>';
-    return '<div class="lcard-cell"><button class="lcard'+(f.id===selectedId?' active':'')+'" data-id="'+f.id+'" style="animation-delay:'+(i*0.04)+'s"><span class="lcard-ic" aria-hidden="true">'+facIcon(f)+'</span><span class="lcard-main"><span class="lcard-top"><span class="lcard-name">'+f.name+'</span>'+badge+'</span><span class="lcard-org">'+f.type+'</span><span class="lcard-head">'+updateLine+'</span>'+subLine+'<span class="lcard-src">'+cardSourceHTML(f)+'</span>'+lAddr+'</span><span class="lcard-arrow" aria-hidden="true">→</span></button><a class="report-link" href="'+reportMailto(f)+'">Report an error</a></div>';
+    return '<div class="lcard-cell"><button class="lcard'+(f.id===selectedId?' active':'')+'" data-id="'+f.id+'" style="animation-delay:'+(i*0.04)+'s"><span class="lcard-ic" aria-hidden="true">'+facIcon(f)+'</span><span class="lcard-main"><span class="lcard-top"><span class="lcard-name">'+f.name+'</span>'+badge+'</span><span class="lcard-org">'+f.type+'</span><span class="lcard-head">'+updateLine+'</span>'+subLine+'<span class="lcard-src">'+cardSourceHTML(f)+'</span>'+lAddr+'</span><span class="lcard-arrow" aria-hidden="true">→</span></button><a class="report-link" href="#" data-report-for="'+f.id+'">Report an error</a></div>';
   }).join("");
   wrap.querySelectorAll(".lcard").forEach(function(btn){
     btn.addEventListener("click",function(){
@@ -2564,7 +2589,7 @@ function renderProjectPanel(p){
   '<div class="panel-body"><div class="section-label">Timeline — every vote on record</div><div class="timeline">'+tl+'</div>'+
   '<div class="section-label">Sources</div><div class="proj-srcs">'+srcs+'</div>'+
   '<div class="panel-actions">'+(f?'<button class="btn btn-share" id="projBuildingBtn" type="button">See the building card →</button>':'')+'<a class="btn btn-gold" target="_blank" rel="noopener" href="'+mapsLink(p.name+" "+p.location+" FL")+'">Open in Maps ↗</a>'+(!f?'<button class="btn" id="projZoomBtn" type="button">Zoom to pin</button>':'')+'</div>'+
-  '<div class="panel-report"><a href="mailto:coastalenterprises386@gmail.com?subject='+encodeURIComponent("Error report: "+p.name)+'">Report an error on this card</a></div></div></div>';
+  '<div class="panel-report"><a href="#" id="reportToggle">Report an error on this card</a><div class="report-form" id="reportForm" hidden><div class="follow-row"><input type="email" id="reportEmail" placeholder="Your email (optional)" aria-label="Your email (optional)" autocomplete="email"></div><textarea id="reportMsg" placeholder="What looks wrong on this card?" aria-label="What looks wrong on this card?"></textarea><p class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="reportHp" name="company_website" tabindex="-1" autocomplete="off"></label></p><div style="margin-top:10px"><button class="follow-mail" id="reportGo" type="button" style="border:none;cursor:pointer">Send the report</button></div><p class="follow-status" id="reportStatus" role="status"></p></div></div></div></div>';
   refreshMapSize(80);
   var pcb=document.getElementById("panelClose");
   if(pcb) pcb.addEventListener("click",function(){ closePanel(); });
@@ -2572,6 +2597,7 @@ function renderProjectPanel(p){
   if(bb&&f) bb.addEventListener("click",function(){ selectFacility(f.id,true); });
   var zb=document.getElementById("projZoomBtn");
   if(zb) zb.addEventListener("click",function(){ var c=projectCoords(p); if(map&&c) map.flyTo(c,14,{duration:reduced?0:1,easeLinearity:0.12}); var mw=document.querySelector(".map-wrap"); if(mw) mw.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"}); });
+  wireReportForm(p.name);
 }
 function closePanel(skipScroll){
   window.__panelAutoDefault=null; /* a deliberate close takes ownership of the panel state (bootApp re-arms it after imposing the mobile boot default) */
@@ -3535,7 +3561,6 @@ function renderArchive(){
   wrap.innerHTML=html;
 }
 /* ---------- Topics ---------- */
-function followMailto(label){ return "mailto:coastalenterprises386@gmail.com?subject="+encodeURIComponent("Follow: "+label)+"&body="+encodeURIComponent("Please send me an email alert about: "+label); }
 function shortNext(f){ var t=String(f.next||""); if(t.length>110) t=t.slice(0,107).replace(/[\s,;]+$/,"")+"…"; return t; }
 function renderTopic(t){
   currentTopicKey=t;
@@ -3579,7 +3604,7 @@ function renderTopic(t){
     if(t==="community"){
       kd.innerHTML='<h2 class="section-h">Key dates</h2><div class="quiet-line"><strong>Library Board of Trustees</strong> — meets monthly; the next date has not been posted yet. Check the library site for the posting.</div>';
     } else if(dates.length){
-      kd.innerHTML='<h2 class="section-h">Key dates</h2><div class="key-dates">'+dates.map(function(d){return '<div class="key-date-card"><span class="kd-date">'+d.date+(d.time?' · '+d.time:'')+'</span><h4>'+d.title+'</h4><a class="follow-btn" href="'+followMailto(d.follow)+'">＋ Follow</a></div>';}).join("")+'</div>';
+      kd.innerHTML='<h2 class="section-h">Key dates</h2><div class="key-dates">'+dates.map(function(d){return '<div class="key-date-card"><span class="kd-date">'+d.date+(d.time?' · '+d.time:'')+'</span><h4>'+d.title+'</h4><button class="follow-btn" type="button" data-kdfollow="'+escT(d.follow)+'">＋ Follow</button><div class="kd-follow" hidden><div class="follow-row"><input type="email" placeholder="you@example.com" aria-label="Email address for alerts about this date" autocomplete="email"><button class="follow-btn" type="button" data-kdgo="'+escT(d.follow)+'" style="margin-top:0">Follow</button></div><p class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></p><p class="kd-status" role="status"></p></div></div>';}).join("")+'</div>';
     } else kd.innerHTML="";
   }
   // Stories: places with news first, as full cards
@@ -3668,30 +3693,98 @@ function renderCoverage(){
   });
   wrap.innerHTML=html;
 }
-/* ---------- Mailto forms (no backend: the visitor's email app sends) ---------- */
-var CONTACT_EMAIL="coastalenterprises386@gmail.com";
-function openMailto(subject,lines){
-  var a=document.createElement("a"); a.href="mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(lines.join("\n")); document.body.appendChild(a); a.click(); a.remove();
+/* ---------- Site forms (fce-forms backend: submissions are stored by
+   Flagler Coastal Enterprises and read by the team — no email app) ---------- */
+var FORMS_URL="https://fce-forms.coastalenterprises386.workers.dev/submit";
+function postToForms(payload){
+  return fetch(FORMS_URL,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)}).then(function(r){
+    return r.json().catch(function(){ return {ok:false,errors:["That didn't send. Please try again."]}; }).then(function(j){
+      if(!r.ok||!j.ok) throw new Error((j.errors&&j.errors[0])||"That didn't send. Please try again.");
+      return j;
+    });
+  });
 }
 function fieldVal(id){ var el=document.getElementById(id); return el?el.value.trim():""; }
+function formFail(st,btn,btnText,err){
+  if(st){ st.textContent=(err&&err.message)||"That didn't send. Please try again."; st.classList.add("show"); st.classList.remove("sending"); }
+  if(btn){ btn.disabled=false; if(btnText) btn.textContent=btnText; }
+}
+function wireReportForm(subject){
+  var tg=document.getElementById("reportToggle"), fm=document.getElementById("reportForm");
+  if(tg&&fm) tg.addEventListener("click",function(e){
+    e.preventDefault();
+    var open=fm.hidden; fm.hidden=!open;
+    if(open){ fm.scrollIntoView({behavior:reduced?"auto":"smooth",block:"nearest"}); var m=document.getElementById("reportMsg"); if(m) m.focus(); }
+  });
+  var go=document.getElementById("reportGo");
+  if(go) go.addEventListener("click",function(){
+    var msg=fieldVal("reportMsg"), st=document.getElementById("reportStatus");
+    if(!msg){ if(st) st.textContent="Please say a word about what looks wrong first."; var m2=document.getElementById("reportMsg"); if(m2) m2.focus(); return; }
+    go.disabled=true; if(st) st.textContent="Sending…";
+    postToForms({type:"error-report",site:"on-the-record",subject:subject,page:location.href,email:fieldVal("reportEmail"),message:msg,company_website:fieldVal("reportHp")}).then(function(){
+      go.disabled=false;
+      if(st) st.textContent="Thanks — your report is in. We will check it against the source.";
+      var m=document.getElementById("reportMsg"); if(m) m.value="";
+    }).catch(function(err){
+      go.disabled=false; if(st) st.textContent=(err&&err.message)||"That didn't send. Please try again.";
+    });
+  });
+}
+/* Card "Report an error" links and key-date "Follow" buttons are rendered
+   dynamically, so they are wired by delegation. */
+document.addEventListener("click",function(e){
+  var t=e.target;
+  var rl=t.closest?t.closest("[data-report-for]"):null;
+  if(rl){
+    e.preventDefault();
+    selectFacility(parseInt(rl.getAttribute("data-report-for"),10),true);
+    setTimeout(function(){ var tg=document.getElementById("reportToggle"); if(tg) tg.click(); },80);
+    return;
+  }
+  var kb=t.closest?t.closest("[data-kdfollow]"):null;
+  if(kb){
+    var card=kb.closest(".key-date-card"), row=card?card.querySelector(".kd-follow"):null;
+    if(row){ var open=row.hidden; row.hidden=!open; kb.textContent=open?"− Follow":"＋ Follow"; if(open){ var inp=row.querySelector("input[type=email]"); if(inp) inp.focus(); } }
+    return;
+  }
+  var kg=t.closest?t.closest("[data-kdgo]"):null;
+  if(kg){
+    var card2=kg.closest(".key-date-card"); if(!card2) return;
+    var inp2=card2.querySelector("input[type=email]"), hp2=card2.querySelector("input[name=company_website]"), st2=card2.querySelector(".kd-status");
+    var addr=inp2?inp2.value.trim():"";
+    if(!addr||addr.indexOf("@")<0){ if(st2) st2.textContent="Please enter your email address first."; if(inp2) inp2.focus(); return; }
+    kg.disabled=true; if(st2) st2.textContent="Sending…";
+    postToForms({type:"follow",email:addr,subject:kg.getAttribute("data-kdgo"),context:"key date",company_website:hp2?hp2.value:""}).then(function(){
+      kg.disabled=false; if(st2) st2.textContent="Thanks — you are following this date. Alerts will come to "+addr+".";
+    }).catch(function(err){
+      kg.disabled=false; if(st2) st2.textContent=(err&&err.message)||"That didn't send. Please try again.";
+    });
+  }
+});
 function wirePhase4Forms(){
   var cf=document.getElementById("coverageForm");
   if(cf) cf.addEventListener("submit",function(e){
     e.preventDefault();
-    var area=fieldVal("covArea");
-    var lines=["Coverage request from the On The Record website.","","Name: "+fieldVal("covName"),"Email: "+fieldVal("covEmail"),"Area requested: "+area];
-    var note=fieldVal("covNote"); if(note) lines.push("Note: "+note);
-    openMailto("Coverage request: "+area,lines);
-    var th=document.getElementById("covThanks"); if(th) th.classList.add("show");
+    var btn=cf.querySelector(".form-submit"), st=document.getElementById("covStatus"), th=document.getElementById("covThanks");
+    if(btn){ btn.disabled=true; btn.textContent="Sending…"; }
+    if(st){ st.textContent="Sending…"; st.classList.add("show","sending"); }
+    postToForms({type:"request-area",name:fieldVal("covName"),email:fieldVal("covEmail"),area:fieldVal("covArea"),message:fieldVal("covNote"),company_website:fieldVal("covHp")}).then(function(){
+      if(st){ st.textContent=""; st.classList.remove("show","sending"); }
+      if(th) th.classList.add("show");
+      cf.reset(); if(btn){ btn.disabled=false; btn.textContent="Send the request →"; }
+    }).catch(function(err){ formFail(st,btn,"Send the request →",err); });
   });
   var pf=document.getElementById("partnerForm");
   if(pf) pf.addEventListener("submit",function(e){
     e.preventDefault();
-    var interest=fieldVal("parInterest");
-    var lines=["Partner inquiry from the On The Record website.","","Name: "+fieldVal("parName"),"Business: "+(fieldVal("parBusiness")||"—"),"Email: "+fieldVal("parEmail"),"Interested in: "+interest];
-    var msg=fieldVal("parMessage"); if(msg) lines.push("","Message: "+msg);
-    openMailto("Partner inquiry: "+interest,lines);
-    var th=document.getElementById("parThanks"); if(th) th.classList.add("show");
+    var btn=pf.querySelector(".form-submit"), st=document.getElementById("parStatus"), th=document.getElementById("parThanks");
+    if(btn){ btn.disabled=true; btn.textContent="Sending…"; }
+    if(st){ st.textContent="Sending…"; st.classList.add("show","sending"); }
+    postToForms({type:"sponsor",site:"on-the-record",name:fieldVal("parName"),business:fieldVal("parBusiness"),email:fieldVal("parEmail"),interest:fieldVal("parInterest"),message:fieldVal("parMessage"),company_website:fieldVal("parHp")}).then(function(){
+      if(st){ st.textContent=""; st.classList.remove("show","sending"); }
+      if(th) th.classList.add("show");
+      pf.reset(); if(btn){ btn.disabled=false; btn.textContent="Send the inquiry →"; }
+    }).catch(function(err){ formFail(st,btn,"Send the inquiry →",err); });
   });
   var tb=document.getElementById("topicFollowBtn"), tp=document.getElementById("topicFollowPanel");
   if(tb&&tp) tb.addEventListener("click",function(){ var open=tp.hidden; tp.hidden=!open; tb.setAttribute("aria-expanded",open?"true":"false"); tb.textContent=open?"− Follow this topic":"＋ Follow this topic"; });
@@ -3699,9 +3792,14 @@ function wirePhase4Forms(){
   if(tg) tg.addEventListener("click",function(){
     var title=(TOPIC_META[currentTopicKey]||{}).title||"this topic";
     var addr=fieldVal("topicFollowEmail");
-    var body="Please send me an email alert when there is news in the "+title+" topic on On The Record."+(addr?("\n\nAlert this address: "+addr):"");
-    openMailto("Follow topic: "+title,body.split("\n"));
-    var th=document.getElementById("topicFollowThanks"); if(th) th.hidden=false;
+    var th=document.getElementById("topicFollowThanks");
+    if(!addr||addr.indexOf("@")<0){ if(th){ th.textContent="Please enter your email address first."; th.hidden=false; } return; }
+    tg.disabled=true; if(th){ th.textContent="Sending…"; th.hidden=false; }
+    postToForms({type:"follow",email:addr,subject:title,context:"topic",company_website:fieldVal("topicFollowHp")}).then(function(){
+      tg.disabled=false; if(th) th.textContent="Thanks — you are following "+title+". Alerts will come to "+addr+".";
+    }).catch(function(err){
+      tg.disabled=false; if(th) th.textContent=(err&&err.message)||"That didn't send. Please try again.";
+    });
   });
 }
 var currentTopicKey="meetings";
