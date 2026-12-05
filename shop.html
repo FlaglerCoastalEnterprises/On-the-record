@@ -57,6 +57,20 @@ footer{border-top:1px solid var(--rule);padding:26px 0 40px;font-size:13px;color
 footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 footer nav a{color:var(--navy);text-decoration:none;font-weight:500}
 footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
+
+.sets{border-top:1px solid var(--rule);padding:32px 0 40px}
+.sets h2{margin:0 0 8px;font-family:var(--serif);font-weight:600;font-size:24px;color:var(--navy)}
+.sets .sets-lede{margin:0 0 22px;font-size:15px;color:var(--muted);max-width:640px}
+.set-grid{display:grid;gap:16px}
+@media(min-width:860px){.set-grid{grid-template-columns:repeat(3,1fr);gap:24px}}
+.set{border:1px solid var(--rule);padding:20px}
+.set h3{margin:0 0 4px;font-family:var(--serif);font-weight:600;font-size:19px;color:var(--navy);line-height:1.3}
+.set .set-total{font-size:15px;font-weight:600;color:var(--ink);margin:0 0 12px}
+.set ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.set ul a{display:flex;justify-content:space-between;gap:12px;text-decoration:none;font-size:14.5px;color:var(--navy)}
+.set ul a:hover{text-decoration:underline;text-underline-offset:3px}
+.set ul a span:last-child{color:var(--ink);font-weight:600;white-space:nowrap}
+.set .set-note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
 @media(max-width:420px){.brand span{font-size:15px}.brand img{width:36px}.bar nav a{margin-left:12px;font-size:13.5px}}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 </style>
@@ -141,6 +155,43 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
         <div class="ph"><img src="https://imgproxy.fourthwall.dev/9w6Oi0hMPqXpB4z-9veFTDX_rNM9hk38kFD4Ig3r_xY/w:1920/sm:1/enc/yL8pHzTJ2eXL08I4/UVsMK4JVhdpTd_M-/1b180Xg25g-lTCnr/gkt2tIRPnQRfTlWM/2mP3HHgYwsSF79Oz/_gAnK9OHyOh76jCV/n4QJYU_FJHLMri97/IihnmGCyGRLSDHl1/kz9rMj78AtHo1DgK/hSyvfD9bBhKDKIa2/nGnx_669zKqp4dw7/zR6t3G_CLo2c1j_n/stLV2vu9Wb8iMjCI/kjDGx4zztpRXeirb/OUs9xU7GVLw.jpg" alt="OTR sticker" loading="lazy" width="768" height="1024"></div>
         <b>OTR Sticker</b><span class="price">$5.00</span>
       </a>
+  </section>
+
+
+  <section class="sets" aria-label="Sets">
+    <h2>Sets</h2>
+    <p class="sets-lede">Three ready-made combinations, priced at exactly the sum of their pieces — the same total as buying each piece on its own. Tap a piece to open it in the store.</p>
+    <div class="set-grid">
+    <div class="set">
+      <h3>Local Pride Starter</h3>
+      <p class="set-total">$57.00</p>
+      <ul>
+        <li><a data-store-link data-path="/products/flagler-coastal-heavyweight-tee-2" href="#"><span>Flagler Coastal Heavyweight Tee</span><span>$33.00</span></a></li>
+        <li><a data-store-link data-path="/products/flagler-coastal-mug" href="#"><span>Flagler Coastal Mug</span><span>$16.00</span></a></li>
+        <li><a data-store-link data-path="/products/flagler-coastal-sticker" href="#"><span>Flagler Coastal Sticker</span><span>$8.00</span></a></li>
+      </ul>
+      <p class="set-note">$33.00 + $16.00 + $8.00 = $57.00</p>
+    </div>
+    <div class="set">
+      <h3>On The Record Reader Set</h3>
+      <p class="set-total">$78.00</p>
+      <ul>
+        <li><a data-store-link data-path="/products/on-the-record-hoodie" href="#"><span>On The Record Hoodie</span><span>$50.00</span></a></li>
+        <li><a data-store-link data-path="/products/on-the-record-hardcover-journal" href="#"><span>On The Record Hardcover Journal</span><span>$23.00</span></a></li>
+        <li><a data-store-link data-path="/products/otr-sticker" href="#"><span>OTR Sticker</span><span>$5.00</span></a></li>
+      </ul>
+      <p class="set-note">$50.00 + $23.00 + $5.00 = $78.00</p>
+    </div>
+    <div class="set">
+      <h3>Work Day Set</h3>
+      <p class="set-total">$65.00</p>
+      <ul>
+        <li><a data-store-link data-path="/products/flagler-coastal-work-polo-2" href="#"><span>Flagler Coastal Work Polo</span><span>$30.00</span></a></li>
+        <li><a data-store-link data-path="/products/flagler-coastal-tumbler" href="#"><span>Flagler Coastal Tumbler</span><span>$35.00</span></a></li>
+      </ul>
+      <p class="set-note">$30.00 + $35.00 = $65.00</p>
+    </div>
+    </div>
   </section>
 
   <section class="note" aria-label="About our products">
