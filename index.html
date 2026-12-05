@@ -449,6 +449,27 @@ footer{max-width:1180px;margin:0 auto;padding:20px 20px 30px}
 .story-card .sc-src a{color:var(--gold-dark);font-weight:600}
 .sc-link{margin-top:12px;font-weight:700;font-size:14px;color:var(--navy);text-decoration:none}
 .sc-link:hover{text-decoration:underline;text-underline-offset:3px}
+.story-card .sc-meta{display:block;font-size:12.5px;color:#5B6577;margin-top:5px}
+.story-card .sc-why,.story-card .sc-next{flex:0;font-size:14.5px;line-height:1.55;color:#3B475C}
+.story-card .sc-why strong,.story-card .sc-next strong{color:var(--navy)}
+.door-actions{border:1px solid var(--line);background:#fff;margin:18px 0 0}
+.door-actions .da-row{display:flex;gap:10px;align-items:baseline;padding:13px 16px;font-size:15.5px;line-height:1.5;color:#334155;text-decoration:none;border-top:1px solid var(--line)}
+.door-actions .da-row:first-child{border-top:0}
+.door-actions .da-row strong{color:var(--navy);white-space:nowrap}
+.door-actions a.da-row:hover{background:#FAF9F6}
+.budget-entry-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:#fff;margin-top:16px}
+.budget-entry-cell{padding:16px;border-left:1px solid var(--line)}
+.budget-entry-cell:first-child{border-left:0}
+.budget-entry-cell .be-name{font-size:13px;font-weight:700;color:var(--navy)}
+.budget-entry-cell .be-total{font-family:"Source Serif 4",Georgia,serif;font-size:23px;color:var(--navy);margin-top:6px}
+.budget-entry-cell .be-meta{font-size:12.5px;color:#5B6577;margin-top:4px;line-height:1.5}
+.budget-entry-note{font-size:15px;line-height:1.6;color:#3B475C;margin:14px 0 0}
+@media(max-width:760px){.budget-entry-grid{grid-template-columns:1fr 1fr}.budget-entry-cell{border-left:0;border-top:1px solid var(--line)}.budget-entry-cell:nth-child(-n+2){border-top:0}.budget-entry-cell:nth-child(even){border-left:1px solid var(--line)}}
+.bygov{margin-top:28px}
+.bygov-board{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-weight:600;color:var(--navy);margin:20px 0 4px}
+.bygov-row{padding:9px 0;border-bottom:1px solid var(--line)}
+.bygov-row a{color:#334155;text-decoration:none;font-size:15.5px;line-height:1.5}
+.bygov-row a:hover{text-decoration:underline;text-underline-offset:3px}
 .map-preview{background:var(--navy);color:#fff;padding:26px 24px;position:relative;overflow:hidden;}
 .map-preview:before{content:"";position:absolute;inset:0;background:rgba(216,192,148,.22);pointer-events:none}
 .map-preview h3{font-family:"Source Serif 4","Merriweather",Georgia,serif;font-size:var(--h-lg);margin:8px 0 0;line-height:1.15;position:relative}
@@ -1041,6 +1062,12 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
     <p class="hero-trust">Free and nonpartisan — every story names its source.</p>
   </section>
   <div class="record-tools record-tools-home" role="group" aria-label="Record tools"><span class="rt-label">Take the record with you</span><div class="rt-actions"><button type="button" class="rt-btn" data-rt-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this page</button><button type="button" class="rt-btn rt-btn-ghost" data-rt-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>Share</button></div><span class="rt-note" role="status" aria-live="polite"></span></div>
+  <div class="door-actions" role="group" aria-label="What you can do on On The Record">
+    <a class="da-row" href="#/week"><strong>Add to calendar</strong><span>Every upcoming meeting on the briefing page has a one-tap button that adds it to your own calendar.</span></a>
+    <a class="da-row" href="#/map"><strong>Follow for outcomes</strong><span>Open any building on the map and tap Follow — you get an alert when news or an outcome is posted there.</span></a>
+    <a class="da-row" href="#/week"><strong>This week by government</strong><span>The week’s items grouped by board and agency — a plain list, no map required. It is on the briefing page, under the calendar.</span></a>
+    <div class="da-row"><strong>Print, share, download</strong><span>Use the Print button above to print this page or save a clean copy as a PDF; Share sends a link.</span></div>
+  </div>
   <div class="home-pane-toggle" role="group" aria-label="Choose map or briefing view">
     <button class="home-pane-btn" type="button" data-home-pane="map" aria-pressed="true">Map</button>
     <button class="home-pane-btn" type="button" data-home-pane="briefing" aria-pressed="false">Briefing</button>
@@ -1061,7 +1088,7 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
         <div class="home-glance-grid">
           <div class="home-glance-item"><span class="hg-num">2</span><span class="hg-label">board meetings this week</span></div>
           <div class="home-glance-item"><span class="hg-num">47</span><span class="hg-label">places mapped</span></div>
-          <div class="home-glance-item"><span class="hg-num">3</span><span class="hg-label">top stories this week</span></div>
+          <div class="home-glance-item"><span class="hg-num" id="hgTopStories">3</span><span class="hg-label">top stories this week</span></div>
         </div>
       </section>
       <section class="home-section" aria-label="This week's top stories">
@@ -1072,6 +1099,19 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
       <div id="glanceSlot"></div>
     </div>
   </div>
+  <section class="home-section budget-entry" aria-label="Follow the Money — the local budgets">
+    <div class="eyebrow">Follow the Money</div>
+    <h2 class="home-h2">What Flagler’s governments adopted for 2026–27</h2>
+    <p class="budget-entry-note" style="margin-top:8px">Every adopted total, traced to the document it came from — plus what has changed since adoption, and what has actually been spent.</p>
+    <div class="budget-entry-grid">
+      <div class="budget-entry-cell"><div class="be-name">Flagler County</div><div class="be-total">$333,288,593</div><div class="be-meta">Adopted Sep. 14, 2026 · Resolution 2026-53</div></div>
+      <div class="budget-entry-cell"><div class="be-name">Palm Coast</div><div class="be-total">$533,947,885</div><div class="be-meta">Adopted Sep. 23, 2026 · Resolutions 2026-124 / 2026-125</div></div>
+      <div class="budget-entry-cell"><div class="be-name">Bunnell</div><div class="be-total">$43,209,475</div><div class="be-meta">Adopted Sep. 28, 2026 · Resolution 2026-15</div></div>
+      <div class="budget-entry-cell"><div class="be-name">Flagler Beach</div><div class="be-total">$44,493,404</div><div class="be-meta">Adopted Sep. 24, 2026 · Resolution 2026-69</div></div>
+    </div>
+    <p class="budget-entry-note">Since adoption: on Nov. 16, Flagler County’s annual carry-forward added <strong>$130,559,368</strong> — purchase orders, projects and grants from last year, re-appropriated. No other government has amended its FY2026-27 budget. <strong>As of November 29, 2026.</strong></p>
+    <div class="support-actions"><a class="btn-hero" href="/budget">Follow the Money →</a></div>
+  </section>
   <section class="home-section trust-section" aria-labelledby="trustTitle">
     <div class="eyebrow">How we report</div>
     <h3 id="trustTitle">Every fact, traced to its source.</h3>
@@ -3343,7 +3383,7 @@ function applyExternalData(fac,week,past,projects){
     FACILITIES.forEach(function(f){ f.slug=SLUGS[f.id]||("building-"+f.id); });
     week.items.forEach(function(it){
       var f=facilityById(it.facilityId); if(!f) return;
-      ["active","badge","headline","bullets","next","timeline"].forEach(function(k){ if(it[k]!==undefined) f[k]=it[k]; });
+      ["active","badge","headline","bullets","next","timeline","board","storyDate","why","cardNext","checked","sourceName","sourceUrl"].forEach(function(k){ if(it[k]!==undefined) f[k]=it[k]; });
     });
     if(week.id) WEEK_META.id=week.id;
     if(week.label) WEEK_META.label=week.label;
@@ -3536,10 +3576,36 @@ function pickTopStories(){
   }
   return picked.slice(0,3);
 }
+/* ---------- Story card fields (utility pass) ----------
+   Mirrors the card fields carried on the current week's items in
+   data/weeks/<id>.json (board, storyDate, why, cardNext, checked,
+   sourceName, sourceUrl). The weekly load copies those fields onto the
+   facilities; STORY_META is the embedded fallback in the same shape. */
+var STORY_META={"3": {"board": "Palm Coast City Council", "storyDate": "Tue, Dec. 1, 2026", "why": "How the council treats its own pay is the opening move in a bigger fight: closing the city’s Amendment 3 shortfall, which one member put at about $12.5 million, without raising taxes.", "cardNext": "Workshop Tue, Dec. 8, 9:00 a.m., and a business meeting Tue, Dec. 15, 9:00 a.m. The council agreed to take up the Amendment 3 budget-cut discussion at an upcoming meeting.", "checked": "Dec. 4, 2026", "sourceName": "City of Palm Coast — Dec. 1, 2026 City Council meeting agenda", "sourceUrl": "https://www.palmcoast.gov/newsroom/home/details/city-council-business-meeting-on-tuesday-december-1-2026-at-6-00-p-m"}, "1": {"board": "Flagler County Commission", "storyDate": "Nov. 9, 2026 workshop", "why": "Amendment 3’s larger homestead exemption starts with 2027 tax bills. The county says the lost revenue could mean cuts, layoffs, or new fees — decided in next year’s budget.", "cardNext": "County Commission meets Mon, Dec. 7, 9:00 a.m. — the Flagler 2050 plan adoption hearing, plus a 9:30 a.m. hearing on collecting fire-rescue assessments on the tax bill.", "checked": "Dec. 4, 2026", "sourceName": "Flagler County Tax Collector — Property Tax Reform: Amendment 3", "sourceUrl": "https://www.flaglertax.gov/property-tax-reform-amendment-3/"}, "21": {"board": "Flagler County Emergency Management", "storyDate": "Updated Nov. 27, 2026", "why": "Flagler homes and businesses are still recovering from the November floods. What aid exists — and what doesn’t — decides who can afford to rebuild.", "cardNext": "Report flood damage through the county’s online damage assessment tool or at 386-313-4200. The no-wake order stays in effect until rescinded; flood-recovery grants are tracked at the Dec. 15 mitigation meeting.", "checked": "Dec. 4, 2026", "sourceName": "FEMA — Major Disaster Declaration, Nov. 27, 2026", "sourceUrl": "https://www.fema.gov/press-release/20261127/president-donald-j-trump-approves-major-disaster-declaration-florida"}, "10": {"board": "Flagler County Sheriff's Office", "storyDate": "End of October 2026", "why": "The return is the first public accounting of the federal detention money that flowed through the Sheriff’s Office — and it feeds the county’s debate over a new tax for policing.", "cardNext": "Watch whether the Sheriff’s proposed dedicated property tax — and the special taxing district for countywide policing — reaches a formal agenda.", "checked": "Dec. 4, 2026", "sourceName": "FlaglerLive — reporting by Pierre Tristam", "sourceUrl": "https://flaglerlive.com/reversion-ice/"}};
+var BOARD_BY_ID={1:"Flagler County Commission",2:"Flagler County courts",3:"Palm Coast City Council",4:"Flagler County School Board",6:"Bunnell City Commission",7:"Flagler Beach City Commission",8:"Flagler Beach City Commission",10:"Flagler County Sheriff's Office",18:"City of Palm Coast",21:"Flagler County Emergency Management",28:"City of Palm Coast",29:"City of Palm Coast",30:"City of Palm Coast",31:"City of Palm Coast",45:"Flagler County School Board",46:"Flagler County Commission",47:"Florida Department of Transportation"};
+var BOARD_ORDER=["Flagler County Commission","Flagler County Sheriff's Office","Flagler County Emergency Management","Flagler County courts","Flagler County School Board","Palm Coast City Council","City of Palm Coast","Bunnell City Commission","Flagler Beach City Commission","Florida Department of Transportation"];
+function storyMetaFor(f){
+  var m=STORY_META[f.id]||{};
+  function pick(k){ return f[k]||m[k]||""; }
+  return {board:pick("board"),storyDate:pick("storyDate"),why:pick("why"),cardNext:pick("cardNext"),checked:pick("checked"),sourceName:pick("sourceName"),sourceUrl:pick("sourceUrl")};
+}
+function boardFor(f){
+  var m=storyMetaFor(f);
+  return m.board||BOARD_BY_ID[f.id]||f.type||f.name;
+}
 function renderTopStories(){
   var wrap=document.getElementById("topStories"); if(!wrap) return;
-  wrap.innerHTML=pickTopStories().map(function(f){
-    return '<article class="story-card"><span class="sc-place">'+f.name+'</span><h3>'+f.headline+'</h3><p>'+clampText(cleanText((f.bullets||[])[0]||f.headline),200)+'</p><span class="sc-src">'+cardSourceHTML(f)+'</span><a class="sc-link" href="#building='+f.slug+'">See it on the map →</a></article>';
+  var picks=pickTopStories();
+  var hg=document.getElementById("hgTopStories"); if(hg) hg.textContent=String(picks.length);
+  wrap.innerHTML=picks.map(function(f){
+    var m=storyMetaFor(f);
+    var metaBits=[m.board,m.storyDate].filter(Boolean).join(" · ");
+    var metaLine=metaBits?'<span class="sc-meta">'+metaBits+'</span>':"";
+    var why=m.why?'<p class="sc-why"><strong>Why it matters:</strong> '+m.why+'</p>':"";
+    var nxt=m.cardNext||shortNext(f);
+    var nextP=nxt?'<p class="sc-next"><strong>What happens next:</strong> '+nxt+'</p>':"";
+    var src=(m.checked&&m.sourceUrl)?'<span class="sc-src">Checked '+m.checked+' · Source: <a href="'+m.sourceUrl+'" target="_blank" rel="noopener">'+(m.sourceName||m.sourceUrl)+'</a></span>':'<span class="sc-src">'+cardSourceHTML(f)+'</span>';
+    return '<article class="story-card"><span class="sc-place">'+f.name+'</span>'+metaLine+'<h3>'+f.headline+'</h3><p>'+clampText(cleanText((f.bullets||[])[0]||f.headline),200)+'</p>'+why+nextP+src+'<a class="sc-link" href="#building='+f.slug+'">See it on the map →</a></article>';
   }).join("");
 }
 function renderPreviewCounts(){
@@ -3552,9 +3618,23 @@ function articleItemHTML(f){
   var tags=(f.cats||[]).map(function(c){ return '<span class="ai-tag">'+(TOPIC_SHORT[c]||c)+'</span>'; }).join("");
   return '<article class="article-item"><span class="ai-place">'+f.name+' · '+f.address+'</span><h3>'+f.headline+'</h3>'+(tags?'<div class="ai-tags">'+tags+'</div>':'')+(f.moneyAmount?'<div class="money-amount">'+moneyDisplayHTML(f)+'</div>':'')+(f.devStatus?'<span class="status-label">Status: '+f.devStatus+'</span>':'')+'<p>'+summaryFor(f,460)+'</p><span class="ai-src">'+sourceLineHTML(f,(f.bullets||[])[0]||"")+'</span><a class="ai-link" href="#building='+f.slug+'">Open on the map →</a></article>';
 }
+/* ---------- This week by government (list-first path) ---------- */
+function byGovHTML(){
+  var act=FACILITIES.filter(function(f){ return f.active; });
+  if(!act.length) return "";
+  var groups={};
+  act.forEach(function(f){ var b=boardFor(f); (groups[b]=groups[b]||[]).push(f); });
+  var order=BOARD_ORDER.filter(function(b){ return groups[b]; });
+  Object.keys(groups).forEach(function(b){ if(order.indexOf(b)===-1) order.push(b); });
+  var html='<section class="bygov" aria-label="This week by government"><h2 class="cal-head">This week by government</h2><p class="cal-sub">Every item on this week’s map, grouped by the government it belongs to — a plain list, no map required.</p>';
+  order.forEach(function(b){
+    html+='<h3 class="bygov-board">'+b+'</h3>'+groups[b].map(function(f){ return '<div class="bygov-row"><a href="#building='+f.slug+'">'+f.headline+'</a></div>'; }).join("");
+  });
+  return html+'</section>';
+}
 function renderWeek(){
   var wrap=document.getElementById("weekArticle"); if(!wrap) return;
-  var html='<p class="page-lede">'+WEEK_META.lede+'</p>'+calWeekHTML();
+  var html='<p class="page-lede">'+WEEK_META.lede+'</p>'+calWeekHTML()+byGovHTML();
   var seen={};
   TOPIC_ORDER.forEach(function(t){
     var items=FACILITIES.filter(function(f){ return f.active&&f.cats.indexOf(t)>-1&&!seen[f.id]; });

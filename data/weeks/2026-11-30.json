@@ -91,7 +91,14 @@
      "d": "Mon Dec 15 · 1pm",
      "t": "Industrial Development Authority meeting"
     }
-   ]
+   ],
+   "board": "Flagler County Commission",
+   "storyDate": "Nov. 9, 2026 workshop",
+   "why": "Amendment 3’s larger homestead exemption starts with 2027 tax bills. The county says the lost revenue could mean cuts, layoffs, or new fees — decided in next year’s budget.",
+   "cardNext": "County Commission meets Mon, Dec. 7, 9:00 a.m. — the Flagler 2050 plan adoption hearing, plus a 9:30 a.m. hearing on collecting fire-rescue assessments on the tax bill.",
+   "checked": "Dec. 4, 2026",
+   "sourceName": "Flagler County Tax Collector — Property Tax Reform: Amendment 3",
+   "sourceUrl": "https://www.flaglertax.gov/property-tax-reform-amendment-3/"
   },
   {
    "facilityId": 2,
@@ -113,7 +120,8 @@
      "d": "Tue Dec 2",
      "t": "Mumby sentenced to 15 years for fatal Feb. 9, 2025 I-95 crash; license revoked"
     }
-   ]
+   ],
+   "board": "Flagler County courts"
   },
   {
    "facilityId": 3,
@@ -176,7 +184,14 @@
      "d": "Nov 23",
      "t": "FlaglerLive: McGlothlin evaluation (3.52/5) never discussed openly, no raise; Amendment 3 would cost Palm Coast $21.7M by 2028"
     }
-   ]
+   ],
+   "board": "Palm Coast City Council",
+   "storyDate": "Tue, Dec. 1, 2026",
+   "why": "How the council treats its own pay is the opening move in a bigger fight: closing the city’s Amendment 3 shortfall, which one member put at about $12.5 million, without raising taxes.",
+   "cardNext": "Workshop Tue, Dec. 8, 9:00 a.m., and a business meeting Tue, Dec. 15, 9:00 a.m. The council agreed to take up the Amendment 3 budget-cut discussion at an upcoming meeting.",
+   "checked": "Dec. 4, 2026",
+   "sourceName": "City of Palm Coast — Dec. 1, 2026 City Council meeting agenda",
+   "sourceUrl": "https://www.palmcoast.gov/newsroom/home/details/city-council-business-meeting-on-tuesday-december-1-2026-at-6-00-p-m"
   },
   {
    "facilityId": 4,
@@ -210,7 +225,8 @@
      "d": "Wed Nov 18",
      "t": "FlaglerLive & The Observer report the approval — public dollars fund 68%, per FlaglerLive"
     }
-   ]
+   ],
+   "board": "Flagler County School Board"
   },
   {
    "facilityId": 5,
@@ -284,7 +300,8 @@
      "d": "Mon Nov 23",
      "t": "Storm debris collection begins; a portion of E. Woodlawn St. closed until further notice"
     }
-   ]
+   ],
+   "board": "Bunnell City Commission"
   },
   {
    "facilityId": 7,
@@ -328,7 +345,8 @@
      "d": "Thu Dec 11 · 8pm",
      "t": "Deadline to sign up for a Christmas Eve meal delivery (call 386-517-2040)"
     }
-   ]
+   ],
+   "board": "Flagler Beach City Commission"
   },
   {
    "facilityId": 8,
@@ -351,7 +369,8 @@
      "d": "Spring",
      "t": "Planned opening; free access for first year or two"
     }
-   ]
+   ],
+   "board": "Flagler Beach City Commission"
   },
   {
    "facilityId": 9,
@@ -422,7 +441,14 @@
      "d": "Thu Dec 4",
      "t": "Staly backs countywide law-enforcement taxing district with no net tax hike; cites $15M shortfall"
     }
-   ]
+   ],
+   "board": "Flagler County Sheriff's Office",
+   "storyDate": "End of October 2026",
+   "why": "The return is the first public accounting of the federal detention money that flowed through the Sheriff’s Office — and it feeds the county’s debate over a new tax for policing.",
+   "cardNext": "Watch whether the Sheriff’s proposed dedicated property tax — and the special taxing district for countywide policing — reaches a formal agenda.",
+   "checked": "Dec. 4, 2026",
+   "sourceName": "FlaglerLive — reporting by Pierre Tristam",
+   "sourceUrl": "https://flaglerlive.com/reversion-ice/"
   },
   {
    "facilityId": 11,
@@ -579,7 +605,8 @@
      "d": "Dec 2026",
      "t": "City releases 2027 Winter/Spring Activity Guide"
     }
-   ]
+   ],
+   "board": "City of Palm Coast"
   },
   {
    "facilityId": 19,
@@ -689,7 +716,14 @@
      "d": "Mon Dec 15 · 10:30am",
      "t": "Quarterly Local Mitigation Strategy meeting at the EOC — grant funding, project progress, flood-insurance rating updates"
     }
-   ]
+   ],
+   "board": "Flagler County Emergency Management",
+   "storyDate": "Updated Nov. 27, 2026",
+   "why": "Flagler homes and businesses are still recovering from the November floods. What aid exists — and what doesn’t — decides who can afford to rebuild.",
+   "cardNext": "Report flood damage through the county’s online damage assessment tool or at 386-313-4200. The no-wake order stays in effect until rescinded; flood-recovery grants are tracked at the Dec. 15 mitigation meeting.",
+   "checked": "Dec. 4, 2026",
+   "sourceName": "FEMA — Major Disaster Declaration, Nov. 27, 2026",
+   "sourceUrl": "https://www.fema.gov/press-release/20261127/president-donald-j-trump-approves-major-disaster-declaration-florida"
   },
   {
    "facilityId": 22,
@@ -837,7 +871,8 @@
      "d": "Oct 21, 2026",
      "t": "Planning Board: gas station + retail approved (TSP 6311); 150-ft tower approved 7–0"
     }
-   ]
+   ],
+   "board": "City of Palm Coast"
   },
   {
    "facilityId": 29,
@@ -857,7 +892,8 @@
      "d": "Nov 18, 2026",
      "t": "PLDRB approves Phase 2 site plan; Development Order issued"
     }
-   ]
+   ],
+   "board": "City of Palm Coast"
   },
   {
    "facilityId": 30,
@@ -881,7 +917,8 @@
      "d": "Oct 20, 2026",
      "t": "Council approves revisions: 39 homes, 250k sq ft commercial, 11-acre park"
     }
-   ]
+   ],
+   "board": "City of Palm Coast"
   },
   {
    "facilityId": 31,
@@ -909,7 +946,8 @@
      "d": "Q1 2027",
      "t": "Expected operational (DC BLOX)"
     }
-   ]
+   ],
+   "board": "City of Palm Coast"
   },
   {
    "facilityId": 32,
@@ -1189,7 +1227,8 @@
      "d": "Mon Dec 14 · 6pm",
      "t": "Next regular meeting"
     }
-   ]
+   ],
+   "board": "Flagler County School Board"
   },
   {
    "facilityId": 46,
@@ -1221,7 +1260,8 @@
      "d": "Sat Dec 5",
      "t": "Free county CPR class (next: Dec 19)"
     }
-   ]
+   ],
+   "board": "Flagler County Commission"
   },
   {
    "facilityId": 47,
@@ -1250,7 +1290,8 @@
      "d": "Fall 2027",
      "t": "Expected completion"
     }
-   ]
+   ],
+   "board": "Florida Department of Transportation"
   }
  ]
 }
