@@ -382,9 +382,85 @@
     });
   }
 
+  /* ---------- Wave 1: sponsor tiers + exact disclosure ----------
+     Canonical source: ~/workspace/flagler-coastal/canonical-facts.md
+     (Sponsor program, unified Dec. 4, 2026). No other rates exist.
+     Exact disclosure, everywhere: "Sponsors never influence what we
+     publish. Every sponsored spot is labeled."
+     CSS lane hooks: .sponsor-tiers, .sponsor-tier,
+     .sponsor-disclosure (no styles defined in this JS lane).
+     Idempotent: if a static HTML lane block with [data-sponsor-tiers]
+     already exists, this renderer leaves it alone. */
+  var SPONSOR_DISCLOSURE = "Sponsors never influence what we publish. Every sponsored spot is labeled.";
+  var SPONSOR_TIERS = [
+    { name: "Founding Sponsor", price: "$150", detail: "Both sponsor slots in four Sunday editions, rate locked for the first three months, first sponsor only." },
+    { name: "\u201CPresented by\u201D", price: "$50", detail: "One Sunday edition." },
+    { name: "Mid-edition break", price: "$25", detail: "One Sunday edition." }
+  ];
+  window.__otrSponsorTiers = SPONSOR_TIERS;
+  window.__otrSponsorDisclosure = SPONSOR_DISCLOSURE;
+
+  function buildSponsorTiers() {
+    var wrap = document.createElement("div");
+    wrap.className = "sponsor-tiers";
+    wrap.setAttribute("data-sponsor-tiers", "1");
+    wrap.setAttribute("aria-label", "Sponsor tiers");
+    SPONSOR_TIERS.forEach(function (t) {
+      var p = document.createElement("p");
+      p.className = "sponsor-tier";
+      var strong = document.createElement("strong");
+      strong.textContent = t.name + " \u2014 " + t.price;
+      p.appendChild(strong);
+      p.appendChild(document.createTextNode(" \u2014 " + t.detail));
+      wrap.appendChild(p);
+    });
+    var disc = document.createElement("p");
+    disc.className = "sponsor-disclosure";
+    disc.setAttribute("data-sponsor-disclosure", "1");
+    disc.textContent = SPONSOR_DISCLOSURE;
+    wrap.appendChild(disc);
+    return wrap;
+  }
+
+  function initSponsorVisibility() {
+    /* Homepage (default view): surface tiers inside the existing
+       support/sponsor section, before its actions, without changing
+       the map-first layout or any existing prose/link. */
+    var homeSection = document.querySelector(".support-section");
+    if (homeSection && !homeSection.querySelector("[data-sponsor-tiers], .sponsor-tiers")) {
+      var tiers = buildSponsorTiers();
+      var actions = homeSection.querySelector(".support-actions");
+      if (actions) homeSection.insertBefore(tiers, actions);
+      else homeSection.appendChild(tiers);
+    }
+    /* Partner view: tiers + disclosure already carry canonical copy;
+       verify the exact disclosure is present, and only add a
+       dedicated exact-line element if it is missing entirely. */
+    var partner = document.getElementById("view-partner");
+    if (partner) {
+      if (partner.textContent.indexOf(SPONSOR_DISCLOSURE) === -1 && !partner.querySelector("[data-sponsor-disclosure]")) {
+        var card = partner.querySelector(".partner-card") || partner;
+        var d = document.createElement("p");
+        d.className = "sponsor-disclosure";
+        d.setAttribute("data-sponsor-disclosure", "1");
+        d.textContent = SPONSOR_DISCLOSURE;
+        card.appendChild(d);
+      }
+      partner.setAttribute("data-sponsor-disclosure-verified", "1");
+      if (!partner.querySelector("[data-sponsor-tiers], .sponsor-tiers")) {
+        /* Partner card's .founding-rate block is the static tier
+           surface; tag it so CSS/verifier lanes can find it as the
+           canonical tier block rather than duplicating the tiers. */
+        var rate = partner.querySelector(".founding-rate");
+        if (rate) rate.setAttribute("data-sponsor-tiers", "1");
+      }
+    }
+  }
+
   function init() {
     var stats = computeStats();
     renderGlance(stats);
+    initSponsorVisibility();
     initWelcomeBanner();
     initMobileToggle();
     initHomePaneToggle();

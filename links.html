@@ -7,6 +7,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>Flagler Coastal Enterprises</title>
 <meta name="description" content="Flagler Coastal Enterprises — a Palm Coast company rooted in community. People, opportunity and a stronger tomorrow.">
+<link rel="canonical" href="https://on-the-record.coastalenterprises386.workers.dev/links">
 <meta name="theme-color" content="#FFFFFF">
 <meta property="og:title" content="Flagler Coastal Enterprises">
 <meta property="og:description" content="Building a stronger tomorrow, together. A Palm Coast company rooted in community.">
@@ -57,6 +58,7 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media(min-width:700px){h1{font-size:46px}.hero{padding:64px 0 44px}}
 .feature{border-top:2px solid var(--navy);padding:22px 20px;background:#F5F1E8}
+.feature+.feature{margin-top:16px}
 .f-eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
 .f-title{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.12;letter-spacing:-.01em;color:var(--navy)}
 .f-text{margin:0 0 22px;font-size:16.5px;line-height:1.6;color:var(--muted);max-width:30em}
@@ -113,6 +115,12 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
       <a class="f-btn" href="/">Visit On The Record <span aria-hidden="true">&rarr;</span></a>
       <p class="f-note">Free &middot; Updated after every meeting</p>
     </div>
+    <div class="feature" style="margin-top:16px">
+      <p class="f-title">PublicDocket</p>
+      <p class="f-text">The meeting calendar. Searchable Flagler County public meetings, agendas and notices.</p>
+      <a class="f-btn" href="https://publicdocket.coastalenterprises386.workers.dev/">Visit PublicDocket <span aria-hidden="true">&rarr;</span></a>
+      <p class="f-note">Free &middot; Flagler County meetings and agendas</p>
+    </div>
   </section>
 
   <section aria-labelledby="h-connected">
@@ -148,6 +156,29 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
     © 2026 Flagler Coastal Enterprises LLC · Palm Coast, Florida
   </div>
 </footer>
+<script>
+/* Wave 1 (JS/data lane): (1) canonical tag for /links, matching the
+   index.html pattern and this page's og:url; (2) PublicDocket row in
+   the 'Our work' section, matching the On The Record .feature format.
+   Both are idempotent — if a static HTML lane already added either,
+   this script adds nothing and changes no existing href. */
+(function(){
+  if(!document.querySelector('link[rel="canonical"]')){
+    var c=document.createElement("link"); c.rel="canonical";
+    c.href="https://on-the-record.coastalenterprises386.workers.dev/links";
+    document.head.appendChild(c);
+  }
+  var work=document.querySelector('section[aria-labelledby="h-work"]');
+  if(work && !work.querySelector('a[href="https://publicdocket.coastalenterprises386.workers.dev/"]')){
+    var f=document.createElement("div"); f.className="feature feature--publicdocket"; f.style.marginTop="16px";
+    var t=document.createElement("p"); t.className="f-title"; t.textContent="PublicDocket";
+    var x=document.createElement("p"); x.className="f-text"; x.textContent="Every Flagler County public meeting, agenda and notice \u2014 searchable in one place.";
+    var a=document.createElement("a"); a.className="f-btn"; a.href="https://publicdocket.coastalenterprises386.workers.dev/"; a.innerHTML='Visit PublicDocket <span aria-hidden="true">&rarr;</span>';
+    var n=document.createElement("p"); n.className="f-note"; n.textContent="Free \u00B7 Flagler County meetings and agendas";
+    f.appendChild(t); f.appendChild(x); f.appendChild(a); f.appendChild(n); work.appendChild(f);
+  }
+})();
+</script>
 <script>
 (function(){
   var form=document.getElementById("nlForm"); if(!form) return;
