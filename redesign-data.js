@@ -206,6 +206,12 @@
     var drawer = document.getElementById("placeDrawer");
     if (!drawer || !f) return;
     drawerPlace = f;
+    /* Visual Refresh V9: the drawer's alerts toggle follows the open building. */
+    var dat = document.getElementById("drawerAlertToggle");
+    if (dat && f.slug) dat.setAttribute("data-alert-toggle", f.slug);
+    var dan = document.getElementById("drawerAlertNote");
+    if (dan && f.slug) dan.setAttribute("data-alert-note", f.slug);
+    try { if (window.__otrPushAlerts) window.__otrPushAlerts.refresh(); } catch (e) {}
     setSlot("placeDrawerTitle", "");
     var title = document.getElementById("placeDrawerTitle");
     if (title) title.textContent = f.name;
@@ -479,3 +485,82 @@
     else init();
   });
 })();
+
+  /* ---------- Visual Refresh V1: named content leads the homepage ---------- */
+  (function () {
+    var box = document.getElementById("homeLead");
+    var line = document.getElementById("leadLine");
+    if (!box || !line) return;
+    function fmtDate(iso) {
+      var d = new Date(iso + "T12:00:00");
+      if (isNaN(d)) return iso;
+      var days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+      var mos = ["Jan.","Feb.","Mar.","Apr.","May","Jun.","Jul.","Aug.","Sep.","Oct.","Nov.","Dec."];
+      return days[d.getDay()] + ", " + mos[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
+    }
+    function escT(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+    function render(meeting, place, decision) {
+      var parts = [];
+      if (meeting) {
+        parts.push('<p class="lead-item"><span class="lead-label">Next meeting</span><a href="' + meeting.official_source + '"><strong>' + escT(meeting.body) + "</strong></a> \u2014 " + fmtDate(meeting.date) + (meeting.time ? " \u00b7 " + escT(meeting.time) : "") + (place ? " \u00b7 " + escT(place) : "") + "</p>");
+      }
+      if (decision) {
+        var dh = String(decision.headline || "").replace(/\.+\s*$/, "");
+        if (decision.dateShort && dh.indexOf(decision.dateShort + ":") === 0) dh = dh.slice(decision.dateShort.length + 1).replace(/^\s+/, "");
+        var attrib = decision.board || "";
+        if (decision.dateShort) attrib += (attrib ? ", " : "") + decision.dateShort;
+        parts.push('<p class="lead-item"><span class="lead-label">Latest decision</span>' + (attrib ? escT(attrib) + ": " : "") + '<a href="#building=' + decision.slug + '">' + escT(dh) + "</a></p>");
+      }
+      if (!parts.length) return;
+      line.innerHTML = parts.join("");
+      box.hidden = false;
+    }
+    function go() {
+      var decision = null;
+      try {
+        if (typeof pickTopStories === "function") {
+          var picks = pickTopStories();
+          if (picks && picks.length) {
+            decision = { slug: picks[0].slug, headline: picks[0].headline };
+            try {
+              if (typeof storyMetaFor === "function") {
+                var mm = storyMetaFor(picks[0]);
+                if (mm) {
+                  decision.board = mm.board || "";
+                  var dm = String(mm.storyDate || "").match(/([A-Z][a-z]{2}\. \d{1,2})/);
+                  if (dm) decision.dateShort = dm[1];
+                }
+              }
+            } catch (e2) {}
+          }
+        }
+      } catch (e) {}
+      var PD = "https://publicdocket.coastalenterprises386.workers.dev";
+      Promise.all([
+        fetch(PD + "/data/meetings.json").then(function (r) { return r.json(); }).catch(function () { return null; }),
+        fetch(PD + "/data/bodies.json").then(function (r) { return r.json(); }).catch(function () { return null; })
+      ]).then(function (res) {
+        var meeting = null, place = "";
+        var mj = res[0], bj = res[1];
+        if (mj && mj.meetings) {
+          var today = new Date(); today.setHours(0, 0, 0, 0);
+          var ups = mj.meetings.filter(function (m) {
+            return m && m.body_key !== "vol" && String(m.area || "").indexOf("Flagler") === 0
+              && ["Confirmed", "On regular schedule", "Date may change"].indexOf(m.status) > -1
+              && new Date(m.date + "T23:59:59") >= today;
+          }).sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+          if (ups.length) {
+            meeting = ups[0];
+            if (bj && bj.bodies) {
+              var b = bj.bodies.filter(function (x) { return x.key === meeting.body_key; })[0];
+              if (b && b.location) place = String(b.location).split(",")[0];
+            }
+          }
+        }
+        render(meeting, place, decision);
+      }).catch(function () { render(null, "", decision); });
+    }
+    if (window.__dataReady && window.__dataReady.then) window.__dataReady.then(go, go);
+    else if (document.readyState === "complete") go();
+    else window.addEventListener("load", go);
+  })();

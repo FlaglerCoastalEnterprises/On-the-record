@@ -221,6 +221,7 @@
         : " · Source: " + esc(rec.sourceName);
     }
     var checked = rec.checked ? ' · Checked ' + esc(rec.checked) : "";
+    var corr = rec.type === "Story" ? ' · <a href="#corrections">Corrections</a>' : "";
     var open = rec.href
       ? '<a class="asr-open" href="' + esc(rec.href) + '">' + (rec.type === "Budget" ? "Open the budget page →" : rec.type === "Meeting" ? "Official source →" : "Open →") + "</a>"
       : "";
@@ -228,7 +229,7 @@
       "<h3>" + esc(rec.title) + "</h3>" +
       '<p class="asr-meta">' + esc(rec.meta) + "</p>" +
       (rec.text ? '<p class="asr-text">' + esc(rec.text.slice(0, 280)) + "</p>" : "") +
-      '<p class="asr-src">' + (rec.type === "Story" ? "From the record" : "") + src + checked + "</p>" + open + "</article>";
+      '<p class="asr-src">' + (rec.type === "Story" ? "From the record" : "") + src + checked + corr + "</p>" + open + "</article>";
   }
 
   function init() {
