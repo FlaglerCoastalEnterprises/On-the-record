@@ -1066,13 +1066,14 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
     <a class="da-row" href="#/week"><strong>Add to calendar</strong><span>Every upcoming meeting on the briefing page has a one-tap button that adds it to your own calendar.</span></a>
     <a class="da-row" href="#/map"><strong>Follow for outcomes</strong><span>Open any building on the map and tap Follow — you get an alert when news or an outcome is posted there.</span></a>
     <a class="da-row" href="#/week"><strong>This week by government</strong><span>The week’s items grouped by board and agency — a plain list, no map required. It is on the briefing page, under the calendar.</span></a>
+    <a class="da-row" href="#/archive"><strong>Search the record</strong><span>Every story, decision, meeting and dollar figure we have published — searchable in your words, on the Archive page.</span></a>
     <div class="da-row"><strong>Print, share, download</strong><span>Use the Print button above to print this page or save a clean copy as a PDF; Share sends a link.</span></div>
   </div>
   <div class="home-pane-toggle" role="group" aria-label="Choose map or briefing view">
-    <button class="home-pane-btn" type="button" data-home-pane="map" aria-pressed="true">Map</button>
-    <button class="home-pane-btn" type="button" data-home-pane="briefing" aria-pressed="false">Briefing</button>
+    <button class="home-pane-btn" type="button" data-home-pane="map" aria-pressed="false">Map</button>
+    <button class="home-pane-btn" type="button" data-home-pane="briefing" aria-pressed="true">Briefing</button>
   </div>
-  <div class="home-split" id="homeSplit" data-active-pane="map">
+  <div class="home-split" id="homeSplit" data-active-pane="briefing">
     <section class="home-map-pane" aria-label="Map preview">
       <div class="map-preview">
         <div class="eyebrow">The map</div>
@@ -1304,6 +1305,17 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
     <h1>Past weeks, on the record</h1>
     <p class="updated-line updated-dark">Last updated: December 5, 2026</p>
     <p class="page-lede">Every week stays here — browsable by date and topic — so decisions don’t disappear when a new week loads. Filter by topic to follow one thread over time.</p>
+
+    <section class="archive-search-sec" aria-label="Search the record">
+      <label class="search-label" for="archiveSearch">Search the record</label>
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">&#9906;</span>
+        <input id="archiveSearch" type="search" placeholder="Try “trash pickup”, “taxes”, “new houses”, “the pier”…" autocomplete="off">
+        <button class="search-clear" id="archiveSearchClear" type="button" aria-label="Clear search" hidden>&#10005;</button>
+      </div>
+      <p class="search-hint">Every story, decision, meeting and dollar figure we have published — in your words. We search our own records only; nothing you type leaves your device.</p>
+      <div id="archiveSearchResults" hidden></div>
+    </section>
     <div class="archive-chips" role="group" aria-label="Filter the archive by topic">
       <button class="chip" data-atopic="all" aria-pressed="true">All topics</button>
       <button class="chip" data-atopic="meetings" aria-pressed="false">Meetings</button>
@@ -4719,5 +4731,18 @@ document.addEventListener("keydown",function(e){
 })();
 </script>
 <script src="/redesign-data.js" defer></script>
+<script src="/archive-search.js" defer></script>
+<style id="otr-asearch-css">
+.archive-search-sec{margin:0 0 18px}
+#archiveSearchResults{margin-top:12px}
+.asr-count{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+.asr-note{color:var(--muted);font-size:15px;margin:0}
+.asr-card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:14px 16px;margin:0 0 12px}
+.asr-tag{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin:0 0 4px}
+.asr-card h3{font-family:var(--serif);color:var(--navy);font-size:19px;line-height:1.3;margin:0 0 4px}
+.asr-meta{font-size:13.5px;color:var(--muted);margin:0 0 6px}
+.asr-text{font-size:15px;line-height:1.5;margin:0 0 8px}
+.asr-src{font-size:13.5px;color:var(--muted);margin:0}
+</style>
 </body>
 </html>
