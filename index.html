@@ -1428,7 +1428,11 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
   <h2>Corrections policy</h2>
   <p>If we publish something wrong, we fix it on the card, note what changed, and update the “Last updated” stamp at the top of the page. When an outcome wasn't reported yet — a vote whose minutes hadn't posted — the card says so, and is updated when the official record appears.</p>
   <p>Spotted an error? Every building card carries a <strong>Report an error</strong> link, or email us any time at <a href="mailto:coastalenterprises386@gmail.com?subject=Error%20report">coastalenterprises386@gmail.com</a> with the building name and what looks wrong, and we will check it against the source.</p>
+  <h3 class="corr-h">Corrections to our reporting</h3>
   <div id="corrLog" aria-label="Corrections log"><p>Loading corrections…</p></div>
+  <h3 class="corr-h">Calendar corrections</h3>
+  <p>Our meeting calendar is built from the official postings of each government body. When the calendar and the official record disagree, we publish from the official record — and the disagreement is logged here, with both sides shown.</p>
+  <div id="corrCal" aria-label="Calendar corrections"><p>Loading calendar corrections…</p></div>
 </section>
 
 <section class="info-card" id="contact" aria-label="Contact">
@@ -4732,6 +4736,18 @@ document.addEventListener("keydown",function(e){
 </script>
 <script src="/redesign-data.js" defer></script>
 <script src="/archive-search.js" defer></script>
+<script src="/corrections-view.js" defer></script>
+<style id="otr-corr-css">
+.corr-h{font-family:var(--serif);color:var(--navy);font-size:19px;margin:20px 0 10px}
+.corr-card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:14px 16px;margin:0 0 12px}
+.corr-card p{margin:0 0 6px;font-size:15px;line-height:1.5}
+.corr-meta{font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.corr-opened{color:var(--muted);font-size:13.5px}
+.corr-status{font-weight:700}
+.corr-resolved{color:#1d6f42}
+.corr-open{color:#9a3412}
+.corr-empty{color:var(--muted);font-size:15px}
+</style>
 <style id="otr-asearch-css">
 .archive-search-sec{margin:0 0 18px}
 #archiveSearchResults{margin-top:12px}
