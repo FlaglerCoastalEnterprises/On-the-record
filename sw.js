@@ -2,11 +2,13 @@
    Pages and data always try the network first so the daily updates are
    never masked by a stale cache; the cache is only an offline fallback
    (the latest week's briefing stays readable with no connection). */
-const CACHE = "otr-cache-v8";
+const CACHE = "otr-cache-v9";
 const SHELL = [
   "/",
   "/index.html",
   "/budget",
+  "/links",
+  "/templates",
   "/manifest.webmanifest",
   "/og-image.png",
   "/icon-192.png",
