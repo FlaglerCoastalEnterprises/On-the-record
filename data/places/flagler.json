@@ -280,9 +280,9 @@
   "next": "Regular meeting Mon Dec 14, 6 p.m.; workshop Tue Dec 8, 3 p.m."
  },
  "budgetWatch": {
-  "text": "The Budget Tracker is coming soon. Until it launches, the county’s current budget documents are on the County Commission’s CivicClerk portal.",
-  "url": "https://flaglercofl.portal.civicclerk.com/",
-  "label": "County budget documents — CivicClerk portal"
+  "text": "The adopted budgets for all four Flagler governments — county, Palm Coast, Bunnell and Flagler Beach — with every figure traced to the official record.",
+  "url": "/budget",
+  "label": "Follow the Money — the budget tracker"
  },
  "recentDecisions": {
   "development": [
