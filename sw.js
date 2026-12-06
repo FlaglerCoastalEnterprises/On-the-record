@@ -2,7 +2,7 @@
    Pages and data always try the network first so the daily updates are
    never masked by a stale cache; the cache is only an offline fallback
    (the latest week's briefing stays readable with no connection). */
-const CACHE = "otr-cache-v9";
+const CACHE = "otr-cache-v10";
 const SHELL = [
   "/",
   "/index.html",
@@ -74,6 +74,7 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // map tiles and CDNs pass through untouched
+  if (req.headers.has("range") || url.pathname.startsWith("/videos/")) return; // media streams direct: range requests and cached 206s break in-app video playback
   event.respondWith(
     fetch(req)
       .then((res) => {
