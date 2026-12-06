@@ -1,229 +1,132 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" type="image/png" href="/favicon-64.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>Know Before They Vote — The Book | Flagler Coastal Enterprises</title>
-<meta name="description" content="Know Before They Vote by Jetmir Syla — a plain-language guide to how local government works and how to get involved. Plus three free tools from the book to download.">
-<link rel="canonical" href="https://on-the-record.coastalenterprises386.workers.dev/templates.html">
-<meta name="theme-color" content="#FFFFFF">
-<meta property="og:title" content="Know Before They Vote — The Book">
-<meta property="og:description" content="A plain-language guide to how local government works — and how to get involved. By Jetmir Syla, publisher of On The Record.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Toolkit — Know Before They Vote | Flagler Coastal Enterprises</title>
+<meta name="description" content="Three free tools from Know Before They Vote — a public records request, a public comment worksheet, and the 15-minute weekly scan. Watch the walkthroughs, download the PDFs.">
+<meta property="og:title" content="The Toolkit — Know Before They Vote">
+<meta property="og:description" content="Three free tools from the book, with walkthrough videos. Print them, fill them in, take them to the meeting.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://on-the-record.coastalenterprises386.workers.dev/templates.html">
-<meta property="og:image" content="https://on-the-record.coastalenterprises386.workers.dev/og-image.png">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://flagler-coastal-website.coastalenterprises386.workers.dev/assets/fce-og-card.png">
+<link rel="icon" type="image/png" href="https://on-the-record.coastalenterprises386.workers.dev/favicon-64.png">
+<link rel="apple-touch-icon" href="https://on-the-record.coastalenterprises386.workers.dev/brand/fce-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0A2342;--ink:#16202E;--muted:#5E6878;--rule:#E4E6EA;--tile:#F3F4F6;--cream:#F5F1E8;--gold:#B28D57;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box}
-html,body{margin:0;background:#fff;color:var(--ink)}
-body{font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{border-bottom:1px solid var(--rule)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:44px;height:auto;display:block}
-.brand span{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--navy)}
-.bar nav a{font-size:14px;font-weight:500;color:var(--navy);text-decoration:none;margin-left:18px}
-.bar nav a:hover{text-decoration:underline;text-underline-offset:3px}
-.eyebrow{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:none;color:var(--gold)}
-h1{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.12;letter-spacing:-.01em;color:var(--navy)}
-.book{padding:44px 0 40px;display:grid;gap:32px}
-.cover{max-width:280px}
-.cover img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
-.byline{margin:0 0 16px;font-size:16px;color:var(--muted)}
-.byline b{color:var(--navy);font-weight:600}
-.lede{margin:0 0 26px;font-size:17px;color:var(--muted);max-width:34em}
-.buy{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.btn{display:inline-block;padding:14px 22px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border-radius:0}
-.btn:hover{background:#13345F}
-.buy-note{margin:0;font-size:13.5px;color:var(--muted);max-width:32em}
-@media(min-width:860px){.book{grid-template-columns:300px 1fr;gap:48px;padding:64px 0 48px}.cover{max-width:300px}h1{font-size:46px}}
-section{padding:36px 0;border-top:1px solid var(--rule)}
-h2{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.15;color:var(--navy)}
-.sec-lede{margin:0 0 26px;font-size:16px;color:var(--muted);max-width:38em}
-.cards{display:grid;gap:16px}
-@media(min-width:860px){.cards{grid-template-columns:repeat(3,1fr);gap:24px}}
-.card{border:1px solid var(--rule);padding:24px 22px;display:flex;flex-direction:column;background:#fff}
-.card .ch{margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:none;color:var(--gold)}
-.card h3{margin:0 0 10px;font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.25;color:var(--navy)}
-.card .desc{margin:0 0 20px;font-size:14.5px;color:var(--muted);flex:1}
-.dl{display:inline-block;font-weight:600;font-size:14.5px;color:var(--navy);text-decoration:none}
-.dl i{font-style:normal;color:var(--gold);margin-left:4px}
-.dl:hover{text-decoration:underline;text-underline-offset:3px}
-.slots{display:grid;gap:16px}
-@media(min-width:860px){.slots{grid-template-columns:repeat(3,1fr);gap:24px}}
-.slot{aspect-ratio:16/9;background:var(--tile);border:1px dashed #C6CCD6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:20px}
-.slot b{font-family:var(--serif);font-weight:600;font-size:16.5px;color:var(--navy)}
-.slot span{font-size:13.5px;color:var(--muted)}
-.slot.vid{aspect-ratio:9/16;padding:0;border:1px solid var(--rule);background:#000;overflow:hidden;width:100%;max-width:340px;margin-inline:auto}
-.slot.vid video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
-.feature{border-top:2px solid var(--navy);padding:26px 24px;background:var(--cream)}
-.f-eyebrow{margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:none;color:var(--gold)}
-.f-title{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.12;letter-spacing:-.01em;color:var(--navy)}
-.f-text{margin:0 0 22px;font-size:16px;line-height:1.6;color:var(--muted);max-width:38em}
-.f-note{margin:14px 0 0;font-size:13px;color:var(--muted)}
-footer{border-top:1px solid var(--rule);padding:26px 0 40px;font-size:13px;color:var(--muted)}
-footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
-footer nav a{color:var(--navy);text-decoration:none;font-weight:500}
-footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:420px){.brand span{font-size:15px}.brand img{width:36px}.bar nav a{margin-left:12px;font-size:13.5px}}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-
-/* Record tools — Dec 4, 2026: Print / Share / Download bar in the On The
-   Record framing ("Take the record with you") + a print stylesheet so the
-   page prints as a clean black-on-white record. Flat, square, no shadows. */
-.record-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;margin:0 0 26px}
-.rt-label{font-family:var(--serif);font-size:16.5px;font-weight:600;color:var(--navy)}
-.rt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
-.rt-btn{display:inline-flex;align-items:center;gap:7px;background:var(--navy);color:#fff;border:1px solid var(--navy);border-radius:0;padding:8px 14px;font-family:var(--sans);font-size:13.5px;font-weight:600;cursor:pointer;min-height:40px}
-.rt-btn svg{width:16px;height:16px;flex:none}
-.rt-btn:hover{background:#13345F}
-.rt-btn-ghost{background:#fff;color:var(--navy)}
-.rt-btn-ghost:hover{background:var(--cream)}
-.rt-note{flex-basis:100%;font-size:13px;color:var(--muted)}
-.rt-note:empty{display:none}
-.rt-dl{position:relative;display:inline-block}
-.rt-menu{position:absolute;left:0;top:calc(100% + 6px);z-index:60;background:#fff;border:1px solid var(--rule);min-width:290px;display:flex;flex-direction:column}
-.rt-menu[hidden]{display:none}
-.rt-menu a{padding:11px 14px;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;border-top:1px solid var(--rule)}
-.rt-menu a:first-child{border-top:none}
-.rt-menu a:hover{background:var(--cream);text-decoration:underline;text-underline-offset:3px}
-@media print{
-  @page{margin:16mm 13mm}
-  header,footer,.record-tools,.buy,section[aria-labelledby="h-watch"]{display:none!important}
-  html,body{background:#fff!important}
-  body{color:#000!important;font-size:12pt;line-height:1.5}
-  *{background:transparent!important;box-shadow:none!important;text-shadow:none!important}
-  a{color:#000!important}
-  h1,h2,h3,.f-title{color:#000!important}
-  .card,.feature{border:1px solid #999;break-inside:avoid}
-  .cover img{border-color:#999}
-  section{border-top:1px solid #999}
+:root{
+  --navy:#0A2342; --gold:#B28D57; --ink:#1C2733; --muted:#5B6577;
+  --paper:#FAF9F6; --cream:#F5F1E8; --rule:#E4E6EA; --white:#fff;
+  --serif:"Source Serif 4", Georgia, serif; --sans:"Inter", -apple-system, "Segoe UI", sans-serif;
 }
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:var(--sans);font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.topbar{background:var(--navy);color:#fff;padding:14px 0}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.topbar .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--serif);font-size:17px;font-weight:600}
+.topbar img{width:34px;height:34px;border-radius:8px;background:#fff}
+.topbar .back{color:#C9D2DE;text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.intro{padding:28px 0 4px}
+.kicker{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:0 0 10px}
+.intro h1{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1.12;margin:0 0 10px;color:var(--navy)}
+.intro p{margin:0;color:var(--muted)}
+.tool{background:var(--white);border:1px solid var(--rule);border-top:3px solid var(--navy);border-radius:8px;padding:22px 20px;margin-top:24px}
+.tool .ch{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:0 0 8px}
+.tool h2{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--navy);margin:0 0 8px;line-height:1.2}
+.tool .who{margin:0 0 6px}
+.tool .what{margin:0 0 16px;color:var(--muted)}
+.tool video{width:100%;height:auto;border-radius:8px;background:#0A2342;display:block;margin:0 0 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 24px;border-radius:8px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:15px;border:1px solid var(--navy)}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.file-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.buyband{background:var(--navy);color:#fff;border-radius:8px;padding:24px 22px;margin-top:32px}
+.buyband .flex{display:flex;gap:18px;align-items:center}
+.buyband img{width:76px;height:auto;border-radius:8px;flex:none}
+.buyband h2{font-family:var(--serif);font-size:24px;font-weight:600;margin:0 0 6px}
+.buyband p{margin:0 0 14px;color:#E7ECF2}
+.buyband .price{font-weight:700;color:#fff}
+.otr{margin-top:16px;background:var(--cream);border:1px solid var(--rule);border-radius:8px;padding:22px 20px}
+.otr h2{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--navy);margin:0 0 6px}
+.otr p{margin:0 0 14px}
+footer{margin:40px 0 0;border-top:1px solid var(--rule);padding:22px 0 34px;color:var(--muted);font-size:13px}
+footer .f-name{font-family:var(--serif);font-size:17px;color:var(--navy);font-weight:600;margin:0 0 4px}
+footer p{margin:0}
+@media (max-width:560px){ .intro h1{font-size:32px} .buyband .flex{flex-direction:column;align-items:flex-start} }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="/links" aria-label="Flagler Coastal Enterprises"><img src="/brand/fce-mark.png" alt="" width="44" height="24"><span>Flagler Coastal Enterprises</span></a>
-    <nav aria-label="Site"><a href="/links">About</a><a href="/">On The Record</a></nav>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="https://on-the-record.coastalenterprises386.workers.dev/links"><img src="https://on-the-record.coastalenterprises386.workers.dev/brand/fce-mark.png" alt="" width="34" height="34">Flagler Coastal Enterprises</a>
+    <a class="back" href="https://on-the-record.coastalenterprises386.workers.dev/links">All links</a>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="book">
-    <div class="cover">
-      <img src="/brand/know-before-they-vote-cover.jpg" alt="Cover of Know Before They Vote by Jetmir Syla" width="1600" height="2560">
-    </div>
-    <div>
-      <p class="eyebrow">The Book</p>
-      <h1>Know Before They Vote</h1>
-      <p class="byline">by <b>Jetmir Syla</b></p>
-      <p class="lede">A plain-language guide to how local government works — and how to get involved. Twelve chapters on the meetings, budgets and votes that shape daily life in a place like Flagler County, and every chapter ends with a &ldquo;Try this&rdquo; action you can take the same week.</p>
-      <div class="buy">
-        <a class="btn" href="https://www.amazon.com/dp/B0HCTW39S1" target="_blank" rel="noopener">Get it on Amazon — Kindle $2.99 &middot; Paperback $12.99 <span aria-hidden="true">&rarr;</span></a>
-        <p class="buy-note">Both editions are live now on Amazon — Kindle $2.99 and paperback $12.99. The link opens the book&rsquo;s Amazon page, where you can pick either format.</p>
-      </div>
-    </div>
+  <div class="intro">
+    <p class="kicker">Free from the book</p>
+    <h1>The Know Before They Vote toolkit</h1>
+    <p>Three working tools from the book, free. Each one comes with a short walkthrough video showing exactly how to use it, and a one-page PDF to print, fill in, and take to the meeting.</p>
   </div>
 
-  <section aria-labelledby="h-tools">
-    <p class="eyebrow">Free downloads</p>
-    <h2 id="h-tools">Three free tools from the book</h2>
-    <p class="sec-lede">Three of the book&rsquo;s working tools, free to download. Print them, fill them in, and take them to the meeting.</p>
-    <div class="record-tools" role="group" aria-label="Record tools"><span class="rt-label">Take the record with you</span><div class="rt-actions"><button type="button" class="rt-btn" data-rt-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this page</button><button type="button" class="rt-btn rt-btn-ghost" data-rt-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>Share</button><span class="rt-dl"><button type="button" class="rt-btn rt-btn-ghost" data-rt-downloads aria-expanded="false" aria-haspopup="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>Download a tool</button><span class="rt-menu" hidden role="menu"><a href="/downloads/template-records-request.pdf" download role="menuitem">Public Records Request Email (PDF)</a><a href="/downloads/template-comment-worksheet.pdf" download role="menuitem">Your Three Minutes &mdash; Comment Worksheet (PDF)</a><a href="/downloads/template-weekly-scan.pdf" download role="menuitem">The 15-Minute Weekly Scan (PDF)</a></span></span></div><span class="rt-note" role="status" aria-live="polite"></span></div>
-    <div class="cards">
-      <div class="card">
-        <p class="ch">From Chapter 7</p>
-        <h3>Public Records Request Email</h3>
-        <p class="desc">The exact email from Chapter 7: what to ask for, how to word it, and how to keep fees down when you request public records from any government office.</p>
-        <a class="dl" href="/downloads/template-records-request.pdf" download>Download the PDF <i aria-hidden="true">&darr;</i></a>
-      </div>
-      <div class="card">
-        <p class="ch">From Chapter 6</p>
-        <h3>Your Three Minutes — Public Comment Worksheet</h3>
-        <p class="desc">A one-page worksheet from Chapter 6 for planning a public comment that lands: your three minutes at the microphone, organized before you step up.</p>
-        <a class="dl" href="/downloads/template-comment-worksheet.pdf" download>Download the PDF <i aria-hidden="true">&darr;</i></a>
-      </div>
-      <div class="card">
-        <p class="ch">From Chapter 10</p>
-        <h3>The 15-Minute Weekly Scan</h3>
-        <p class="desc">The weekly routine from Chapter 10: fifteen minutes with the agendas and the minutes, so you always know what&rsquo;s coming before they vote.</p>
-        <a class="dl" href="/downloads/template-weekly-scan.pdf" download>Download the PDF <i aria-hidden="true">&darr;</i></a>
+  <article class="tool">
+    <p class="ch">From Chapter 7 &middot; Ask for the record</p>
+    <h2>Public Records Request Email</h2>
+    <p class="who"><b>For anyone who wants a document</b> — a contract, an email thread, a report — and isn't sure how to ask.</p>
+    <p class="what">The exact email from the book: what to ask for, how to word it, and how to keep fees down when you request public records from any government office.</p>
+    <video controls preload="metadata" playsinline poster="https://on-the-record.coastalenterprises386.workers.dev/videos/promo-records-poster.jpg" src="https://on-the-record.coastalenterprises386.workers.dev/videos/promo-records.mp4" aria-label="Walkthrough: Public Records Request Email"></video>
+    <a class="btn" href="https://on-the-record.coastalenterprises386.workers.dev/downloads/template-records-request.pdf">Download the PDF <span aria-hidden="true">&darr;</span></a>
+    <p class="file-note">PDF &middot; 1 page &middot; Print it or fill it in on your phone</p>
+  </article>
+
+  <article class="tool">
+    <p class="ch">From Chapter 6 &middot; Speak at the meeting</p>
+    <h2>Your Three Minutes — Public Comment Worksheet</h2>
+    <p class="who"><b>For anyone stepping up to the microphone</b> — you get about three minutes; this makes them count.</p>
+    <p class="what">A one-page worksheet for planning a public comment that lands: your point, your facts, and your ask, organized before you step up.</p>
+    <video controls preload="metadata" playsinline poster="https://on-the-record.coastalenterprises386.workers.dev/videos/promo-three-minutes-poster.jpg" src="https://on-the-record.coastalenterprises386.workers.dev/videos/promo-three-minutes.mp4" aria-label="Walkthrough: Your Three Minutes Worksheet"></video>
+    <a class="btn" href="https://on-the-record.coastalenterprises386.workers.dev/downloads/template-comment-worksheet.pdf">Download the PDF <span aria-hidden="true">&darr;</span></a>
+    <p class="file-note">PDF &middot; 1 page &middot; Fill it in before the meeting</p>
+  </article>
+
+  <article class="tool">
+    <p class="ch">From Chapter 10 &middot; Keep up every week</p>
+    <h2>The 15-Minute Weekly Scan</h2>
+    <p class="who"><b>For anyone who wants to know what's coming</b> — before they vote, not after.</p>
+    <p class="what">The weekly routine from the book: fifteen minutes with the agendas and the minutes, so you always know what's on the table this week.</p>
+    <video controls preload="metadata" playsinline poster="https://on-the-record.coastalenterprises386.workers.dev/videos/promo-weekly-scan-poster.jpg" src="https://on-the-record.coastalenterprises386.workers.dev/videos/promo-weekly-scan.mp4" aria-label="Walkthrough: The 15-Minute Weekly Scan"></video>
+    <a class="btn" href="https://on-the-record.coastalenterprises386.workers.dev/downloads/template-weekly-scan.pdf">Download the PDF <span aria-hidden="true">&darr;</span></a>
+    <p class="file-note">PDF &middot; 1 page &middot; Fifteen minutes, once a week</p>
+  </article>
+
+  <section class="buyband">
+    <div class="flex">
+      <img src="https://on-the-record.coastalenterprises386.workers.dev/brand/know-before-they-vote-cover.jpg" alt="Cover of Know Before They Vote by Jetmir Syla" width="76" height="114">
+      <div>
+        <h2>Want the whole book?</h2>
+        <p><i>Know Before They Vote</i> — twelve chapters on the meetings, budgets and votes that shape daily life, each ending with a "Try this" action for the same week. <span class="price">Kindle $2.99 &middot; Paperback $12.99</span></p>
+        <a class="btn btn-gold" href="https://www.amazon.com/dp/B0HCTW39S1" target="_blank" rel="noopener">Buy on Amazon <span aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
   </section>
 
-  <section aria-labelledby="h-watch">
-    <p class="eyebrow">Watch</p>
-    <h2 id="h-watch">Watch the walkthroughs</h2>
-    <p class="sec-lede">Short videos — one for each tool, showing exactly how to use it.</p>
-    <div class="slots">
-      <div class="slot vid"><video controls preload="metadata" playsinline poster="/videos/promo-records-poster.jpg" src="/videos/promo-records.mp4" aria-label="Walkthrough: Public Records Request Email"></video></div>
-      <div class="slot vid"><video controls preload="metadata" playsinline poster="/videos/promo-three-minutes-poster.jpg" src="/videos/promo-three-minutes.mp4" aria-label="Walkthrough: Your Three Minutes Worksheet"></video></div>
-      <div class="slot vid"><video controls preload="metadata" playsinline poster="/videos/promo-weekly-scan-poster.jpg" src="/videos/promo-weekly-scan.mp4" aria-label="Walkthrough: The 15-Minute Weekly Scan"></video></div>
-    </div>
-  </section>
-
-  <section aria-labelledby="h-otr" style="border-top:0;padding-top:4px">
-    <div class="feature">
-      <p class="f-eyebrow">From the same publisher</p>
-      <p class="f-title" id="h-otr">On The Record</p>
-      <p class="f-text">This book grew out of On The Record, our free weekly briefing on Flagler County government — what was decided, what it costs, and what&rsquo;s coming next. Know before they vote, every Sunday.</p>
-      <a class="btn" href="https://flaglercoastalenterprises.substack.com/" target="_blank" rel="noopener">Subscribe free <span aria-hidden="true">&rarr;</span></a>
-      <p class="f-note">Free &middot; Every Sunday &middot; No noise, just the record</p>
-    </div>
+  <section class="otr">
+    <h2>From the same publisher</h2>
+    <p><b>On The Record</b> — the free weekly briefing on Flagler County government this book grew out of: what was decided, what it costs, and what's coming next. Know before they vote, every Sunday.</p>
+    <a class="btn" href="https://flaglercoastalenterprises.substack.com/subscribe" target="_blank" rel="noopener">Subscribe free <span aria-hidden="true">&rarr;</span></a>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <nav aria-label="More"><a href="/links">About us</a><a href="/">On The Record</a><a href="mailto:coastalenterprises386@gmail.com">Email us</a></nav>
-    © 2026 Flagler Coastal Enterprises LLC · Palm Coast, Florida
+    <p class="f-name">Flagler Coastal Enterprises LLC</p>
+    <p>Palm Coast, Florida &middot; People | Opportunity | A Stronger Tomorrow</p>
   </div>
 </footer>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c68d8265fc6d4f238d67c9b7cf71df1e"}'></script><!-- End Cloudflare Web Analytics -->
 
-<script id="record-tools-js-2026-12-04">
-/* Record tools: Print (window.print), Share (Web Share API with copy-link
-   fallback), and the Download-a-tool menu for this page's three PDFs. */
-(function(){
-  function noteFor(btn){ var bar=btn.closest(".record-tools"); return bar?bar.querySelector(".rt-note"):null; }
-  function copied(btn){ var n=noteFor(btn); if(!n) return; n.textContent="Link copied \u2014 pass it to a neighbor."; setTimeout(function(){ n.textContent=""; },4500); }
-  function fallbackCopy(btn,url){
-    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(function(){copied(btn);},function(){copied(btn);}); return; }
-    var ta=document.createElement("textarea"); ta.value=url; ta.style.position="fixed"; ta.style.opacity="0";
-    document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); }catch(e){} ta.remove(); copied(btn);
-  }
-  function share(btn){
-    var url=window.location.href;
-    var data={title:document.title,text:"Know Before They Vote \u2014 a plain-language guide to how local government works, plus three free tools from the book.",url:url};
-    if(navigator.share){ navigator.share(data).catch(function(err){ if(err&&err.name==="AbortError") return; fallbackCopy(btn,url); }); }
-    else fallbackCopy(btn,url);
-  }
-  function closeMenus(except){
-    var menus=document.querySelectorAll(".rt-menu");
-    for(var i=0;i<menus.length;i++){ if(menus[i]!==except) menus[i].hidden=true; }
-    var btns=document.querySelectorAll("[data-rt-downloads]");
-    for(var j=0;j<btns.length;j++){ if(!except||!except.parentElement.contains(btns[j])) btns[j].setAttribute("aria-expanded","false"); }
-  }
-  document.addEventListener("click",function(e){
-    var t=e.target; if(!t.closest) return;
-    var p=t.closest("[data-rt-print]"); if(p){ window.print(); return; }
-    var sh=t.closest("[data-rt-share]"); if(sh){ share(sh); return; }
-    var d=t.closest("[data-rt-downloads]");
-    if(d){ var menu=d.parentElement.querySelector(".rt-menu"); if(menu){ var willOpen=menu.hidden; closeMenus(menu); menu.hidden=!willOpen; d.setAttribute("aria-expanded",String(willOpen)); } return; }
-    if(!t.closest(".rt-dl")) closeMenus(null);
-  });
-  document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeMenus(null); });
-})();
-</script>
 </body>
 </html>

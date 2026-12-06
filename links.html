@@ -1,18 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" type="image/png" href="/favicon-64.png">
-<link rel="apple-touch-icon" href="/brand/fce-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flagler Coastal Enterprises</title>
 <meta name="description" content="Flagler Coastal Enterprises — a Palm Coast company rooted in community. People, opportunity and a stronger tomorrow.">
-<link rel="canonical" href="https://on-the-record.coastalenterprises386.workers.dev/links">
-<meta name="theme-color" content="#FFFFFF">
-<link rel="manifest" href="/manifest.webmanifest">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Flagler Coastal Enterprises">
 <meta property="og:title" content="Flagler Coastal Enterprises">
 <meta property="og:description" content="Building a stronger tomorrow, together. A Palm Coast company rooted in community.">
 <meta property="og:type" content="website">
@@ -22,177 +14,210 @@
 <meta name="twitter:title" content="Flagler Coastal Enterprises">
 <meta name="twitter:description" content="Building a stronger tomorrow, together. A Palm Coast company rooted in community.">
 <meta name="twitter:image" content="https://flagler-coastal-website.coastalenterprises386.workers.dev/assets/fce-og-card.png">
+<link rel="icon" type="image/png" href="https://on-the-record.coastalenterprises386.workers.dev/favicon-64.png">
+<link rel="apple-touch-icon" href="https://on-the-record.coastalenterprises386.workers.dev/brand/fce-touch-icon.png">
+<link rel="manifest" href="https://on-the-record.coastalenterprises386.workers.dev/manifest.webmanifest">
+<meta name="theme-color" content="#0A2342">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Flagler Coastal Enterprises">
+<link rel="canonical" href="https://on-the-record.coastalenterprises386.workers.dev/links">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0A2342;--ink:#16202E;--muted:#5E6878;--rule:#E4E6EA;--gold:#B28D57;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{
+  --navy:#0A2342; --gold:#B28D57; --ink:#1C2733; --muted:#5B6577;
+  --paper:#FAF9F6; --cream:#F5F1E8; --rule:#E4E6EA; --white:#fff;
+  --serif:"Source Serif 4", Georgia, serif; --sans:"Inter", -apple-system, "Segoe UI", sans-serif;
+}
 *{box-sizing:border-box}
-html,body{margin:0;background:#fff;color:var(--ink)}
-body{font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:560px;margin:0 auto;padding:0 24px}
-header{border-bottom:1px solid var(--rule)}
-.brand{display:flex;align-items:center;gap:12px;padding:20px 0;text-decoration:none}
-.brand img{width:44px;height:auto;display:block}
-.brand span{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.01em;color:var(--navy)}
-.hero{padding:44px 0 30px}
-.eyebrow{margin:0 0 14px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:none;color:var(--gold)}
-h1{margin:0 0 16px;font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.12;letter-spacing:-.01em;color:var(--navy)}
-.lede{margin:0 0 28px;font-size:17px;color:var(--muted);max-width:30em}
-.cta{display:inline-block;padding:13px 21px;background:transparent;color:var(--navy);border:1px solid var(--navy);text-decoration:none;font-weight:600;font-size:15px}
-.cta:hover{background:#F5F1E8}
-.alt{display:block;margin-top:14px;font-size:15px;color:var(--muted)}
-.alt a{color:var(--navy);text-underline-offset:3px}
-section{padding:26px 0;border-top:1px solid var(--rule)}
-h2{margin:0 0 18px;font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:none;color:var(--muted)}
-.services{list-style:none;margin:0;padding:0}
-.services li{padding:12px 0;border-bottom:1px solid var(--rule)}
-.services li:last-child{border-bottom:0}
-.services b{display:block;font-family:var(--serif);font-weight:600;font-size:19px;color:var(--navy)}
-.services span{font-size:15px;color:var(--muted)}
-.rows a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none}
-.rows a:last-child{border-bottom:0}
-.rows b{display:block;font-weight:600;color:var(--navy)}
-.rows span{display:block;font-size:13px;color:#64748B}
-.rows i{font-style:normal;color:var(--gold);font-size:19px;flex:none}
-.rows a:hover b{text-decoration:underline;text-underline-offset:3px}
-.rows a:active{background:#EDEAE2}
-footer{border-top:1px solid var(--rule);padding:22px 0 34px;font-size:13px;color:var(--muted)}
-footer nav{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px}
-footer nav a{color:var(--navy);text-decoration:none;font-weight:500}
-footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-@media(min-width:700px){h1{font-size:40px}.hero{padding:64px 0 44px}}
-.feature{border-top:2px solid var(--navy);padding:22px 20px;background:#F5F1E8}
-.feature+.feature{margin-top:16px}
-.f-eyebrow{margin:0 0 10px;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:none;color:var(--gold)}
-.f-title{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.12;letter-spacing:-.01em;color:var(--navy)}
-.f-text{margin:0 0 22px;font-size:17px;line-height:1.6;color:var(--muted);max-width:30em}
-.f-btn{display:inline-block;padding:14px 22px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
-.f-btn span{color:#D8C094;margin-left:4px}
-.f-btn:hover{background:#13345F}
-.f-note{margin:14px 0 0;font-size:13px;color:var(--muted)}
-.nl-text{margin:0 0 16px;font-size:15px;color:var(--muted);max-width:30em}
+html,body{margin:0;padding:0}
+body{font-family:var(--sans);font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+a{color:var(--navy)}
+/* ===== Brand header ===== */
+.brand-band{background:var(--navy);color:#fff;padding:30px 0 26px}
+.brand-row{display:flex;align-items:center;gap:14px}
+.brand-row img{width:52px;height:52px;border-radius:8px;background:#fff}
+.brand-name{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.15;margin:0}
+.brand-loc{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#C9D2DE;margin:3px 0 0}
+.brand-line{margin:18px 0 0;padding-top:16px;border-top:1px solid rgba(178,141,87,.55);color:var(--gold);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+/* ===== Intro ===== */
+.intro{padding:28px 0 4px}
+.intro h1{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1.12;margin:0 0 10px;color:var(--navy)}
+.intro p{margin:0;color:var(--muted);font-size:17px}
+/* ===== Sections ===== */
+section{margin-top:32px}
+.sec-label{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:0 0 12px;display:flex;align-items:center;gap:12px}
+.sec-label::after{content:"";flex:1;border-top:1px solid var(--rule)}
+.card{background:var(--white);border:1px solid var(--rule);border-top:3px solid var(--navy);border-radius:8px;padding:22px 20px;margin-bottom:16px}
+.card h3{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--navy);margin:0 0 6px;line-height:1.2}
+.card p{margin:0 0 16px;color:var(--ink)}
+.card .note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 24px;border-radius:8px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;font-size:15px;border:1px solid var(--navy)}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.btn-ghost{background:transparent;color:var(--navy)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px}
+/* ===== Hero (co-headline) ===== */
+.hero-card{background:var(--navy);color:#fff;border-radius:8px;padding:26px 22px;margin-bottom:16px}
+.hero-kicker{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+.hero-card h3{font-family:var(--serif);font-size:32px;font-weight:600;margin:0 0 10px;line-height:1.15}
+.hero-card p{margin:0 0 18px;color:#E7ECF2}
+.hero-card .note{font-size:13px;color:#B9C4D2;margin:14px 0 0}
+/* ===== Book storefront ===== */
+.book-card{background:var(--cream);border:1px solid var(--rule);border-top:3px solid var(--gold);border-radius:8px;padding:22px 20px;margin-bottom:16px}
+.book-flex{display:flex;gap:20px;align-items:flex-start}
+.book-flex img{width:128px;height:auto;border-radius:8px;box-shadow:0 1px 2px rgba(10,35,66,.06);flex:none}
+.book-card h3{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--navy);margin:0 0 6px;line-height:1.2}
+.book-card p{margin:0 0 12px}
+.price{font-size:15px;font-weight:700;color:var(--navy);margin:0 0 16px}
+.tools-row{margin-top:16px;padding-top:16px;border-top:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.tools-row p{margin:0;font-size:15px}
+.tools-row p b{color:var(--navy)}
+/* ===== Support / social ===== */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.duo .card{margin-bottom:0}
+.social-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px}
+.social-row a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;border:1px solid var(--navy);border-radius:8px;color:var(--navy);text-decoration:none;font-weight:700;font-size:15px;background:var(--white)}
+/* ===== Newsletter ===== */
+.nl-text{margin:0 0 14px}
 .nl-form{display:flex;gap:10px;flex-wrap:wrap}
-.nl-form input{flex:1 1 220px;font:inherit;font-size:17px;color:var(--ink);background:#fff;border:1px solid var(--navy);padding:12px 14px;border-radius:0}
-.nl-form button{background:var(--navy);color:#fff;border:1px solid var(--navy);font:inherit;font-weight:600;font-size:15px;padding:12px 20px;cursor:pointer}
-.nl-form button:disabled{opacity:.6;cursor:default}
-.nl-status{margin:12px 0 0;font-size:15px;color:var(--navy)}
-.nl-status:empty{margin:0}
-.nl-status.err{color:#7A1F1A}
-.nl-note{margin:10px 0 0;font-size:13px;color:var(--muted)}
-.nl-note a{color:var(--navy)}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-</style>
-<style id="links-refresh-css">
-/* ===== Family visual refresh (matching OTR Preview 1, promoted Dec. 5, 2026) ===== */
-.rows a,.row a,.link-row,.btn,.cta,.f-btn,input{border-radius:8px}
-.rows a,.row a,.cta,.f-btn{min-height:48px}
-.eyebrow,.f-eyebrow{text-transform:uppercase;letter-spacing:.08em;color:var(--navy,#0A2342)}
-.rows i{color:var(--navy,#0A2342)}
+.nl-form input[type=email]{flex:1 1 220px;min-height:52px;padding:12px 14px;border:1px solid var(--rule);border-radius:8px;font:inherit;font-size:17px;background:#fff;color:var(--ink)}
+.nl-status{font-size:15px;margin:12px 0 0;color:var(--navy)}
+.nl-status.err{color:#9a3412}
+.hp{position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;overflow:hidden}
+/* ===== Footer ===== */
+footer{margin:40px 0 0;border-top:1px solid var(--rule);padding:22px 0 34px;color:var(--muted);font-size:13px}
+footer .f-name{font-family:var(--serif);font-size:17px;color:var(--navy);font-weight:600;margin:0 0 4px}
+footer p{margin:0}
+@media (max-width:560px){
+  .intro h1{font-size:32px}
+  .duo{grid-template-columns:1fr}
+  .book-flex{flex-direction:column}
+  .book-flex img{width:112px}
+  .brand-name{font-size:19px}
+}
 </style>
 </head>
 <body>
-<header>
+
+<header class="brand-band">
   <div class="wrap">
-    <a class="brand" href="/links" aria-label="Flagler Coastal Enterprises">
-      <img src="/brand/fce-mark.png" alt="" width="44" height="24">
-      <span>Flagler Coastal Enterprises</span>
-    </a>
+    <div class="brand-row">
+      <img src="https://on-the-record.coastalenterprises386.workers.dev/brand/fce-mark.png" alt="Flagler Coastal Enterprises mark" width="52" height="52">
+      <div>
+        <p class="brand-name">Flagler Coastal Enterprises</p>
+        <p class="brand-loc">Palm Coast, Florida</p>
+      </div>
+    </div>
+    <p class="brand-line">People | Opportunity | A Stronger Tomorrow</p>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="hero">
-    <p class="eyebrow">Palm Coast, Florida</p>
-    <h1>Building a stronger tomorrow, together.</h1>
-    <p class="lede">Flagler Coastal Enterprises is a Palm Coast company rooted in community. We keep neighbors informed, stay connected to the people who live and work here, and look for ways to help our corner of Florida grow stronger.</p>
-    <a class="cta" href="mailto:coastalenterprises386@gmail.com?subject=Hello%20from%20the%20community">Get in touch</a>
-    <span class="alt">Or call <a href="tel:+19175443692">(917) 544-3692</a></span>
+  <div class="intro">
+    <h1>Everything we make, in one place.</h1>
+    <p>Local government coverage, the meeting calendar, the book, and the shop — from one Palm Coast company, rooted in community.</p>
   </div>
 
-  <section aria-labelledby="h-believe">
-    <h2 id="h-believe">What we stand for</h2>
-    <ul class="services">
-      <li><b>People</b><span>Everything starts with our neighbors, the families, workers and small businesses that make this place home.</span></li>
-      <li><b>Opportunity</b><span>We look for ways to open doors, share what we know and help good ideas get off the ground.</span></li>
-      <li><b>A stronger tomorrow</b><span>Small steps, taken together and done consistently, build a better community for everyone.</span></li>
-    </ul>
-  </section>
-
-  <section aria-labelledby="h-work">
-    <h2 id="h-work">Our work</h2>
-    <div class="feature">
-      <p class="f-title">On The Record</p>
-      <p class="f-text">Know before they vote. Nonpartisan coverage of Flagler County government.</p>
-      <a class="f-btn" href="https://on-the-record.coastalenterprises386.workers.dev/">Visit On The Record <span aria-hidden="true">&rarr;</span></a>
-      <p class="f-note">Free &middot; Updated after every meeting</p>
-    </div>
-    <div class="feature" style="margin-top:16px">
-      <p class="f-title">PublicDocket</p>
-      <p class="f-text">The meeting calendar. Searchable Flagler County public meetings, agendas and notices.</p>
-      <a class="f-btn" href="https://publicdocket.coastalenterprises386.workers.dev/">Visit PublicDocket <span aria-hidden="true">&rarr;</span></a>
-      <p class="f-note">Free &middot; Flagler County meetings and agendas</p>
+  <section aria-labelledby="h-hero">
+    <h2 class="sec-label" id="h-hero">Start here</h2>
+    <div class="hero-card">
+      <p class="hero-kicker">The flagship</p>
+      <h3>On The Record</h3>
+      <p>Flagler County government, in plain language — what your city and county decided, what it costs you, and what happens next. Every figure traced to the official record, every meeting covered, free for every neighbor. Know before they vote.</p>
+      <a class="btn btn-gold" href="https://on-the-record.coastalenterprises386.workers.dev/">Visit On The Record <span aria-hidden="true">&rarr;</span></a>
+      <p class="note">Free &middot; Updated after every meeting &middot; No account, no paywall</p>
     </div>
   </section>
 
-  <section aria-labelledby="h-connected">
-    <h2 id="h-connected">Stay connected</h2>
-    <div class="rows">
-      <a href="https://flagler-coastal-website.coastalenterprises386.workers.dev" target="_blank" rel="noopener"><div><b>Our website</b><span>Flagler Coastal Enterprises — the consulting firm, its services, and quote requests</span></div><i aria-hidden="true">&rarr;</i></a>
-      <a href="https://flaglercoastalenterprises.substack.com/subscribe" target="_blank" rel="noopener"><div><b>Newsletter</b><span>PublicDocket Weekly and On The Record — free every Sunday</span></div><i aria-hidden="true">&rarr;</i></a>
-      <a href="https://www.facebook.com/FCEPalmCoast" target="_blank" rel="noopener"><div><b>Facebook</b><span>Community updates and conversation</span></div><i aria-hidden="true">&rarr;</i></a>
-      <a href="https://x.com/fce_palmcoast" target="_blank" rel="noopener"><div><b>X</b><span>Quick updates as they happen</span></div><i aria-hidden="true">&rarr;</i></a>
-      <a href="https://www.youtube.com/@FlaglerCoastalEnterprises" target="_blank" rel="noopener"><div><b>YouTube</b><span>Videos from around Flagler County</span></div><i aria-hidden="true">&rarr;</i></a>
-      <a href="https://flaglercoastal-shop.fourthwall.com" target="_blank" rel="noopener"><div><b>The Shop</b><span>Flagler Coastal gear and On The Record merch</span></div><i aria-hidden="true">&rarr;</i></a>
-      <a href="https://www.amazon.com/dp/B0HCTW39S1" target="_blank" rel="noopener"><div><b>The Book</b><span>Live now — Kindle $2.99 · Paperback $12.99</span></div><i aria-hidden="true">&rarr;</i></a>
-      <a href="https://on-the-record.coastalenterprises386.workers.dev/templates"><div><b>Free book tools</b><span>Three free downloads from Know Before They Vote</span></div><i aria-hidden="true">&rarr;</i></a>
+  <section aria-labelledby="h-read">
+    <h2 class="sec-label" id="h-read">Read the record</h2>
+    <div class="card">
+      <h3>PublicDocket</h3>
+      <p>The meeting calendar. Every Flagler County public meeting, agenda and notice — searchable in one place, with a free Sunday digest.</p>
+      <a class="btn" href="https://publicdocket.coastalenterprises386.workers.dev/">Visit PublicDocket <span aria-hidden="true">&rarr;</span></a>
+      <p class="note">Free &middot; Flagler County meetings and agendas</p>
     </div>
   </section>
 
-  <section aria-labelledby="h-briefing">
-    <h2 id="h-briefing">The Sunday briefing, by email</h2>
-    <p class="nl-text">PublicDocket Weekly and On The Record — the week in Flagler County government, free every Sunday. Leave your email and we will add you to the list.</p>
-    <form class="nl-form" id="nlForm" novalidate>
-      <input type="email" id="nlEmail" placeholder="you@example.com" aria-label="Email address for the Sunday briefing" autocomplete="email">
-      <span class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="nlHp" name="company_website" tabindex="-1" autocomplete="off"></label></span>
-      <button type="submit" id="nlGo">Add me</button>
-    </form>
-    <p class="nl-status" id="nlStatus" role="status"></p>
-    <p class="nl-note">We add new addresses to our Substack list in batches, so your first briefing may take a week or so to arrive. Want it right away? <a href="https://flaglercoastalenterprises.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a>.</p>
+  <section aria-labelledby="h-book">
+    <h2 class="sec-label" id="h-book">The book</h2>
+    <div class="book-card">
+      <div class="book-flex">
+        <img src="https://on-the-record.coastalenterprises386.workers.dev/brand/know-before-they-vote-cover.jpg" alt="Cover of Know Before They Vote by Jetmir Syla" width="128" height="192">
+        <div>
+          <h3>Know Before They Vote</h3>
+          <p>A plain-language guide to how your local government actually works — meetings, budgets, votes and records — so you can walk in knowing. By Jetmir Syla.</p>
+          <p class="price">Kindle $2.99 &middot; Paperback $12.99</p>
+          <a class="btn btn-gold" href="https://www.amazon.com/dp/B0HCTW39S1" target="_blank" rel="noopener">Buy on Amazon <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+      <div class="tools-row">
+        <p><b>Free book tools</b> — three free downloads from the book: a records request, a public-comment worksheet, and the 15-minute weekly scan.</p>
+        <a class="btn btn-ghost" href="https://on-the-record.coastalenterprises386.workers.dev/templates">Get the free tools <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-support">
+    <h2 class="sec-label" id="h-support">Support the work</h2>
+    <div class="duo">
+      <div class="card">
+        <h3>The Shop</h3>
+        <p>Flagler Coastal gear and On The Record merch — made to order, shipped in the USA.</p>
+        <a class="btn" href="https://flaglercoastal-shop.fourthwall.com" target="_blank" rel="noopener">Shop <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="card">
+        <h3>Sponsor</h3>
+        <p>Put your name behind independent local coverage. Sponsor spots from $25 — every spot labeled, sponsors never influence what we publish.</p>
+        <a class="btn" href="https://publicdocket.coastalenterprises386.workers.dev/">Become a sponsor <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-loop">
+    <h2 class="sec-label" id="h-loop">Stay in the loop</h2>
+    <div class="card">
+      <h3>The Sunday briefing, by email</h3>
+      <p class="nl-text">PublicDocket Weekly and On The Record — the week in Flagler County government, free every Sunday. Leave your email and we will add you to the list.</p>
+      <form class="nl-form" id="nlForm" novalidate>
+        <input type="email" id="nlEmail" placeholder="you@example.com" aria-label="Email address for the Sunday briefing" autocomplete="email">
+        <span class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="nlHp" name="company_website" tabindex="-1" autocomplete="off"></label></span>
+        <button type="submit" class="btn" id="nlGo">Add me</button>
+      </form>
+      <p class="nl-status" id="nlStatus" role="status"></p>
+      <div class="social-row">
+        <a href="https://www.facebook.com/FCEPalmCoast" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.youtube.com/@FlaglerCoastalEnterprises" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://x.com/fce_palmcoast" target="_blank" rel="noopener">X</a>
+      </div>
+      <p class="note">Prefer Substack? <a href="https://flaglercoastalenterprises.substack.com/subscribe" target="_blank" rel="noopener">Subscribe there instead</a> — same briefing, free.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-company">
+    <h2 class="sec-label" id="h-company">The company</h2>
+    <div class="card">
+      <h3>Flagler Coastal Enterprises</h3>
+      <p>The consulting firm behind all of it — operations consulting, project cost research, business systems, and development advisory for owners and operators across Northeast Florida.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://flagler-coastal-website.coastalenterprises386.workers.dev/" target="_blank" rel="noopener">Our website <span aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-ghost" href="mailto:coastalenterprises386@gmail.com?subject=Hello%20from%20the%20community">Get in touch</a>
+        <a class="btn btn-ghost" href="tel:+19175443692">Call (917) 544-3692</a>
+      </div>
+    </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <nav aria-label="Contact"><a href="mailto:coastalenterprises386@gmail.com">Email us</a><a href="tel:+19175443692">Call us</a></nav>
-    © 2026 Flagler Coastal Enterprises LLC · Palm Coast, Florida
+    <p class="f-name">Flagler Coastal Enterprises LLC</p>
+    <p>Palm Coast, Florida &middot; People | Opportunity | A Stronger Tomorrow</p>
   </div>
 </footer>
-<script>
-/* Wave 1 (JS/data lane): (1) canonical tag for /links, matching the
-   index.html pattern and this page's og:url; (2) PublicDocket row in
-   the 'Our work' section, matching the On The Record .feature format.
-   Both are idempotent — if a static HTML lane already added either,
-   this script adds nothing and changes no existing href. */
-(function(){
-  if(!document.querySelector('link[rel="canonical"]')){
-    var c=document.createElement("link"); c.rel="canonical";
-    c.href="https://on-the-record.coastalenterprises386.workers.dev/links";
-    document.head.appendChild(c);
-  }
-  var work=document.querySelector('section[aria-labelledby="h-work"]');
-  if(work && !work.querySelector('a[href="https://publicdocket.coastalenterprises386.workers.dev/"]')){
-    var f=document.createElement("div"); f.className="feature feature--publicdocket"; f.style.marginTop="16px";
-    var t=document.createElement("p"); t.className="f-title"; t.textContent="PublicDocket";
-    var x=document.createElement("p"); x.className="f-text"; x.textContent="Every Flagler County public meeting, agenda and notice \u2014 searchable in one place.";
-    var a=document.createElement("a"); a.className="f-btn"; a.href="https://publicdocket.coastalenterprises386.workers.dev/"; a.innerHTML='Visit PublicDocket <span aria-hidden="true">&rarr;</span>';
-    var n=document.createElement("p"); n.className="f-note"; n.textContent="Free \u00B7 Flagler County meetings and agendas";
-    f.appendChild(t); f.appendChild(x); f.appendChild(a); f.appendChild(n); work.appendChild(f);
-  }
-})();
-</script>
+
 <script>
 (function(){
   var form=document.getElementById("nlForm"); if(!form) return;
@@ -202,17 +227,16 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
     var addr=document.getElementById("nlEmail").value.trim();
     st.className="nl-status";
     if(!addr||addr.indexOf("@")<0){ st.textContent="Please enter your email address first."; st.classList.add("err"); return; }
-    btn.disabled=true; st.textContent="Saving…";
+    btn.disabled=true; st.textContent="Saving\u2026";
     fetch("https://fce-forms.coastalenterprises386.workers.dev/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({type:"newsletter",email:addr,company_website:document.getElementById("nlHp").value})}).then(function(r){
       return r.json().catch(function(){ return {ok:false,errors:["That didn't save. Please try again."]}; }).then(function(j){
         btn.disabled=false;
-        if(r.ok&&j.ok){ st.textContent="Thanks — your email is saved. We add new addresses in batches, so watch for the next Sunday briefing."; form.reset(); }
+        if(r.ok&&j.ok){ st.textContent="Thanks \u2014 your email is saved. We add new addresses in batches, so watch for the next Sunday briefing."; form.reset(); }
         else { st.textContent=(j.errors&&j.errors[0])||"That didn't save. Please try again."; st.classList.add("err"); }
       });
     }).catch(function(){ btn.disabled=false; st.textContent="That didn't save. Please try again."; st.classList.add("err"); });
   });
 })();
 </script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c68d8265fc6d4f238d67c9b7cf71df1e"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
