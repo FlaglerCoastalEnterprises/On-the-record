@@ -3850,10 +3850,10 @@ function renderCoverage(){
   var weeks=(c.archive?c.archive.length:0)+1;
   var html='<article class="cov-card cov-card-live"><span class="cov-status cov-status-live">● Live now</span><h2>'+c.name+'</h2><p>The original edition — every public building on one map, with the week’s decisions, dollars and development, each item sourced. Current week: '+c.weekLabel+'.</p><div class="cov-counts"><span>'+c.facilities.length+' places mapped</span><span>'+news+' with news this week</span><span>'+weeks+' weeks on the record</span></div><a class="sc-link" href="#/map">Open the '+c.name+' map →</a></article>';
   COUNTIES.filter(function(x){ return x.status!=="live"; }).forEach(function(x){
-    html+='<article class="cov-card"><span class="cov-status cov-status-soon">Coming soon</span><h2>'+x.name+'</h2><p>'+x.note+'</p></article>';
+    html+='<article class="cov-card"><span class="cov-status cov-status-soon">Not yet published</span><h2>'+x.name+'</h2><p>'+x.note+'</p></article>';
   });
   CITY_EDITIONS.forEach(function(x){
-    html+='<article class="cov-card"><span class="cov-status cov-status-soon">Coming soon · '+x.kind+'</span><h2>'+x.name+'</h2><p>'+x.note+'</p></article>';
+    html+='<article class="cov-card"><span class="cov-status cov-status-soon">Not yet published · '+x.kind+'</span><h2>'+x.name+'</h2><p>'+x.note+'</p></article>';
   });
   wrap.innerHTML=html;
 }
