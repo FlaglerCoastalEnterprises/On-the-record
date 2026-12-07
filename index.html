@@ -3700,7 +3700,9 @@ function renderPreviewCounts(){
 /* ---------- This Week article ---------- */
 function articleItemHTML(f){
   var tags=(f.cats||[]).map(function(c){ return '<span class="ai-tag">'+(TOPIC_SHORT[c]||c)+'</span>'; }).join("");
-  return '<article class="article-item"><span class="ai-place">'+f.name+' · '+f.address+'</span><h3>'+f.headline+'</h3>'+(tags?'<div class="ai-tags">'+tags+'</div>':'')+(f.moneyAmount?'<div class="money-amount">'+moneyDisplayHTML(f)+'</div>':'')+(f.devStatus?'<span class="status-label">Status: '+f.devStatus+'</span>':'')+'<p>'+summaryFor(f,460)+'</p><span class="ai-src">'+sourceLineHTML(f,(f.bullets||[])[0]||"")+'</span><span class="card-meta"><a href="#corrections">Corrections to this record</a></span><a class="ai-link" href="#building='+f.slug+'">Open on the map →</a></article>';
+  var rec=(window.OTRRecords&&OTRRecords.currentWeekId())?OTRRecords.lookup(OTRRecords.currentWeekId(),f.id):null;
+  var recHtml=rec?OTRRecords.footerHTML(rec):"";
+  return '<article class="article-item"><span class="ai-place">'+f.name+' · '+f.address+'</span><h3>'+f.headline+'</h3>'+(tags?'<div class="ai-tags">'+tags+'</div>':'')+(f.moneyAmount?'<div class="money-amount">'+moneyDisplayHTML(f)+'</div>':'')+(f.devStatus?'<span class="status-label">Status: '+f.devStatus+'</span>':'')+'<p>'+summaryFor(f,460)+'</p><span class="ai-src">'+sourceLineHTML(f,(f.bullets||[])[0]||"")+'</span>'+(rec?recHtml:'<span class="card-meta"><a href="#corrections">Corrections to this record</a></span>')+'<a class="ai-link" href="#building='+f.slug+'">Open on the map →</a></article>';
 }
 /* ---------- This week by government (list-first path) ---------- */
 function byGovHTML(){
@@ -3777,10 +3779,12 @@ var ARCHIVE=[
   ]}
 ];
 var archiveTopic="all";
-function archiveItemHTML(it){
+function archiveItemHTML(it,weekLabel){
   var f=it.facilityId?facilityById(it.facilityId):null;
   var link=f?'<a class="ai-link" href="#building='+f.slug+'">Open on the map →</a>':"";
-  return '<article class="article-item"><span class="ai-place">'+it.board+'</span><h3>'+it.headline+'</h3><p>'+it.summary+'</p><span class="ai-src">Source: '+it.sourceName+' · <a href="'+it.portal.url+'" target="_blank" rel="noopener">Official record ↗</a></span>'+link+'</article>';
+  var rec=(window.OTRRecords&&weekLabel)?OTRRecords.lookupByLabel(weekLabel,it.facilityId):null;
+  var recHtml=rec?OTRRecords.footerHTML(rec):"";
+  return '<article class="article-item"><span class="ai-place">'+it.board+'</span><h3>'+it.headline+'</h3><p>'+it.summary+'</p><span class="ai-src">Source: '+it.sourceName+' · <a href="'+it.portal.url+'" target="_blank" rel="noopener">Official record ↗</a></span>'+recHtml+link+'</article>';
 }
 function renderArchive(){
   var wrap=document.getElementById("archiveList"); if(!wrap) return;
@@ -3793,7 +3797,7 @@ function renderArchive(){
     TOPIC_ORDER.forEach(function(t){
       var group=items.filter(function(it){ return it.topics.indexOf(t)>-1; });
       if(!group.length) return;
-      html+='<h3 class="article-topic" style="font-size:19px;margin-top:20px">'+TOPIC_SHORT[t]+'</h3>'+group.map(archiveItemHTML).join("");
+      html+='<h3 class="article-topic" style="font-size:19px;margin-top:20px">'+TOPIC_SHORT[t]+'</h3>'+group.map(function(it){ return archiveItemHTML(it,w.label); }).join("");
     });
     html+='</section>';
   });
@@ -4242,6 +4246,10 @@ document.addEventListener("keydown",function(e){
      embedded fallback), so every view renders once, from the final data. */
   (window.__dataReady||Promise.resolve()).then(function(){
     renderTopStories(); renderPreviewCounts(); renderWeek(); renderArchive(); renderCoverage(); wirePhase4Forms();
+    /* Record cards (B-1): week JSONs load async; re-render Week + Archive
+       once the record index is ready so footers appear on first paint
+       whenever the data is already cached, and on the re-render after. */
+    if(window.OTRRecords) OTRRecords.ready.then(function(){ renderWeek(); renderArchive(); });
     handleRoute();
   });
 })();
@@ -4844,6 +4852,10 @@ input[type="email"],input[type="text"],input[type="search"]{min-height:48px}
 /* V7 trust meta line */
 .card-meta{display:block;font-size:13px;color:#5B6577;margin-top:8px}
 .card-meta a{color:var(--navy);font-weight:600}
+.record-meta{display:block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:12.5px;color:#5B6577}
+.record-meta b{color:var(--navy);font-weight:700}
+.record-copy{margin:6px 8px 0 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--navy);font-size:12.5px;font-weight:700;cursor:pointer}
+.record-corr{font-size:12.5px;color:var(--navy);font-weight:600}
 .sc-meta{font-size:13px}
 .sc-src{font-size:13px}
 .article-item .ai-src{font-size:13px}
@@ -4876,6 +4888,7 @@ input[type="email"],input[type="text"],input[type="search"]{border-radius:8px}
 <script src="/archive-search.js" defer></script>
 <script src="/corrections-view.js" defer></script>
 <script src="/map-card.js" defer></script>
+<script src="/record-card.js" defer></script>
 <style id="otr-corr-css">
 .corr-h{font-family:var(--serif);color:var(--navy);font-size:19px;margin:20px 0 10px}
 .corr-card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:14px 16px;margin:0 0 12px}
