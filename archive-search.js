@@ -50,7 +50,7 @@
       text: "Adopted total $333,288,593 · Millage 8.0698 · Amendments and spending so far, with the gaps labeled, on the Follow the Money page.",
       href: "/budget" },
     { type: "Budget", title: "Palm Coast budget, 2026–27 — $533,947,885 adopted",
-      meta: "Palm Coast City Council · Resolutions 2026-124 / 2026-125 · Adopted Sep. 23, 2026",
+      meta: "Palm Coast City Council · Resolution 2026-125 · Adopted Sep. 23, 2026",
       text: "Adopted total $533,947,885 · General Fund $88,006,917 · Millage 4.1387, at the rolled-back rate · Amendments and spending so far on the Follow the Money page.",
       href: "/budget" },
     { type: "Budget", title: "Bunnell budget, 2026–27 — $43,209,475 adopted",
