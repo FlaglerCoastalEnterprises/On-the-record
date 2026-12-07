@@ -74,6 +74,8 @@
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && sheet && !sheet.hidden) closeCard();
     });
+    /* The sheet is viewport-fixed; leaving the map view closes it. */
+    window.addEventListener("hashchange", function () { if (String(location.hash).indexOf("#/map") !== 0) closeCard(); });
     return sheet;
   }
 
@@ -132,11 +134,11 @@
       if (card.moneyAmount) {
         html += '<div class="mc-money"><span class="mc-money-label">' + esc(card.moneyLabel || "Amount") + '</span><span class="mc-money-amt">' + esc(card.moneyAmount) + "</span></div>";
       }
-      var meets = (card.meetings || []).slice().sort(function (a, b) { return String(a.date || "").localeCompare(String(b.date || "")); }).map(function (mt) {
+      var meets = (card.meetings || []).map(function (mt) {
         return '<li><span class="mc-date">' + esc(fmtDate(mt.date)) + (mt.time ? " · " + esc(mt.time) : "") + '</span> <a href="' + esc(mt.officialSource) + '" target="_blank" rel="noopener">' + esc(mt.title || "Meeting") + "</a>" + (mt.status && mt.status !== "Confirmed" ? ' <span class="mc-status">' + esc(mt.status) + "</span>" : "") + "</li>";
       }).join("");
       html += section("Meetings", meets ? '<ul class="mc-list">' + meets + "</ul>" : "<p>No upcoming meetings on the calendar for this body.</p>", true);
-      var docs = (card.documents || []).slice().sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); }).map(function (d) {
+      var docs = (card.documents || []).map(function (d) {
         return '<li><span class="mc-date">' + esc(fmtDate(d.date)) + '</span> <a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.title) + "</a></li>";
       }).join("");
       if (docs) html += section("Documents", '<ul class="mc-list">' + docs + "</ul>", false);
