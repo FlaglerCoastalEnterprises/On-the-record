@@ -38,21 +38,15 @@
   }
  },
  "topicNextMeeting": {
-  "meetings": "Tue Dec 1, 6 p.m. — Palm Coast City Council",
+  "meetings": "Mon Dec 7, 9 a.m. — County Commission",
   "money": "Mon Dec 7, 9:30 a.m. — fire-rescue assessment hearing",
-  "development": "Tue Dec 1, 6 p.m. — Palm Coast City Council",
+  "development": "Tue Dec 8, 9 a.m. — Palm Coast City Council workshop",
   "safety": "Mon Dec 7, 9:30 a.m. — fire-rescue assessment hearing",
   "schools": "Mon Dec 14, 6 p.m. — School Board regular meeting",
   "community": "Library Board of Trustees — monthly, date not yet posted"
  },
  "keyDates": {
   "meetings": [
-   {
-    "date": "Tue Dec 1",
-    "time": "6 p.m.",
-    "title": "Palm Coast City Council — business meeting",
-    "follow": "Palm Coast City Council Dec 1"
-   },
    {
     "date": "Mon Dec 7",
     "time": "9 a.m.",
@@ -64,6 +58,12 @@
     "time": "9:30 a.m.",
     "title": "County Commission — public hearing, fire-rescue assessments",
     "follow": "Fire-rescue assessment hearing Dec 7"
+   },
+   {
+    "date": "Tue Dec 8",
+    "time": "9 a.m.",
+    "title": "Palm Coast City Council — workshop",
+    "follow": "Palm Coast City Council workshop Dec 8"
    }
   ],
   "money": [
@@ -74,36 +74,36 @@
     "follow": "Fire-rescue assessment hearing Dec 7"
    },
    {
-    "date": "Tue Dec 1",
-    "time": "6 p.m.",
-    "title": "Palm Coast City Council — business meeting",
-    "follow": "Palm Coast City Council Dec 1"
-   },
-   {
     "date": "Mon Dec 7",
     "time": "9 a.m.",
     "title": "County Commission — regular meeting",
     "follow": "County Commission Dec 7"
-   }
-  ],
-  "development": [
-   {
-    "date": "Tue Dec 1",
-    "time": "6 p.m.",
-    "title": "Palm Coast City Council — business meeting",
-    "follow": "Palm Coast City Council Dec 1"
-   },
-   {
-    "date": "Wed Dec 2",
-    "time": "5:30 p.m.",
-    "title": "Planning Board — special meeting, wastewater treatment plant expansion",
-    "follow": "Planning Board special meeting Dec 2"
    },
    {
     "date": "Tue Dec 8",
     "time": "9 a.m.",
     "title": "Palm Coast City Council — workshop",
     "follow": "Palm Coast City Council workshop Dec 8"
+   }
+  ],
+  "development": [
+   {
+    "date": "Tue Dec 8",
+    "time": "9 a.m.",
+    "title": "Palm Coast City Council — workshop",
+    "follow": "Palm Coast City Council workshop Dec 8"
+   },
+   {
+    "date": "Tue Dec 8",
+    "time": "6 p.m.",
+    "title": "County Planning and Development Board — regular meeting",
+    "follow": "Planning and Development Board Dec 8"
+   },
+   {
+    "date": "Thu Dec 10",
+    "time": "5:30 p.m.",
+    "title": "Flagler Beach City Commission — regular meeting",
+    "follow": "Flagler Beach Commission Dec 10"
    }
   ],
   "safety": [
@@ -156,18 +156,6 @@
   ]
  },
  "calendar30": [
-  {
-   "date": "Tue Dec 1",
-   "time": "6 p.m.",
-   "board": "Palm Coast City Council",
-   "title": "business meeting"
-  },
-  {
-   "date": "Wed Dec 2",
-   "time": "5:30 p.m.",
-   "board": "Palm Coast Planning Board",
-   "title": "special meeting — wastewater treatment plant expansion"
-  },
   {
    "date": "Mon Dec 7",
    "time": "9 a.m.",
@@ -253,6 +241,18 @@
    "title": "regular meeting"
   },
   {
+   "date": "Wed Dec 16",
+   "time": "9 a.m.",
+   "board": "Technical Review Committee",
+   "title": "regular meeting"
+  },
+  {
+   "date": "Wed Dec 16",
+   "time": "5 p.m.",
+   "board": "Contractor Review Board",
+   "title": "regular meeting"
+  },
+  {
    "date": "Thu Dec 17",
    "time": "6 p.m.",
    "board": "Town of Marineland Commission",
@@ -267,7 +267,7 @@
  ],
  "calendarNote": "Dates follow each board’s published regular schedule — confirm on the board’s agenda page before you go.",
  "schoolsWeek": {
-  "headline": "No School Board meeting this week (Nov 30–Dec 6). The board reorganized Nov. 17 and cleared the YMCA’s final hurdle.",
+  "headline": "Agenda workshop Tue Dec. 8, 3 p.m.; regular meeting Mon Dec. 14, 6 p.m.",
   "votes": [
    "Nov 17 — Ramirez chair / Ruddy vice chair",
    "Nov 17 — $3M YMCA share approved unanimously (35-year lease)",

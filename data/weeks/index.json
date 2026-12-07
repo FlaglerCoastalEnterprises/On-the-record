@@ -1,9 +1,9 @@
 [
  {
-  "id": "2026-11-30",
-  "label": "Week of Nov 30–Dec 6, 2026",
-  "range": "Nov 30–Dec 6, 2026",
-  "file": "2026-11-30.json",
+  "id": "2026-12-07",
+  "label": "Week of Dec 7–13, 2026",
+  "range": "Dec 7–13, 2026",
+  "file": "2026-12-07.json",
   "current": true
  },
  {
@@ -18,6 +18,13 @@
   "label": "Week of Nov 23–29, 2026",
   "range": "Nov 23–29, 2026",
   "file": "2026-11-23.json",
+  "current": false
+ },
+ {
+  "id": "2026-11-30",
+  "label": "Week of Nov 30–Dec 6, 2026",
+  "range": "Nov 30–Dec 6, 2026",
+  "file": "2026-11-30.json",
   "current": false
  }
 ]
