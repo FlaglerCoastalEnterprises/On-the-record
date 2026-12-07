@@ -1,0 +1,34 @@
+{
+ "id": 24,
+ "slug": "flagler-beach-police-department",
+ "kind": "facility",
+ "name": "Flagler Beach Police Department",
+ "short": "Police · S Flagler Ave",
+ "type": "Law Enforcement · Public Safety",
+ "address": "204 S Flagler Ave, Flagler Beach",
+ "mapsQ": "Flagler Beach Police Department 204 S Flagler Ave Flagler Beach FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is the Flagler Beach Police Department.</p><p><strong>Records:</strong> (386) 517-2020 · fbpd.org</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Flagler Beach Police Department headquarters, on South Flagler Avenue.",
+   "badge": "ALWAYS ON",
+   "storyDate": "",
+   "bullets": [
+    "The city's police department HQ.",
+    "Non-emergency: (386) 517-2020.",
+    "Source: Flagler Beach Police Department (fbpd.org).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Open — non-emergency (386) 517-2020; emergencies 911.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

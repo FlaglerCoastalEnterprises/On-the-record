@@ -1,0 +1,19 @@
+{
+ "id": "pdc-blox-cable-landing-station",
+ "slug": "dc-blox-cable-landing-station",
+ "kind": "project",
+ "name": "DC BLOX Cable Landing Station",
+ "location": "1035 Town Center Blvd, Palm Coast",
+ "developer": "DC BLOX",
+ "size": "33,760 sq ft · U.S. landing station for Google’s Sol subsea cable (Spain–Azores–Bermuda–Florida)",
+ "status": "Under construction",
+ "sources": [
+  {
+   "label": "City of Palm Coast — cable landing station page",
+   "url": "https://www.palmcoast.gov/cls"
+  }
+ ],
+ "meetings": [],
+ "documents": [],
+ "stories": []
+}

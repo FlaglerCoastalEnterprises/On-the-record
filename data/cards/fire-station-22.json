@@ -1,0 +1,35 @@
+{
+ "id": 12,
+ "slug": "fire-station-22",
+ "kind": "facility",
+ "name": "Fire Station 22",
+ "short": "Fire Department · Palm Harbor",
+ "type": "Public Safety · Palm Coast Fire Department",
+ "address": "350 Palm Coast Pkwy NE, Palm Coast",
+ "mapsQ": "Fire Station 22 350 Palm Coast Pkwy NE Palm Coast FL",
+ "moneyLabel": "Budget amendment for higher station costs",
+ "moneyAmount": "$230,000",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station — home to Engine 22 and Rescue 22, serving the Palm Harbor area.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Palm Coast's brand-new fire station — opened Oct 8, replacing the city's original 1977 firehouse.",
+   "badge": "QUIET THIS WEEK",
+   "storyDate": "",
+   "bullets": [
+    "Budget amendment — Fire Impact Fee Fund: city summary ties it to +$230,000 for higher Fire Station 22 costs. Passed unanimously. (Meeting record frames it as a FY25→FY26 carry-forward — both framings noted; packet is the tiebreaker.)",
+    "Grand opening Thu Oct 8, 2026: a traditional hose-uncoupling ceremony opened the ~10,000 sq ft station at Palm Coast Pkwy & Colbert Ln, serving the Palm Harbor area. Designed by Schenkel Schultz; built by Wharton-Smith.",
+    "It replaces Palm Coast's original fire station — built in 1977 by ITT and donated to the Palm Coast Service District, at 307 Palm Coast Pkwy NE. The original building is being preserved and repurposed.",
+    "Sources: City of Palm Coast newsroom & Palm Coast Connect fire projects pages (palmcoast.gov).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "In service now — Engine 22 and Rescue 22 run from this station. No upcoming public item this week.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

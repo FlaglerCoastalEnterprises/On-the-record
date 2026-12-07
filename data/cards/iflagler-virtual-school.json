@@ -1,0 +1,33 @@
+{
+ "id": 42,
+ "slug": "iflagler-virtual-school",
+ "kind": "facility",
+ "name": "iFlagler Virtual School",
+ "short": "Virtual · E Highway 100",
+ "type": "Virtual School · Grades K-12",
+ "address": "5400 E Highway 100, Portable 5, Palm Coast",
+ "mapsQ": "iFlagler Virtual School 5400 E Highway 100 Palm Coast FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>Virtual school. Site: <a href=\"https://www.iflagler.org\" target=\"_blank\" rel=\"noopener\">iflagler.org</a> · (386) 447-1520</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "iFlagler Virtual School — Grades K-12, online. FLDOE grade in 2025-26: I (Incomplete — no letter grade issued).",
+   "badge": "GRADE I · INCOMPLETE",
+   "storyDate": "",
+   "bullets": [
+    "Grades K-12, virtual. FLDOE issued no letter grade in 2025-26 — grade listed as Incomplete (I). Source: <a href=\"https://www.fldoe.org/accountability/accountability-reporting/school-grades/index.stml\" target=\"_blank\" rel=\"noopener\">FLDOE School Grades 2026 (2025-26)</a>.",
+    "School site: <a href=\"https://www.iflagler.org\" target=\"_blank\" rel=\"noopener\">iflagler.org</a> · Phone: (386) 447-1520.",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Virtual school — see iflagler.org for enrollment and calendar.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

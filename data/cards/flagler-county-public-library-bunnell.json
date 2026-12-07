@@ -1,0 +1,35 @@
+{
+ "id": 19,
+ "slug": "flagler-county-public-library-bunnell",
+ "kind": "facility",
+ "name": "Flagler County Public Library — Bunnell (Nexus Center)",
+ "short": "Library · Commerce Pkwy, Bunnell",
+ "type": "Public Library · Community",
+ "address": "2199 Commerce Pkwy, Bunnell",
+ "mapsQ": "Flagler County Public Library Bunnell 2199 Commerce Pkwy Bunnell FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is the Bunnell branch of the Flagler County Public Library, inside the Nexus Center. The Library Board of Trustees posts monthly agendas and minutes.</p><p><strong>Phone:</strong> (386) 437-7390 · flaglerlibrary.org</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "The Bunnell library branch — now inside the county's Nexus Center on Commerce Pkwy.",
+   "badge": "MOVED · AT NEXUS",
+   "storyDate": "",
+   "bullets": [
+    "The Bunnell Library at Marvin's Garden closed in October 2026 and moved to the Nexus Center (Flagler County Public Library).",
+    "The Nexus Center also houses the county's Health & Human Services (Senior Services, Housing Services, congregate meals) and a community room.",
+    "Phone: (386) 437-7390. Hours: see flaglerlibrary.org — new hours took effect in December.",
+    "Source: Flagler County Public Library (flaglerlibrary.org).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Open now at the Nexus Center — the old Marvin's Garden location is closed.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

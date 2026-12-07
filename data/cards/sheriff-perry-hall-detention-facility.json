@@ -1,0 +1,34 @@
+{
+ "id": 22,
+ "slug": "sheriff-perry-hall-detention-facility",
+ "kind": "facility",
+ "name": "Sheriff Perry Hall Inmate Detention Facility",
+ "short": "County Jail · Justice Ln, Bunnell",
+ "type": "Detention Facility · Public Safety",
+ "address": "1002 Justice Ln, Bunnell",
+ "mapsQ": "Sheriff Perry Hall Inmate Detention Facility 1002 Justice Ln Bunnell FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is the county jail, operated by the Sheriff’s Office. Inmate search and visitation info: flaglersheriff.com.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Flagler County's jail — the Sheriff Perry Hall Inmate Detention Facility.",
+   "badge": "ALWAYS ON",
+   "storyDate": "",
+   "bullets": [
+    "The county's only jail, run by the Flagler County Sheriff's Office (flaglersheriff.com).",
+    "Video visitation and detention administration are next door at 1001 Justice Lane.",
+    "Source: Flagler County Sheriff's Office (flaglersheriff.com/contact-us).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Visitation is by video at 1001 Justice Ln — see the Sheriff's website for scheduling.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

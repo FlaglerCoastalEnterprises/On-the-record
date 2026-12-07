@@ -1,0 +1,84 @@
+{
+ "id": 5,
+ "slug": "bunnell-city-hall",
+ "kind": "facility",
+ "name": "Old Bunnell City Hall",
+ "short": "Historic City Hall · Church St",
+ "type": "Historic Landmark · Former City Hall",
+ "address": "200 S Church St, Bunnell",
+ "mapsQ": "Bunnell City Hall 200 S Church St Bunnell FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here anymore</p><p>This is the historic former City Hall, now a city event venue. Bunnell’s City Commission, administration and Police Department are at 2400 Commerce Pkwy — see the <a href=\"#building=bunnell-commission-chambers\">Bunnell Commission Chambers</a> pin.</p>",
+ "shareLine": "",
+ "meetings": [
+  {
+   "date": "2026-12-14",
+   "time": "7:00 p.m.",
+   "title": "Regular meeting",
+   "status": "On regular schedule",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "date": "2026-11-23",
+   "time": "7:00 p.m.",
+   "title": "Regular meeting",
+   "status": "On regular schedule",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "7:00 p.m.",
+   "title": "Regular meeting",
+   "status": "On regular schedule",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "date": "2026-10-28",
+   "time": "9:00 a.m.",
+   "title": "Special meeting: De Novo hearing on Project Butterfly",
+   "status": "Confirmed",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "date": "2026-10-26",
+   "time": "7:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  }
+ ],
+ "documents": [
+  {
+   "date": "",
+   "title": "Agendas & Minutes | City of Bunnell",
+   "url": "https://www.bunnellcity.us/1479/Agendas-Minutes",
+   "summary": "Agendas and minutes for the Bunnell City Commission, Planning, Zoning and Appeals Board and Code Enforcement Board."
+  },
+  {
+   "date": "2026-10-13",
+   "title": "City of Bunnell announces special Commission meeting for De Novo hearing regarding Project Butterfly",
+   "url": "https://www.bunnellcity.us/CivicAlerts.aspx?AID=35",
+   "summary": "Media release. The Commission will rehear the Project Butterfly application on Oct. 28 at 9 a.m. after appeals of the Sept. 1 Planning, Zoning and Appeals Board decision. Order: staff, applicant, appellants (20 min), appellees (20 min), rebuttal (15 min), public comment, then decision. Notices mailed to owners within 500 feet."
+  }
+ ],
+ "stories": [
+  {
+   "headline": "Bunnell's original coquina-stone City Hall (1936–37) — city offices have moved to Commerce Pkwy.",
+   "badge": "HISTORIC",
+   "storyDate": "",
+   "bullets": [
+    "Built in 1936–37 with a WPA grant, this one-story coquina-stone building served as Bunnell's City Hall for decades.",
+    "City administration, the Police Department and the City Commission have moved to the city's new complex at 2400 Commerce Pkwy — see the Bunnell Commission Chambers pin for meetings and the Bunnell Police Department pin.",
+    "The old hall is now used as a city event and meeting venue.",
+    "Source: City of Bunnell (bunnellcity.us) — the city's official site now lists 2400 Commerce Pkwy as the city address.",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "For city business, go to 2400 Commerce Pkwy. Commission meetings: see the Bunnell Commission Chambers pin.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

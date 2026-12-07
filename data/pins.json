@@ -1,0 +1,1156 @@
+{
+ "generated": "2026-12-07T12:58:00.627Z",
+ "count": 54,
+ "pins": [
+  {
+   "id": 1,
+   "slug": "government-services-building",
+   "card": "government-services-building.json",
+   "name": "Government Services Building",
+   "short": "County HQ · BOCC",
+   "address": "1769 E Moody Blvd, Bunnell",
+   "lat": 29.47195,
+   "lng": -81.2457,
+   "kind": "facility",
+   "category": "meetings",
+   "cats": [
+    "meetings",
+    "money"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 7,
+    "documents": 7,
+    "stories": 5
+   }
+  },
+  {
+   "id": 2,
+   "slug": "kim-c-hammond-justice-center",
+   "card": "kim-c-hammond-justice-center.json",
+   "name": "Kim C. Hammond Justice Center",
+   "short": "Courthouse · Clerk of Court",
+   "address": "1769 E Moody Blvd, Bunnell",
+   "lat": 29.47345,
+   "lng": -81.2457,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 3,
+   "slug": "palm-coast-city-hall",
+   "card": "palm-coast-city-hall.json",
+   "name": "Palm Coast City Hall",
+   "short": "City Council · Palm Coast",
+   "address": "160 Lake Ave, Palm Coast",
+   "lat": 29.48647,
+   "lng": -81.20768,
+   "kind": "facility",
+   "category": "meetings",
+   "cats": [
+    "meetings",
+    "money"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 6,
+    "documents": 4,
+    "stories": 5
+   }
+  },
+  {
+   "id": 4,
+   "slug": "town-center-ymca",
+   "card": "town-center-ymca.json",
+   "name": "Town Center — Future YMCA Site",
+   "short": "$14M project · Central Ave",
+   "address": "1580 Central Ave, Palm Coast",
+   "lat": 29.48449,
+   "lng": -81.19767,
+   "kind": "facility",
+   "category": "development",
+   "cats": [
+    "development",
+    "money"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 5,
+   "slug": "bunnell-city-hall",
+   "card": "bunnell-city-hall.json",
+   "name": "Old Bunnell City Hall",
+   "short": "Historic City Hall · Church St",
+   "address": "200 S Church St, Bunnell",
+   "lat": 29.46587,
+   "lng": -81.25632,
+   "kind": "facility",
+   "category": "meetings",
+   "cats": [
+    "meetings"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 5,
+    "documents": 2,
+    "stories": 1
+   }
+  },
+  {
+   "id": 6,
+   "slug": "bunnell-commission-chambers",
+   "card": "bunnell-commission-chambers.json",
+   "name": "Bunnell Commission Chambers",
+   "short": "City Commission · Commerce Pkwy",
+   "address": "2400 Commerce Pkwy, Bunnell",
+   "lat": 29.47313,
+   "lng": -81.23886,
+   "kind": "facility",
+   "category": "meetings",
+   "cats": [
+    "meetings",
+    "development",
+    "money"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 5,
+    "documents": 2,
+    "stories": 2
+   }
+  },
+  {
+   "id": 7,
+   "slug": "flagler-beach-city-hall",
+   "card": "flagler-beach-city-hall.json",
+   "name": "Flagler Beach City Hall",
+   "short": "City Commission · Flagler Beach",
+   "address": "105 S 2nd St, Flagler Beach",
+   "lat": 29.47984,
+   "lng": -81.12757,
+   "kind": "facility",
+   "category": "meetings",
+   "cats": [
+    "meetings",
+    "development"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 3,
+    "documents": 4,
+    "stories": 4
+   }
+  },
+  {
+   "id": 8,
+   "slug": "flagler-beach-pier",
+   "card": "flagler-beach-pier.json",
+   "name": "Flagler Beach Pier",
+   "short": "New pier · Ocean Shore Blvd",
+   "address": "S Ocean Shore Blvd, Flagler Beach",
+   "lat": 29.47879,
+   "lng": -81.12631,
+   "kind": "facility",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 9,
+   "slug": "flagler-humane-society",
+   "card": "flagler-humane-society.json",
+   "name": "Flagler Humane Society",
+   "short": "Animal control · Shelter Dr",
+   "address": "1 Shelter Dr, Palm Coast",
+   "lat": 29.55756,
+   "lng": -81.26587,
+   "kind": "facility",
+   "category": "money",
+   "cats": [
+    "money"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 10,
+   "slug": "flagler-county-sheriffs-office",
+   "card": "flagler-county-sheriffs-office.json",
+   "name": "Flagler County Sheriff's Office",
+   "short": "Sheriff · Operations Center, Bunnell",
+   "address": "61 Sheriff EW Johnston Dr, Bunnell",
+   "lat": 29.47081,
+   "lng": -81.24074,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety",
+    "money"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 4
+   }
+  },
+  {
+   "id": 11,
+   "slug": "flagler-county-public-library",
+   "card": "flagler-county-public-library.json",
+   "name": "Flagler County Public Library — Palm Coast",
+   "short": "Library · Palm Coast Pkwy",
+   "address": "2500 Palm Coast Pkwy NW, Palm Coast",
+   "lat": 29.55416,
+   "lng": -81.23815,
+   "kind": "facility",
+   "category": "community",
+   "cats": [
+    "community"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 12,
+   "slug": "fire-station-22",
+   "card": "fire-station-22.json",
+   "name": "Fire Station 22",
+   "short": "Fire Department · Palm Harbor",
+   "address": "350 Palm Coast Pkwy NE, Palm Coast",
+   "lat": 29.56159,
+   "lng": -81.19738,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety",
+    "money"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 13,
+   "slug": "fire-station-21",
+   "card": "fire-station-21.json",
+   "name": "Fire Station 21",
+   "short": "Fire Department · Corporate Dr",
+   "address": "9 Corporate Dr, Palm Coast",
+   "lat": 29.55123,
+   "lng": -81.24075,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 14,
+   "slug": "fire-station-23",
+   "card": "fire-station-23.json",
+   "name": "Fire Station 23",
+   "short": "Fire Department · Belle Terre Pkwy",
+   "address": "5750 Belle Terre Pkwy, Palm Coast",
+   "lat": 29.58944,
+   "lng": -81.26038,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 15,
+   "slug": "fire-station-24",
+   "card": "fire-station-24.json",
+   "name": "Fire Station 24",
+   "short": "Fire Department · Palm Harbor Pkwy",
+   "address": "1505 Palm Harbor Pkwy, Palm Coast",
+   "lat": 29.5872,
+   "lng": -81.22059,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 16,
+   "slug": "fire-station-25",
+   "card": "fire-station-25.json",
+   "name": "Fire Station 25",
+   "short": "Fire Department HQ · Belle Terre Pkwy",
+   "address": "1250 Belle Terre Pkwy, Palm Coast",
+   "lat": 29.49507,
+   "lng": -81.21923,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 17,
+   "slug": "fire-station-26",
+   "card": "fire-station-26.json",
+   "name": "Fire Station 26",
+   "short": "Fire Department · Seminole Woods",
+   "address": "72 Airport Commerce Way, Palm Coast",
+   "lat": 29.45726,
+   "lng": -81.18678,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 18,
+   "slug": "palm-coast-community-center",
+   "card": "palm-coast-community-center.json",
+   "name": "Palm Coast Community Center",
+   "short": "Community Center · Palm Coast Pkwy NE",
+   "address": "305 Palm Coast Pkwy NE, Palm Coast",
+   "lat": 29.55799,
+   "lng": -81.20337,
+   "kind": "facility",
+   "category": "community",
+   "cats": [
+    "community"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 19,
+   "slug": "flagler-county-public-library-bunnell",
+   "card": "flagler-county-public-library-bunnell.json",
+   "name": "Flagler County Public Library — Bunnell (Nexus Center)",
+   "short": "Library · Commerce Pkwy, Bunnell",
+   "address": "2199 Commerce Pkwy, Bunnell",
+   "lat": 29.47174,
+   "lng": -81.24181,
+   "kind": "facility",
+   "category": "community",
+   "cats": [
+    "community"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 20,
+   "slug": "flagler-executive-airport",
+   "card": "flagler-executive-airport.json",
+   "name": "Flagler Executive Airport",
+   "short": "County Airport · Airport Rd",
+   "address": "201 Airport Rd, Palm Coast",
+   "lat": 29.4722,
+   "lng": -81.20743,
+   "kind": "facility",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 21,
+   "slug": "flagler-county-emergency-operations-center",
+   "card": "flagler-county-emergency-operations-center.json",
+   "name": "Flagler County Emergency Operations Center",
+   "short": "EOC · GSB campus, Bunnell",
+   "address": "1769 E Moody Blvd, Bunnell",
+   "lat": 29.47195,
+   "lng": -81.2432,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 3
+   }
+  },
+  {
+   "id": 22,
+   "slug": "sheriff-perry-hall-detention-facility",
+   "card": "sheriff-perry-hall-detention-facility.json",
+   "name": "Sheriff Perry Hall Inmate Detention Facility",
+   "short": "County Jail · Justice Ln, Bunnell",
+   "address": "1002 Justice Ln, Bunnell",
+   "lat": 29.45221,
+   "lng": -81.25635,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 23,
+   "slug": "flagler-beach-fire-station-11",
+   "card": "flagler-beach-fire-station-11.json",
+   "name": "Flagler Beach Fire Department — Station 11",
+   "short": "Fire Department · S Flagler Ave",
+   "address": "320 S Flagler Ave, Flagler Beach",
+   "lat": 29.47768,
+   "lng": -81.12986,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 24,
+   "slug": "flagler-beach-police-department",
+   "card": "flagler-beach-police-department.json",
+   "name": "Flagler Beach Police Department",
+   "short": "Police · S Flagler Ave",
+   "address": "204 S Flagler Ave, Flagler Beach",
+   "lat": 29.47878,
+   "lng": -81.13049,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 25,
+   "slug": "bunnell-police-department",
+   "card": "bunnell-police-department.json",
+   "name": "Bunnell Police Department",
+   "short": "Police · Commerce Pkwy, Bunnell",
+   "address": "2400 Commerce Pkwy, Bunnell",
+   "lat": 29.47255,
+   "lng": -81.23945,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 26,
+   "slug": "beverly-beach-town-hall",
+   "card": "beverly-beach-town-hall.json",
+   "name": "Beverly Beach Town Hall",
+   "short": "Town Hall · N Oceanshore Blvd",
+   "address": "2735 N Oceanshore Blvd, Beverly Beach",
+   "lat": 29.52019,
+   "lng": -81.14658,
+   "kind": "facility",
+   "category": "meetings",
+   "cats": [
+    "meetings"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 27,
+   "slug": "town-of-marineland",
+   "card": "town-of-marineland.json",
+   "name": "Town of Marineland — Town Office",
+   "short": "Town Office · Marina Dr",
+   "address": "176 Marina Dr, Marineland",
+   "lat": 29.66886,
+   "lng": -81.2134,
+   "kind": "facility",
+   "category": "meetings",
+   "cats": [
+    "meetings"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 28,
+   "slug": "seminole-woods-sesame-commercial-corner",
+   "card": "seminole-woods-sesame-commercial-corner.json",
+   "name": "Seminole Woods & Sesame — Commercial Corner",
+   "short": "Approved · Seminole Woods Blvd",
+   "address": "2614 Seminole Woods Blvd, Palm Coast",
+   "lat": 29.44402,
+   "lng": -81.18063,
+   "kind": "facility",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 29,
+   "slug": "evolve-palm-coast-phase-2",
+   "card": "evolve-palm-coast-phase-2.json",
+   "name": "Evolve Palm Coast — Phase 2",
+   "short": "Approved · US-1 at Whiteview Pkwy",
+   "address": "11 Evolve Pkwy, Palm Coast",
+   "lat": 29.53174,
+   "lng": -81.2616,
+   "kind": "facility",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 30,
+   "slug": "lakeview-estates",
+   "card": "lakeview-estates.json",
+   "name": "Lakeview Estates",
+   "short": "Approved · Lakeview Blvd / US-1",
+   "address": "398 Lakeview Blvd, Palm Coast",
+   "lat": 29.61787,
+   "lng": -81.26994,
+   "kind": "facility",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 31,
+   "slug": "dc-blox-cable-landing-station",
+   "card": "dc-blox-cable-landing-station.json",
+   "name": "DC BLOX Cable Landing Station",
+   "short": "Under Construction · Town Center",
+   "address": "1035 Town Center Blvd, Palm Coast",
+   "lat": 29.49298,
+   "lng": -81.19528,
+   "kind": "facility",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 32,
+   "slug": "belle-terre-elementary-school",
+   "card": "belle-terre-elementary-school.json",
+   "name": "Belle Terre Elementary School",
+   "short": "Elementary · Belle Terre Pkwy",
+   "address": "5545 Belle Terre Pkwy, Palm Coast",
+   "lat": 29.583481,
+   "lng": -81.258121,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 33,
+   "slug": "bunnell-elementary-school",
+   "card": "bunnell-elementary-school.json",
+   "name": "Bunnell Elementary School",
+   "short": "Elementary · Bunnell",
+   "address": "305 N Palmetto St, Bunnell",
+   "lat": 29.473117,
+   "lng": -81.254066,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 34,
+   "slug": "old-kings-elementary-school",
+   "card": "old-kings-elementary-school.json",
+   "name": "Old Kings Elementary School",
+   "short": "Elementary · Flagler Beach",
+   "address": "301 Old Kings Rd S, Flagler Beach",
+   "lat": 29.472779,
+   "lng": -81.175395,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 35,
+   "slug": "rymfire-elementary-school",
+   "card": "rymfire-elementary-school.json",
+   "name": "Rymfire Elementary School",
+   "short": "Elementary · Palm Coast",
+   "address": "1425 Rymfire Dr, Palm Coast",
+   "lat": 29.501898,
+   "lng": -81.252665,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 36,
+   "slug": "wadsworth-elementary-school",
+   "card": "wadsworth-elementary-school.json",
+   "name": "Lewis E. Wadsworth Elementary School",
+   "short": "Elementary · Belle Terre Pkwy",
+   "address": "4550 Belle Terre Pkwy, Palm Coast",
+   "lat": 29.531928,
+   "lng": -81.224572,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 37,
+   "slug": "buddy-taylor-middle-school",
+   "card": "buddy-taylor-middle-school.json",
+   "name": "Buddy Taylor Middle School",
+   "short": "Middle School · Belle Terre Pkwy",
+   "address": "4500 Belle Terre Pkwy, Palm Coast",
+   "lat": 29.529342,
+   "lng": -81.224009,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 38,
+   "slug": "indian-trails-middle-school",
+   "card": "indian-trails-middle-school.json",
+   "name": "Indian Trails Middle School",
+   "short": "Middle School · Belle Terre Pkwy",
+   "address": "5505 Belle Terre Pkwy, Palm Coast",
+   "lat": 29.577541,
+   "lng": -81.258391,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 39,
+   "slug": "flagler-palm-coast-high-school",
+   "card": "flagler-palm-coast-high-school.json",
+   "name": "Flagler Palm Coast High School",
+   "short": "High School · E Highway 100",
+   "address": "5500 E Highway 100, Palm Coast",
+   "lat": 29.47677,
+   "lng": -81.20901,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 40,
+   "slug": "matanzas-high-school",
+   "card": "matanzas-high-school.json",
+   "name": "Matanzas High School",
+   "short": "High School · Pirate Nation Way",
+   "address": "3535 Pirate Nation Way, Palm Coast",
+   "lat": 29.60162,
+   "lng": -81.23491,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 41,
+   "slug": "imagine-school-at-town-center",
+   "card": "imagine-school-at-town-center.json",
+   "name": "Imagine School at Town Center",
+   "short": "Charter · Town Center Blvd",
+   "address": "775 Town Center Blvd, Palm Coast",
+   "lat": 29.4888,
+   "lng": -81.197,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 42,
+   "slug": "iflagler-virtual-school",
+   "card": "iflagler-virtual-school.json",
+   "name": "iFlagler Virtual School",
+   "short": "Virtual · E Highway 100",
+   "address": "5400 E Highway 100, Portable 5, Palm Coast",
+   "lat": 29.4766,
+   "lng": -81.2108,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 43,
+   "slug": "flagler-technical-college",
+   "card": "flagler-technical-college.json",
+   "name": "Flagler Technical College",
+   "short": "Technical College · E Highway 100",
+   "address": "5400 E Highway 100, Palm Coast",
+   "lat": 29.47625,
+   "lng": -81.21132,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 1
+   }
+  },
+  {
+   "id": 44,
+   "slug": "flagler-schools-district-office",
+   "card": "flagler-schools-district-office.json",
+   "name": "Flagler Schools — District Office",
+   "short": "District Office · Bunnell",
+   "address": "1769 E Moody Blvd, Bldg. 2, Bunnell",
+   "lat": 29.473399,
+   "lng": -81.245376,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 7,
+    "documents": 4,
+    "stories": 1
+   }
+  },
+  {
+   "id": 45,
+   "slug": "flagler-county-school-board",
+   "card": "flagler-county-school-board.json",
+   "name": "Flagler County School Board",
+   "short": "School Board · Meets at GSB, Bunnell",
+   "address": "1769 E Moody Blvd, Bunnell",
+   "lat": 29.4726,
+   "lng": -81.2446,
+   "kind": "facility",
+   "category": "schools",
+   "cats": [
+    "schools",
+    "meetings"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 7,
+    "documents": 4,
+    "stories": 4
+   }
+  },
+  {
+   "id": 46,
+   "slug": "flagler-county-fire-rescue",
+   "card": "flagler-county-fire-rescue.json",
+   "name": "Flagler County Fire Rescue",
+   "short": "County Fire Rescue · Bunnell",
+   "address": "1769 E Moody Blvd, Bunnell",
+   "lat": 29.4732,
+   "lng": -81.244,
+   "kind": "facility",
+   "category": "safety",
+   "cats": [
+    "safety"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 2
+   }
+  },
+  {
+   "id": 47,
+   "slug": "us-1-pellicer-creek-bridge",
+   "card": "us-1-pellicer-creek-bridge.json",
+   "name": "U.S. 1 Bridges over Pellicer Creek",
+   "short": "Bridge replacement · Flagler–St. Johns line",
+   "address": "U.S. 1 at Pellicer Creek, Palm Coast",
+   "lat": 29.6555,
+   "lng": -81.2875,
+   "kind": "facility",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": true,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 2
+   }
+  },
+  {
+   "id": "pwalmart-flagler-landings",
+   "slug": "walmart-flagler-landings",
+   "card": "walmart-flagler-landings.json",
+   "name": "Walmart Supercenter — Flagler Landings",
+   "short": "South side of State Road 100, just west of BJ’s Wholesale · Palm Coast",
+   "address": "South side of State Road 100, just west of BJ’s Wholesale · Palm Coast",
+   "lat": 29.473,
+   "lng": -81.2021,
+   "kind": "project",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": false,
+   "facilityId": null,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 0
+   }
+  },
+  {
+   "id": "ppalm-coast-ymca-town-center",
+   "slug": "palm-coast-ymca-town-center",
+   "card": "palm-coast-ymca-town-center.json",
+   "name": "Palm Coast YMCA — Town Center",
+   "short": "1580 Central Ave, Palm Coast (Town Center)",
+   "address": "1580 Central Ave, Palm Coast (Town Center)",
+   "lat": 29.48449,
+   "lng": -81.19767,
+   "kind": "project",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": false,
+   "facilityId": 4,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 0
+   }
+  },
+  {
+   "id": "ptown-center-land-purchase",
+   "slug": "town-center-land-purchase",
+   "card": "town-center-land-purchase.json",
+   "name": "Town Center Land Purchase",
+   "short": "Town Center, Palm Coast — 23 parcels",
+   "address": "Town Center, Palm Coast — 23 parcels",
+   "lat": 29.48647,
+   "lng": -81.20768,
+   "kind": "project",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": false,
+   "facilityId": 3,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 0
+   }
+  },
+  {
+   "id": "plakeview-estates-matanzas",
+   "slug": "lakeview-estates-matanzas",
+   "card": "lakeview-estates-matanzas.json",
+   "name": "Lakeview Estates — Former Matanzas Golf Course",
+   "short": "398 Lakeview Blvd, Palm Coast — the 280-acre former Matanzas golf course",
+   "address": "398 Lakeview Blvd, Palm Coast — the 280-acre former Matanzas golf course",
+   "lat": 29.61787,
+   "lng": -81.26994,
+   "kind": "project",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": false,
+   "facilityId": 30,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 0
+   }
+  },
+  {
+   "id": "pevolve-palm-coast-phase-2",
+   "slug": "evolve-palm-coast-phase-2",
+   "card": "evolve-palm-coast-phase-2--p.json",
+   "name": "Evolve Palm Coast — Phase 2",
+   "short": "11 Evolve Pkwy, Palm Coast — US-1 at Whiteview Pkwy",
+   "address": "11 Evolve Pkwy, Palm Coast — US-1 at Whiteview Pkwy",
+   "lat": 29.53174,
+   "lng": -81.2616,
+   "kind": "project",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": false,
+   "facilityId": 29,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 0
+   }
+  },
+  {
+   "id": "pdc-blox-cable-landing-station",
+   "slug": "dc-blox-cable-landing-station",
+   "card": "dc-blox-cable-landing-station--p.json",
+   "name": "DC BLOX Cable Landing Station",
+   "short": "1035 Town Center Blvd, Palm Coast",
+   "address": "1035 Town Center Blvd, Palm Coast",
+   "lat": 29.49298,
+   "lng": -81.19528,
+   "kind": "project",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": false,
+   "facilityId": 31,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 0
+   }
+  },
+  {
+   "id": "pflagler-beach-pier-replacement",
+   "slug": "flagler-beach-pier-replacement",
+   "card": "flagler-beach-pier-replacement.json",
+   "name": "Flagler Beach Pier Replacement",
+   "short": "S Ocean Shore Blvd, Flagler Beach",
+   "address": "S Ocean Shore Blvd, Flagler Beach",
+   "lat": 29.47879,
+   "lng": -81.12631,
+   "kind": "project",
+   "category": "development",
+   "cats": [
+    "development"
+   ],
+   "news": false,
+   "facilityId": 8,
+   "counts": {
+    "meetings": 0,
+    "documents": 0,
+    "stories": 0
+   }
+  }
+ ]
+}

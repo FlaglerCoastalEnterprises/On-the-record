@@ -1,0 +1,109 @@
+{
+ "id": 44,
+ "slug": "flagler-schools-district-office",
+ "kind": "facility",
+ "name": "Flagler Schools — District Office",
+ "short": "District Office · Bunnell",
+ "type": "School District Office · Flagler Schools",
+ "address": "1769 E Moody Blvd, Bldg. 2, Bunnell",
+ "mapsQ": "Flagler Schools District Office 1769 E Moody Blvd Bunnell FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">Flagler Schools — District Office</p><p>Superintendent LaShakia Moore · (386) 437-7526 · 1769 E Moody Blvd, Bldg. 2, Bunnell.</p>",
+ "shareLine": "",
+ "meetings": [
+  {
+   "date": "2026-12-14",
+   "time": "6:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "3:00 p.m.",
+   "title": "Agenda workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "1:00 p.m.",
+   "title": "Information workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2026-11-17",
+   "time": "6:00 p.m.",
+   "title": "Regular board meeting",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2026-11-10",
+   "time": "3:00 p.m.",
+   "title": "Agenda workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2026-10-27",
+   "time": "1:00 p.m.",
+   "title": "Information workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2026-10-27",
+   "time": "6:00 p.m.",
+   "title": "Regular board meeting",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  }
+ ],
+ "documents": [
+  {
+   "date": "",
+   "title": "Public records requests: Flagler Schools",
+   "url": "https://www.flaglerschools.com/public-records",
+   "summary": "Email publicrecordsrequests@flaglerschools.com, call 386-437-7526 x1120, fax 386-586-2641, or send by mail or in person to 1769 E. Moody Blvd., Bldg. 2, Bunnell. Copies are 15 cents a page (20 cents two-sided); requests over 30 minutes may be charged staff time. Note: email addresses are public records in Florida, so call or write if you don't want yours released."
+  },
+  {
+   "date": "",
+   "title": "Flagler Schools board meeting calendar (add to your calendar)",
+   "url": "https://www.flaglerschools.com/sndreq/generateCalendarICS.php?calendar_id=146564",
+   "summary": "The School Board's official meeting calendar as a calendar file. Open it to add board meetings, workshops and executive sessions to Apple, Google or Outlook calendars. For fall 2026 it lists one regular board meeting a month (fourth Tuesday, 6 p.m.) and agenda workshops on second Tuesdays at 3 p.m."
+  },
+  {
+   "date": "",
+   "title": "BoardDocs | Flagler County School Board",
+   "url": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public",
+   "summary": "Agendas, supporting documents and board policies for Flagler Schools board meetings and workshops."
+  },
+  {
+   "date": "",
+   "title": "School Board meeting videos",
+   "url": "https://youtube.com/playlist?list=PLfx_w2JpNlBzcLsx7mTHJCM0z9nNsKrZE",
+   "summary": "Recordings of current and past Flagler County School Board meetings (2024 forward)."
+  }
+ ],
+ "stories": [
+  {
+   "headline": "Flagler Schools district office — district grade A in 2026, its first A in six years (FLDOE). 13,336 students in 2025-26.",
+   "badge": "DISTRICT GRADE A · 2026",
+   "storyDate": "",
+   "bullets": [
+    "Superintendent: LaShakia Moore. Phone: (386) 437-7526.",
+    "District grade: A in 2026 — its first A since 2019 (first in six years). Source: <a href=\"https://www.fldoe.org/accountability/accountability-reporting/school-grades/index.stml\" target=\"_blank\" rel=\"noopener\">FLDOE School Grades 2026 (2025-26)</a>.",
+    "Enrollment: 13,336 students in 2025-26.",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "District office in Bunnell — School Board meetings are on the separate School Board card.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

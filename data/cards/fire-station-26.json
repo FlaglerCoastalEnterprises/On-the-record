@@ -1,0 +1,34 @@
+{
+ "id": 17,
+ "slug": "fire-station-26",
+ "kind": "facility",
+ "name": "Fire Station 26",
+ "short": "Fire Department · Seminole Woods",
+ "type": "Public Safety · Palm Coast Fire Department",
+ "address": "72 Airport Commerce Way, Palm Coast",
+ "mapsQ": "Fire Station 26 72 Airport Commerce Way Palm Coast FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station — the department’s newest, opened May 2026.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Palm Coast's newest fire station — opened May 2026 in Seminole Woods.",
+   "badge": "NEW · OPENED MAY 2026",
+   "storyDate": "",
+   "bullets": [
+    "Grand opening and hose-uncoupling ceremony on Sat May 23, 2026 (City of Palm Coast).",
+    "The station houses nine firefighters, with three crews covering three shifts (City of Palm Coast).",
+    "Source: City of Palm Coast newsroom (palmcoast.gov).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "In service now.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

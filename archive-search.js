@@ -169,6 +169,29 @@
       });
   }
 
+  function recordsFromPins(data) {
+    return ((data && data.pins) || []).map(function (p) {
+      var counts = [];
+      if (p.counts) {
+        if (p.counts.meetings) counts.push(p.counts.meetings + " meetings");
+        if (p.counts.documents) counts.push(p.counts.documents + " documents");
+        if (p.counts.stories) counts.push(p.counts.stories + " stories");
+      }
+      return {
+        type: "Place",
+        title: p.name || "",
+        meta: "On the map" + (p.short ? " · " + p.short : ""),
+        text: [p.address || "", counts.join(" · ")].join(" "),
+        topics: p.cats || [p.category || "place"],
+        sourceName: "",
+        sourceUrl: "",
+        checked: "",
+        href: "#/map",
+        placeSlug: p.slug || ""
+      };
+    });
+  }
+
   function buildIndex(fetchJson) {
     var jobs = [];
     jobs.push(fetchJson("/data/weeks/index.json").then(function (idx) {
@@ -183,6 +206,7 @@
       });
     }).catch(function () { return []; }));
     jobs.push(fetchJson("/data/projects.json").then(recordsFromProjects).catch(function () { return []; }));
+    jobs.push(fetchJson("/data/pins.json").then(recordsFromPins).catch(function () { return []; }));
     jobs.push(fetchJson("https://publicdocket.coastalenterprises386.workers.dev/data/meetings.json")
       .then(recordsFromMeetings).catch(function () { return []; }));
     return Promise.all(jobs).then(function (parts) {
@@ -200,6 +224,7 @@
     recordsFromWeek: recordsFromWeek,
     recordsFromProjects: recordsFromProjects,
     recordsFromMeetings: recordsFromMeetings,
+    recordsFromPins: recordsFromPins,
     buildIndex: buildIndex
   };
   if (typeof module !== "undefined" && module.exports) { module.exports = api; }
@@ -223,7 +248,7 @@
     var checked = rec.checked ? ' · Checked ' + esc(rec.checked) : "";
     var corr = rec.type === "Story" ? ' · <a href="#corrections">Corrections</a>' : "";
     var open = rec.href
-      ? '<a class="asr-open" href="' + esc(rec.href) + '">' + (rec.type === "Budget" ? "Open the budget page →" : rec.type === "Meeting" ? "Official source →" : "Open →") + "</a>"
+      ? '<a class="asr-open" href="' + esc(rec.href) + '"' + (rec.type === "Place" && rec.placeSlug ? ' data-place="' + esc(rec.placeSlug) + '"' : "") + ">" + (rec.type === "Budget" ? "Open the budget page →" : rec.type === "Meeting" ? "Official source →" : rec.type === "Place" ? "Open on the map →" : "Open →") + "</a>"
       : "";
     return '<article class="asr-card"><div class="asr-tag">' + esc(rec.type) + "</div>" +
       "<h3>" + esc(rec.title) + "</h3>" +
@@ -280,6 +305,16 @@
         box.innerHTML = '<p class="asr-note">Search needs a connection the first time. The archive below is browsable by topic in the meantime.</p>';
       });
     }
+
+    /* Place results land on the pin with its record card open (map
+       redevelopment, Dec. 6, 2026): the href takes the reader to the map
+       view; this handler opens the tapped place's card once it is there. */
+    box.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a.asr-open[data-place]") : null;
+      if (!a) return;
+      var slug = a.getAttribute("data-place");
+      setTimeout(function () { if (window.OTRMapCards) window.OTRMapCards.openBySlug(slug); }, 400);
+    });
 
     input.addEventListener("input", function () {
       if (timer) clearTimeout(timer);

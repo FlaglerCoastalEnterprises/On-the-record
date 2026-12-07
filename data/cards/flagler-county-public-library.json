@@ -1,0 +1,32 @@
+{
+ "id": 11,
+ "slug": "flagler-county-public-library",
+ "kind": "facility",
+ "name": "Flagler County Public Library — Palm Coast",
+ "short": "Library · Palm Coast Pkwy",
+ "type": "Public Library · Community",
+ "address": "2500 Palm Coast Pkwy NW, Palm Coast",
+ "mapsQ": "Flagler County Public Library Palm Coast 2500 Palm Coast Pkwy NW",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is the Flagler County Public Library branch in Palm Coast — a public library, not a meeting hall for a public board.</p><p>Meeting info not verified yet.</p><p>The library system is overseen by the Flagler County Public Library Board of Trustees, which posts monthly agendas and minutes (per the library’s FY 2026–27 Annual Plan of Service, approved by the County Commission on Nov 16, 2026).</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Quiet this week — and that's the point of this pin.",
+   "badge": "QUIET THIS WEEK",
+   "storyDate": "",
+   "bullets": [
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6.",
+    "A real On The Record needs quiet pins too — otherwise “no pin” would look like “doesn't exist.” Every public building gets a page; most weeks, most pages are quiet."
+   ],
+   "why": "",
+   "next": "No upcoming item this week.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

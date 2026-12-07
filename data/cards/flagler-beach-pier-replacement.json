@@ -1,0 +1,19 @@
+{
+ "id": "pflagler-beach-pier-replacement",
+ "slug": "flagler-beach-pier-replacement",
+ "kind": "project",
+ "name": "Flagler Beach Pier Replacement",
+ "location": "S Ocean Shore Blvd, Flagler Beach",
+ "developer": "City of Flagler Beach",
+ "size": "New concrete pier · deck 28 ft above sea level · pylons driven 80–125 ft deep",
+ "status": "Under construction",
+ "sources": [
+  {
+   "label": "Flagler Beach meetings hub",
+   "url": "https://flaglerbeach-fl.municodemeetings.com/"
+  }
+ ],
+ "meetings": [],
+ "documents": [],
+ "stories": []
+}

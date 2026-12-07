@@ -1,0 +1,34 @@
+{
+ "id": 23,
+ "slug": "flagler-beach-fire-station-11",
+ "kind": "facility",
+ "name": "Flagler Beach Fire Department — Station 11",
+ "short": "Fire Department · S Flagler Ave",
+ "type": "Public Safety · Flagler Beach Fire Department",
+ "address": "320 S Flagler Ave, Flagler Beach",
+ "mapsQ": "Flagler Beach Fire Department 320 S Flagler Ave Flagler Beach FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is a working Flagler Beach Fire Department station.</p><p>Fire Department budgets and decisions are made by the Flagler Beach City Commission — see the <a href=\"#building=flagler-beach-city-hall\">Flagler Beach City Hall</a> card.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Flagler Beach's fire station, on South Flagler Avenue.",
+   "badge": "ALWAYS ON",
+   "storyDate": "",
+   "bullets": [
+    "Home of the Flagler Beach Fire Department (Station 11).",
+    "Phone: (386) 517-2010.",
+    "Source: City of Flagler Beach (cityofflaglerbeach.com).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Working fire station — no public meetings here.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

@@ -1281,6 +1281,43 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
     </section>
   </div>
 </aside>
+<style id="otr-mapcard-css">
+#view-map{position:relative}
+.map-card{position:absolute;left:0;right:0;bottom:0;z-index:1200;background:#fff;border-top:3px solid var(--navy);box-shadow:0 -2px 14px rgba(10,35,66,.18);max-height:62dvh;display:flex;flex-direction:column;padding:14px 16px calc(14px + env(safe-area-inset-bottom))}
+.map-card[hidden]{display:none}
+.mc-head{display:flex;gap:12px;align-items:flex-start}
+.mc-titles{flex:1;min-width:0}
+.mc-titles h2{font-family:var(--serif);font-size:19px;line-height:1.25;color:var(--navy);margin:0}
+.mc-titles p{font-size:13px;color:var(--muted);margin:3px 0 0}
+.mc-close{flex:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:22px;line-height:1;cursor:pointer;border-radius:8px}
+.mc-actions{margin:10px 0 0}
+.mc-body{overflow-y:auto;margin-top:8px;padding-right:2px}
+.mc-money{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--soft);border:1px solid var(--line);padding:10px 12px;margin-bottom:10px}
+.mc-money-label{font-size:12.5px;font-weight:700;color:var(--muted)}
+.mc-money-amt{font-family:var(--serif);font-size:19px;color:var(--navy)}
+.mc-sec{border-top:1px solid var(--line);padding:8px 0}
+.mc-sec-h{margin:0}
+.mc-sec-btn{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:48px;background:none;border:none;padding:6px 0;font:inherit;font-size:15px;font-weight:700;color:var(--navy);cursor:pointer;text-align:left}
+.mc-list{margin:6px 0 8px;padding-left:18px;font-size:14.5px;line-height:1.5}
+.mc-list li{margin-bottom:7px}
+.mc-date{font-weight:600;color:var(--navy)}
+.mc-status{font-size:12.5px;color:var(--warn,#a65a00);font-weight:700}
+.mc-story h4{font-family:var(--serif);font-size:16px;margin:8px 0 2px;color:var(--navy)}
+.mc-src{font-size:13px;color:var(--muted)}
+.mc-status-line{font-size:14.5px;color:var(--muted)}
+.mc-error p{font-size:14.5px}
+.mc-retry{min-height:48px;padding:10px 18px;background:var(--navy);color:#fff;border:none;font:inherit;font-weight:700;cursor:pointer;border-radius:8px}
+.mc-meets{font-size:14.5px;line-height:1.55}
+@media (min-width:900px){.map-card{left:auto;width:400px;top:0;max-height:none;border-top:none;border-left:3px solid var(--navy);box-shadow:-2px 0 14px rgba(10,35,66,.18)}}
+</style>
+<section class="map-card" id="mapCard" hidden aria-label="Place record">
+  <div class="mc-head">
+    <div class="mc-titles"><h2 id="mapCardTitle"></h2><p id="mapCardMeta"></p></div>
+    <button type="button" class="mc-close" id="mapCardClose" aria-label="Close this place's record">×</button>
+  </div>
+  <div class="mc-actions"><button class="btn-alerts-head" id="mapCardAlertToggle" type="button" data-alert-toggle="" aria-pressed="false" hidden>Browser alerts for this place <span class="alert-pill">Off</span></button></div>
+  <div class="mc-body" id="mapCardBody"></div>
+</section>
 </div><!-- /view-map -->
 
 <div class="view" id="view-week" hidden>
@@ -1902,6 +1939,7 @@ function initMap(){
     }
     if(!countyBounds) countyBounds=L.latLngBounds([29.23,-81.56],[29.70,-81.00]);
     map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:10,maxBounds:countyBounds,maxBoundsViscosity:1.0}).setView([29.49,-81.24],11);
+    window.__otrMap=map; /* map-card.js flies here when a place opens from search */
     L.control.zoom({position:"bottomright"}).addTo(map); /* bottom-right: reachable one-thumb on a phone */
     /* Street basemap, owner Nov 25: CARTO Voyager, style voyager.
        Switched from Positron (light_all) so roads, water and town names
@@ -1936,25 +1974,45 @@ function initMap(){
          two-panel / sheet layout has settled. The ResizeObserver armed
          below owns the one initial framing, from the real, stable size. */
     }
-    FACILITIES.forEach(function(f,i){
-      if(!hasCoords(f)) return; /* unverified location: no pin — the facility still appears in List view as "Location pending verification" */
-      var m=L.marker([f.lat,f.lng],{icon:iconFor(f,i)}).addTo(map);
-      /* One thing per tap (owner, Nov 25): a pin tap opens the building
-         panel only — the small map popup never opens on tap. It still
-         appears on desktop hover (hoverPopupFor gates on width + a real
-         hover pointer), never on touch. */
-      hoverPopupFor(m,"<strong style='font-family:Source Serif 4,Merriweather,Georgia,serif;font-size:15px'>"+f.name+"</strong><br>"+f.address+"<br><em style='color:#715628'>"+f.badge+"</em>");
-      m.on("click",function(){ userInteracted=true; selectFacility(f.id,false); });
-      markers[f.id]=m;
-    });
-    PROJECTS.forEach(function(p){
-      if(p.facilityId) return; /* facility-linked projects ride their building's pin — never double-pinned */
-      if(!isFinite(p.lat)||!isFinite(p.lng)) return;
-      var pm=L.marker([p.lat,p.lng],{icon:iconForProject(p)}).addTo(map);
-      hoverPopupFor(pm,"<strong style='font-family:Source Serif 4,Merriweather,Georgia,serif;font-size:15px'>"+p.name+"</strong><br>"+p.location+"<br><em style='color:#715628'>Big Project · "+p.status+"</em>");
-      pm.on("click",function(){ userInteracted=true; selectProject(p.slug,false); });
-      projectMarkers[p.slug]=pm;
-    });
+    /* Map redevelopment (Dec. 6, 2026): pins are built from the generated
+       pin payload (/data/pins.json, loaded by map-card.js) — id, name,
+       coordinates, category, counts only. A pin tap opens the place's
+       record card, which fetches its own data on tap; the panel and list
+       surfaces keep their existing selection paths. If the payload cannot
+       load, map-card.js derives equivalent pins from the app's own data,
+       so the map never paints without pins. */
+    function buildMarkersFromPins(pins){
+      pins.forEach(function(pin,i){
+        if(!isFinite(pin.lat)||!isFinite(pin.lng)) return; /* unverified location: no pin */
+        if(pin.kind==="project"){
+          if(pin.facilityId!=null) return; /* facility-linked projects ride their building's pin — never double-pinned */
+          var pm=L.marker([pin.lat,pin.lng],{icon:iconForProject(pin)}).addTo(map);
+          hoverPopupFor(pm,"<strong style='font-family:Source Serif 4,Merriweather,Georgia,serif;font-size:15px'>"+pin.name+"</strong><br>"+pin.address+"<br><em style='color:#715628'>Big Project</em>");
+          pm.on("click",function(){ userInteracted=true; setSelectedPin(pin.slug); if(window.OTRMapCards) OTRMapCards.openPin(pin); });
+          projectMarkers[pin.slug]=pm;
+          return;
+        }
+        var m=L.marker([pin.lat,pin.lng],{icon:iconFor({id:pin.id,active:pin.news},i)}).addTo(map);
+        /* One thing per tap: a pin tap opens the place's record card only —
+           the small map popup never opens on tap. It still appears on
+           desktop hover (hoverPopupFor gates on width + a real hover
+           pointer), never on touch. */
+        var countsLine=(pin.counts.meetings+pin.counts.documents+pin.counts.stories)>0?(pin.counts.meetings+" meetings · "+pin.counts.documents+" documents · "+pin.counts.stories+" stories"):"On the map";
+        hoverPopupFor(m,"<strong style='font-family:Source Serif 4,Merriweather,Georgia,serif;font-size:15px'>"+pin.name+"</strong><br>"+pin.address+"<br><em style='color:#715628'>"+countsLine+"</em>");
+        m.on("click",function(){ userInteracted=true; setSelectedPin(pin.id); if(window.OTRMapCards) OTRMapCards.openPin(pin); });
+        markers[pin.id]=m;
+      });
+      if(typeof refreshClusters==="function") refreshClusters();
+    }
+    if(window.OTRMapCards&&OTRMapCards.pinsReady){ OTRMapCards.pinsReady().then(buildMarkersFromPins); }
+    else{
+      /* map-card.js has not run yet (early #/map boot): derive pins from
+         the app's data so the first paint is never pinless. */
+      var bootPins=[];
+      FACILITIES.forEach(function(f){ bootPins.push({id:f.id,slug:f.slug,card:f.slug+".json",name:f.name,short:f.short||"",address:f.address||"",lat:f.lat,lng:f.lng,kind:"facility",category:(f.cats||["place"])[0],cats:f.cats||[],news:!!f.active,counts:{meetings:0,documents:0,stories:0}}); });
+      PROJECTS.forEach(function(p){ bootPins.push({id:"p"+p.slug,slug:p.slug,card:p.slug+".json",name:p.name,short:p.location||"",address:p.location||"",lat:p.lat,lng:p.lng,kind:"project",category:"development",cats:["development"],news:false,facilityId:(p.facilityId!=null?p.facilityId:null),counts:{meetings:0,documents:0,stories:0}}); });
+      buildMarkersFromPins(bootPins);
+    }
     TOWNS.forEach(function(t){
       L.marker([t.lat,t.lng],{interactive:false,keyboard:false,zIndexOffset:-1000,icon:L.divIcon({className:"town-label",html:"<span>"+t.name+"</span>"})}).addTo(map);
     });
@@ -4800,6 +4858,7 @@ input[type="email"],input[type="text"],input[type="search"]{border-radius:8px}
 </style>
 <script src="/archive-search.js" defer></script>
 <script src="/corrections-view.js" defer></script>
+<script src="/map-card.js" defer></script>
 <style id="otr-corr-css">
 .corr-h{font-family:var(--serif);color:var(--navy);font-size:19px;margin:20px 0 10px}
 .corr-card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);padding:14px 16px;margin:0 0 12px}

@@ -1,0 +1,34 @@
+{
+ "id": 26,
+ "slug": "beverly-beach-town-hall",
+ "kind": "facility",
+ "name": "Beverly Beach Town Hall",
+ "short": "Town Hall · N Oceanshore Blvd",
+ "type": "Town Government · Town of Beverly Beach",
+ "address": "2735 N Oceanshore Blvd, Beverly Beach",
+ "mapsQ": "Beverly Beach Town Hall 2735 N Oceanshore Blvd Beverly Beach FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">Beverly Beach Town Commission</p><p>Meeting notices, agendas and minutes are posted on the town’s website (mybeverlybeach.org) and at Town Hall.</p><p><strong>Town Hall hours:</strong> Mon–Fri 10:00 a.m.–2:00 p.m.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Town Hall for Beverly Beach, the small oceanfront town between Palm Coast and Flagler Beach.",
+   "badge": "QUIET THIS WEEK",
+   "storyDate": "",
+   "bullets": [
+    "Seat of the Town of Beverly Beach's government and Town Commission.",
+    "Town Hall hours: Monday–Friday, 10:00 a.m.–2:00 p.m. Phone: (386) 439-6888.",
+    "Source: Town of Beverly Beach (mybeverlybeach.org).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Town Hall open Mon–Fri 10 a.m.–2 p.m.; meeting notices are posted on the town website.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

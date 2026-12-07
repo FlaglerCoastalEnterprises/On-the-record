@@ -1,0 +1,34 @@
+{
+ "id": 9,
+ "slug": "flagler-humane-society",
+ "kind": "facility",
+ "name": "Flagler Humane Society",
+ "short": "Animal control · Shelter Dr",
+ "type": "Nonprofit Vendor · County Contract",
+ "address": "1 Shelter Dr, Palm Coast",
+ "mapsQ": "Flagler Humane Society 1 Shelter Dr Palm Coast FL",
+ "moneyLabel": "Animal-control contract",
+ "moneyAmount": "$350,000",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>A nonprofit animal shelter — the county contracts with it for animal control (1-year, $350,000 contract approved by the County Commission Nov 16, 2026).</p><p><strong>Phone:</strong> (386) 445-1814 · <strong>Web:</strong> <a href=\"https://flaglerhumanesociety.org/\" target=\"_blank\" rel=\"noopener\">flaglerhumanesociety.org</a></p><p><strong>Open:</strong> Sat–Tue 10 a.m.–5 p.m. · Wed–Fri 10 a.m.–7 p.m.</p><p><strong>Animal Services:</strong> (386) 246-8612 · 7 days a week, 8 a.m.–5 p.m.</p>",
+ "shareLine": "The county approved a $350,000 one-year animal-control contract 5–0 on Nov 16, ending a nearly four-week lapse in coverage.",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Won the county contract — after the county went almost a month with none.",
+   "badge": "QUIET THIS WEEK",
+   "storyDate": "",
+   "bullets": [
+    "Mon Nov 16: won the county's 1-year, $350,000 animal-control contract, 5–0 (~$29,166/month).",
+    "Covers mandatory services only: dangerous-dog investigations, neglect investigations, rabies quarantines, sheltering animals of detained owners, and help in declared emergencies.",
+    "County may exit on 90 days' notice. No audit requirement was added — that was the meeting's main fight (see GSB pin).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Contract runs 1 year (retroactive in structure to Oct 1 fiscal year). Joint meetings with Palm Coast & Flagler Beach were directed by the BOCC.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

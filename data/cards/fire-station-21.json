@@ -1,0 +1,34 @@
+{
+ "id": 13,
+ "slug": "fire-station-21",
+ "kind": "facility",
+ "name": "Fire Station 21",
+ "short": "Fire Department · Corporate Dr",
+ "type": "Public Safety · Palm Coast Fire Department",
+ "address": "9 Corporate Dr, Palm Coast",
+ "mapsQ": "Fire Station 21 9 Corporate Dr Palm Coast FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Palm Coast Fire Department station on Corporate Drive, by Palm Coast Pkwy.",
+   "badge": "ALWAYS ON",
+   "storyDate": "",
+   "bullets": [
+    "One of six Palm Coast fire stations — listed on the Fire Department's station list at palmcoast.gov.",
+    "The station hosted the department's Hall of Terror community event on Oct 30–31, 2026.",
+    "Source: City of Palm Coast (palmcoast.gov).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Working fire station — no public meetings here.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

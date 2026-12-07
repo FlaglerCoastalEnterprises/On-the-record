@@ -1,0 +1,178 @@
+{
+ "id": 1,
+ "slug": "government-services-building",
+ "kind": "facility",
+ "name": "Government Services Building",
+ "short": "County HQ · BOCC",
+ "type": "County Government · BOCC",
+ "address": "1769 E Moody Blvd, Bunnell",
+ "mapsQ": "Government Services Building 1769 E Moody Blvd Bunnell FL",
+ "moneyLabel": "Amendment 3 cuts",
+ "moneyAmount": "$60M",
+ "meetsHtml": "<div class=\"m-board\"><p class=\"m-who\">Flagler County Board of County Commissioners</p><p><strong>Meets:</strong> 1st Monday · 9:00 a.m. and 3rd Monday · 5:00 p.m. A 1:00 p.m. workshop may be added if needed.</p><p><strong>Agendas:</strong> <a href=\"https://flaglercofl.portal.civicclerk.com/\" target=\"_blank\" rel=\"noopener\">CivicClerk portal</a> — agendas before Aug 17, 2026 are in the county archive.</p><p><strong>Watch live:</strong> <a href=\"https://www.youtube.com/@FlaglerCounty/live\" target=\"_blank\" rel=\"noopener\">Flagler County on YouTube</a> — also airs on Spectrum channel 492.</p><p><strong>Public records:</strong> PublicRecords@flaglercounty.gov · 386-313-4005 · in person at 1769 E. Moody Blvd., Bldg. 2, 3rd Floor, Bunnell.</p></div>",
+ "shareLine": "Flagler County faces 'cataclysmic' cuts of about $60 million from Amendment 3 — layoffs, and potential new fees and taxes, county figures presented at a County Commission workshop show; the County Commission and Sheriff are exploring a special taxing district to pay for policing countywide.",
+ "meetings": [
+  {
+   "date": "2026-12-14",
+   "time": "5:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "9:00 a.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "date": "2026-11-16",
+   "time": "5:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "3:00 p.m.",
+   "title": "Workshop: \"Reach 3\" beach and dune project update",
+   "status": "Confirmed",
+   "officialSource": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "date": "2026-11-09",
+   "time": "5:00 p.m.",
+   "title": "Community meeting: \"Reach 3\" beach and dune project",
+   "status": "Confirmed",
+   "officialSource": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "date": "2026-11-02",
+   "time": "9:00 a.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
+   "date": "2026-10-19",
+   "time": "5:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglercofl.portal.civicclerk.com/"
+  }
+ ],
+ "documents": [
+  {
+   "date": "2026-12-07",
+   "title": "Flagler 2050 Comprehensive Plan: adoption hearing Dec. 7",
+   "url": "https://flaglercofl.portal.civicclerk.com/event/1015/files/agenda/3123",
+   "summary": "Flagler County's Planning & Zoning page lists the draft Flagler 2050 Comprehensive Plan for adoption, with the adoption hearing scheduled for Dec. 7, 2026, and links this agenda. The comprehensive plan is the county's long-range policy for land use and growth. The County Commission meets Dec. 7 at 9 a.m. in Bunnell."
+  },
+  {
+   "date": "2026-10-28",
+   "title": "Engineering to provide ‘Reach 3’ update at BOCC workshop",
+   "url": "https://www.flaglercounty.gov/News-articles/2026-10-28-Reach-3-Update",
+   "summary": "County news release. On Mon., Nov. 9, County Engineering and its consultant will present the design and alternatives for dune reconstruction and beach renourishment on \"Reach 3,\" north of Varn Park to Washington Oaks Gardens State Park: a County Commission workshop at 3 p.m. in the Commission Chambers, 1769 E. Moody Blvd., Bunnell, then a community meeting 5 to 7 p.m. at the Hammock Community Center, 79 Mala Compra Road."
+  },
+  {
+   "date": "",
+   "title": "Public records requests: Flagler County government",
+   "url": "https://flaglercounty.gov/departments/administration/communications/public-information/public-records-requests",
+   "summary": "For County Commission and county department records, email PublicRecords@flaglercounty.gov or call 386-313-4005. Or deliver in person or by mail to 1769 E. Moody Blvd., Bldg. 2, Third Floor, Bunnell. The page also links where to request records from the Sheriff, Clerk, Palm Coast, Flagler Beach, Health Department and Tax Collector."
+  },
+  {
+   "date": "",
+   "title": "Flagler County BOCC agendas (Aug. 17, 2026 forward)",
+   "url": "https://flaglercofl.portal.civicclerk.com/",
+   "summary": "Board of County Commissioners agendas moved to the CivicClerk public portal on Aug. 17, 2026. Earlier agendas remain in the county's archive."
+  },
+  {
+   "date": "",
+   "title": "BOCC agenda archive (before Aug. 17, 2026)",
+   "url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries/BOCC-Agendas/Agendas",
+   "summary": "Archived agendas and summaries for Board of County Commissioners meetings held before Aug. 17, 2026."
+  },
+  {
+   "date": "",
+   "title": "Watch Board of County Commissioners meetings live",
+   "url": "https://www.youtube.com/@FlaglerCounty/live",
+   "summary": "County Commission meetings stream live on YouTube and air on Spectrum channel 492."
+  },
+  {
+   "date": "",
+   "title": "2026 Board of County Commissioners meeting schedule (PDF)",
+   "url": "https://www.flaglercounty.gov/files/assets/county/v/4/admin/documents/bocc-agenda-documents/2026-bocc-documents/2026-meeting-schedule-update-approved-08-04-2025-updated.pdf",
+   "summary": "Adopted 2026 calendar. The last two 2026 meetings are Dec. 7 (9 a.m.) and Dec. 14 (5 p.m.), each with a possible 1 p.m. workshop that is added or canceled as needed."
+  }
+ ],
+ "stories": [
+  {
+   "headline": "Amendment 3 fallout: county faces about $60 million in cuts, layoffs and possible new fees.",
+   "badge": "NEWS THIS WEEK",
+   "storyDate": "Nov. 9, 2026 workshop",
+   "bullets": [
+    "At a County Commission workshop, Acting County Administrator Adam Mengel presented the county figures behind the Amendment 3 shortfall: about $60 million in 'cataclysmic' cuts, layoffs, and potential new fees and taxes. The County Commission and Sheriff are exploring a special taxing district to pay for policing countywide. Flagler County voters backed Amendment 3 with 68%. (First reported by Pierre Tristam, <a href=\"https://flaglerlive.com/amendment-cataclysmic/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 10, 2026)",
+    "Gov. Ron DeSantis said Dec. 2 he will not call a special legislative session in December to write rules for Amendment 3, the voter-approved property tax cut. His four-point framework — barring local governments from replacing lost revenue with new taxes or fees, aid for fiscally constrained counties, and residency rules for the larger exemption — goes to the regular session opening March 2, 2027. The larger homestead exemption rises to $150,000 on Jan. 1, 2027 on its own, with no legislation needed. (Reported by Jim Rosica and John Kennedy, <a href=\"https://www.tallahassee.com/story/news/state/2026/12/02/desantis-outlines-plan-to-implement-florida-amendment-3/93048994007/\" target=\"_blank\" rel=\"noopener\">Tallahassee Democrat</a>, Dec. 2, 2026.)",
+    "The state permanently protected the Cowart family's Double C Ranch — about 1,605 acres of cattle ranch about eight miles southwest of Bunnell — with a $4,480,000 conservation easement through the Rural and Family Lands Protection Program, announced Dec. 2 by Florida Commissioner of Agriculture Wilton Simpson. The ranch stays in private hands as a working ranch for cattle, silviculture and agritourism, and borders Haw Creek Preserve within the Florida Wildlife Corridor. The easement bars future development. (First reported by Staff, <a href=\"https://thecapitolist.com/florida-permanently-protects-1605-acre-flagler-county-cattle-ranch/\" target=\"_blank\" rel=\"noopener\">The Capitolist</a>, Dec. 3, 2026; also reported by <a href=\"https://centralfloridaagnews.com/flagler-county-farm-protected-through-rural-family-lands-program/\" target=\"_blank\" rel=\"noopener\">Central Florida Ag News</a>, Dec. 2, 2026; also reported by Pierre Tristam, <a href=\"https://flaglerlive.com/double-c/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Dec. 4, 2026.)",
+    "On Nov. 24, the Legislature’s Office of Economic and Demographic Research posted the 2027 local option tax rates for every county. For Flagler, the 2027 tourist development tax on transient rentals is 5% — 2% original, 1% additional, 1% professional sports franchise facility and 1% additional professional sports facility — at the county’s maximum, with nothing unutilized and no food-and-beverage tax. On motor fuel, Flagler levies 7 cents a gallon in local option taxes (the 1-cent ninth-cent tax plus the 1-to-6-cent tax at its 6-cent maximum), for a total of 58.3 cents a gallon with federal and state taxes, and 64.3 cents on diesel. The county levies none of the 1-to-5-cent fuel tax, leaving that 5 cents unutilized. (Official record: <a href=\"https://www.edr.state.fl.us/Content/local-government/data/county-municipal/index.cfm\" target=\"_blank\" rel=\"noopener\">Florida Office of Economic and Demographic Research, County and Municipal Revenue Estimates</a>, posted Nov. 24, 2026)",
+    "Amendment 3 does not change 2026 property tax bills, the Flagler County Tax Collector says: bills already issued remain due as issued, the larger exemption starts with 2027 bills, and school taxes and non-ad valorem charges such as solid waste and stormwater fees remain. Exemption questions go to the Property Appraiser at 386-313-4150. (Official record: <a href=\"https://www.flaglertax.gov/property-tax-reform-amendment-3/\" target=\"_blank\" rel=\"noopener\">Flagler County Tax Collector, Property Tax Reform – Amendment 3</a>, posted Nov. 5, 2026)",
+    "County unemployment held steady at 5.2% in October (vs. 4.3% statewide, 4.1% nationally), though the workforce shrank by more than 200. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/unemployment-housing-october-2026/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 23, 2026)",
+    "County meetings Dec. 2–15: Special Magistrate hearings Wed Dec. 2 at 1 p.m., a Community Preparedness Workshop Thu Dec. 3 at the Emergency Operations Center, regular Commission meetings Mon Dec. 7 at 9 a.m. and Mon Dec. 14 at 5 p.m., the Planning and Development Board Tue Dec. 8 at 6 p.m., and on Mon Dec. 15 the quarterly Local Mitigation Strategy meeting at 10:30 a.m. and the Industrial Development Authority at 1 p.m. The 1 p.m. Commission workshops on Dec. 7 and Dec. 14 are canceled. Meetings are at the Government Services Complex, 1769 E. Moody Blvd., Bunnell. (Official record: <a href=\"https://www.flaglercounty.gov/Events\" target=\"_blank\" rel=\"noopener\">Flagler County public meetings calendar</a>; agendas: <a href=\"https://flaglercofl.portal.civicclerk.com/\" target=\"_blank\" rel=\"noopener\">CivicClerk portal</a>) The River to Sea TPO has canceled all its December board and committee meetings for the winter break. (Official record: <a href=\"https://www.r2ctpo.org\" target=\"_blank\" rel=\"noopener\">River to Sea TPO</a>)",
+    "At its Mon Dec. 7 regular meeting, the County Commission holds the adoption hearing for the draft Flagler 2050 Comprehensive Plan — the county’s long-range policy for land use and growth. The county’s Planning and Zoning page posts the draft plan’s goals, objectives and policies, data and analysis, and map series, with a link to the meeting agenda; the meeting starts at 9 a.m. in the Board Chambers, 1769 E. Moody Blvd., Bunnell. (Official record: <a href=\"https://www.flaglercounty.gov/Growth-Building/Planning-and-Zoning\" target=\"_blank\" rel=\"noopener\">Flagler County, Planning and Zoning — Draft Flagler 2050 Comprehensive Plan: December 7, 2026 (For Adoption)</a>; agenda: <a href=\"https://flaglercofl.portal.civicclerk.com/event/1015/files/agenda/3123\" target=\"_blank\" rel=\"noopener\">CivicClerk, Dec. 7 agenda</a>.)",
+    "Also on the Dec. 7 agenda: appeals on a proposed restaurant at 5047 N Ocean Shore Blvd and an outdoor contractor storage yard at 3468 N Ocean Shore Blvd, and a $330,504.24 renewal of the county's Microsoft 365 licensing. (County agenda summary: <a href=\"https://agendatrace.com/reports/flagler-county-fl-2026-12-07-mcxx\" target=\"_blank\" rel=\"noopener\">AgendaTrace</a>, Nov. 30, 2026; official agenda: <a href=\"https://flaglercofl.portal.civicclerk.com/\" target=\"_blank\" rel=\"noopener\">CivicClerk portal</a>.)",
+    "Flagler Cares opens applications Mon Dec. 1 for its third annual “Keep the Holiday Lights On” campaign: $100 toward December electric or water bills for 100 households, reviewed by financial need on a first-come, first-served basis while funds last. The organization cites ALICE data that 44% of Flagler households live below the ALICE threshold. (Official record: <a href=\"http://flaglercares.org/holiday\" target=\"_blank\" rel=\"noopener\">Flagler Cares, Keep the Holiday Lights On</a>; reported by Staff, <a href=\"https://flaglerlive.com/holkiday-lights-2026/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 9, 2026)",
+    "Week 1 at this building (Nov 16–17): the BOCC approved the 1-year, $350,000 Humane Society animal-control contract 5–0, and the County Commission unanimously selected Kim Carney as chair and Pam Richardson as vice chair — full record in the timeline below."
+   ],
+   "why": "Amendment 3’s larger homestead exemption starts with 2027 tax bills. The county says the lost revenue could mean cuts, layoffs, or new fees — decided in next year’s budget.",
+   "next": "No County Commission meeting this week. Next regular meeting Mon Dec. 7, 2026, 9:00 a.m. — with a 9:30 a.m. public hearing on a resolution to use a uniform collection method for fire rescue assessments in unincorporated areas plus Beverly Beach, Bunnell, and Marineland, effective Oct. 1, 2027. (Official record: public-hearing notice, noticeregistry.com.) The 1 p.m. workshop that day is canceled. The Planning and Development Board meets Tue Dec. 8 at 6 p.m., and the next regular Commission meeting after that is Mon Dec. 14 at 5 p.m., also with its 1 p.m. workshop canceled.",
+   "sourceName": "Flagler County Tax Collector — Property Tax Reform: Amendment 3",
+   "sourceUrl": "https://www.flaglertax.gov/property-tax-reform-amendment-3/",
+   "week": "2026-11-30"
+  },
+  {
+   "headline": "County Commission approves $350,000 animal-control contract, 5–0",
+   "badge": "",
+   "storyDate": "",
+   "bullets": [],
+   "why": "",
+   "next": "",
+   "sourceName": "FlaglerLive reporting",
+   "sourceUrl": "",
+   "week": "2026-11-16"
+  },
+  {
+   "headline": "Carney elected County Commission chair, Richardson vice chair",
+   "badge": "",
+   "storyDate": "",
+   "bullets": [],
+   "why": "",
+   "next": "",
+   "sourceName": "Official record",
+   "sourceUrl": "",
+   "week": "2026-11-16"
+  },
+  {
+   "headline": "County faces about $60 million in Amendment 3 cuts, layoffs and possible new fees",
+   "badge": "",
+   "storyDate": "",
+   "bullets": [],
+   "why": "",
+   "next": "",
+   "sourceName": "FlaglerLive reporting",
+   "sourceUrl": "",
+   "week": "2026-11-23"
+  },
+  {
+   "headline": "State posts 2027 local option tax rates for every county",
+   "badge": "",
+   "storyDate": "",
+   "bullets": [],
+   "why": "",
+   "next": "",
+   "sourceName": "Official record",
+   "sourceUrl": "",
+   "week": "2026-11-23"
+  }
+ ]
+}

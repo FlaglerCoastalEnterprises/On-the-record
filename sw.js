@@ -2,7 +2,7 @@
    Pages and data always try the network first so the daily updates are
    never masked by a stale cache; the cache is only an offline fallback
    (the latest week's briefing stays readable with no connection). */
-const CACHE = "otr-cache-v10";
+const CACHE = "otr-cache-v11";
 const SHELL = [
   "/",
   "/index.html",
@@ -16,7 +16,9 @@ const SHELL = [
   "/apple-touch-icon.png",
   "/data/facilities.json",
   "/data/weeks/index.json",
-  "/data/places/flagler.json"
+  "/data/places/flagler.json",
+  "/data/pins.json",
+  "/map-card.js"
 ];
 
 self.addEventListener("install", (event) => {

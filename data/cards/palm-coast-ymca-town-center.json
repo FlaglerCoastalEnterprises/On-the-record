@@ -1,0 +1,23 @@
+{
+ "id": "ppalm-coast-ymca-town-center",
+ "slug": "palm-coast-ymca-town-center",
+ "kind": "project",
+ "name": "Palm Coast YMCA — Town Center",
+ "location": "1580 Central Ave, Palm Coast (Town Center)",
+ "developer": "Volusia/Flagler YMCA",
+ "size": "About $14M facility · Olympic-size pool · 35-year lease at $1/year on city land",
+ "status": "Council approved",
+ "sources": [
+  {
+   "label": "Palm Coast agenda center",
+   "url": "https://www.palmcoast.gov/agendas"
+  },
+  {
+   "label": "Flagler Schools BoardDocs",
+   "url": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  }
+ ],
+ "meetings": [],
+ "documents": [],
+ "stories": []
+}

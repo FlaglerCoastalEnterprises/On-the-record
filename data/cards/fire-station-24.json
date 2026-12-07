@@ -1,0 +1,33 @@
+{
+ "id": 15,
+ "slug": "fire-station-24",
+ "kind": "facility",
+ "name": "Fire Station 24",
+ "short": "Fire Department · Palm Harbor Pkwy",
+ "type": "Public Safety · Palm Coast Fire Department",
+ "address": "1505 Palm Harbor Pkwy, Palm Coast",
+ "mapsQ": "Fire Station 24 1505 Palm Harbor Pkwy Palm Coast FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Palm Coast Fire Department station on Palm Harbor Parkway.",
+   "badge": "ALWAYS ON",
+   "storyDate": "",
+   "bullets": [
+    "One of six Palm Coast fire stations — listed on the Fire Department's station list at palmcoast.gov.",
+    "Source: City of Palm Coast (palmcoast.gov).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Working fire station — no public meetings here.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

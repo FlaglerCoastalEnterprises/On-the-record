@@ -1,0 +1,34 @@
+{
+ "id": 18,
+ "slug": "palm-coast-community-center",
+ "kind": "facility",
+ "name": "Palm Coast Community Center",
+ "short": "Community Center · Palm Coast Pkwy NE",
+ "type": "Community Facility · City of Palm Coast",
+ "address": "305 Palm Coast Pkwy NE, Palm Coast",
+ "mapsQ": "Palm Coast Community Center 305 Palm Coast Pkwy NE Palm Coast FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is the City of Palm Coast’s community center.</p><p><strong>Hours:</strong> Mon–Fri 8 a.m.–6 p.m. (palmcoast.gov)</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "City releases 2027 winter/spring recreation guide",
+   "badge": "NEWS THIS WEEK",
+   "storyDate": "",
+   "bullets": [
+    "The city released its 2027 Winter/Spring Parks and Recreation Activity Guide, with classes and events for early 2027 — including the Luck of the Pickle Pickleball Tournament Mar. 13–14 at the Southern Recreation Center and Egg’Stravaganza Mar. 20, 10 a.m.–1 p.m., in Central Park Town Center. Registration is through CivicRec, and early registration is encouraged because some programs fill up. (Official record: <a href=\"https://www.palmcoast.gov/newsroom/home/details/city-of-palm-coast-releases-the-2027-winter-spring-parks-and-recreation-activity-guide\" target=\"_blank\" rel=\"noopener\">City of Palm Coast, 2027 Winter/Spring Parks & Recreation Activity Guide</a>.)",
+    "City-run community center — events, programs and rentals.",
+    "Hours: Monday–Friday, 8 a.m.–6 p.m. (City of Palm Coast).",
+    "Source: City of Palm Coast community center page (palmcoast.gov)."
+   ],
+   "why": "",
+   "next": "Open Mon–Fri 8 a.m.–6 p.m.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

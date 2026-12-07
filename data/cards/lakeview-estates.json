@@ -1,0 +1,35 @@
+{
+ "id": 30,
+ "slug": "lakeview-estates",
+ "kind": "facility",
+ "name": "Lakeview Estates",
+ "short": "Approved · Lakeview Blvd / US-1",
+ "type": "Development Project · Mixed Use",
+ "address": "398 Lakeview Blvd, Palm Coast",
+ "mapsQ": "Lakeview Estates 398 Lakeview Blvd Palm Coast FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is a development site. It was approved by the Palm Coast Planning &amp; Land Development Regulation Board; city decisions live on the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "39 homes, 250,000 sq ft of commercial and a new park approved on the old Matanzas golf course.",
+   "badge": "APPROVED · OCT 2026",
+   "storyDate": "",
+   "bullets": [
+    "On Oct 20, 2026 the Palm Coast City Council approved revised plans for Lakeview Estates, the 280-acre former Matanzas golf course property (Reported by Brenno Carillo, <a href=\"https://www.news-journalonline.com/story/news/local/flagler/2026/10/21/palm-coast-approves-revised-lakeview-estates-plans/92342874007/\" target=\"_blank\" rel=\"noopener\">Daytona Beach News-Journal</a>, Oct. 21, 2026).",
+    "The changes: 39 more single-family homes (250 total, down from 272), 250,000 sq ft of neighborhood commercial on Tract 9 fronting US-1, and an ~11-acre community park on Tract 8.",
+    "Tract 9 sits on the east side of US-1, about 3,300 feet north of Matanzas Woods Parkway (city agenda packet).",
+    "Buffers were raised and a soil test for arsenic is required.",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Approved Oct 20, 2026 — build-out follows the development agreement.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

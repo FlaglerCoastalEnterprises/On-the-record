@@ -1,0 +1,35 @@
+{
+ "id": 27,
+ "slug": "town-of-marineland",
+ "kind": "facility",
+ "name": "Town of Marineland — Town Office",
+ "short": "Town Office · Marina Dr",
+ "type": "Town Government · Town of Marineland",
+ "address": "176 Marina Dr, Marineland",
+ "mapsQ": "Town of Marineland 176 Marina Dr Marineland FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">Town of Marineland Commission</p><p>The Commission meets at the GTMNERR main conference room, 9741 N Oceanshore Blvd, St. Augustine — not at the town office.</p><p><strong>Town office:</strong> 176 Marina Dr · (386) 232-8060 · townofmarineland.org</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "The town office of Marineland — Florida's smallest town, on the Flagler–St. Johns county line.",
+   "badge": "QUIET THIS WEEK",
+   "storyDate": "",
+   "bullets": [
+    "Marineland is an incorporated town (1940) straddling Flagler and St. Johns counties, with a population of about nine — the smallest in Florida.",
+    "Town office: 176 Marina Dr, Marineland, FL 32080 · (386) 232-8060 (town letterhead, townofmarineland.org).",
+    "The Town Commission holds its meetings at the GTMNERR main conference room, 9741 N Oceanshore Blvd, St. Augustine (town meeting agendas).",
+    "Pin sits at the town's USGS place point by Marina Drive.",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Next meeting Thu Dec. 17, 2026, 6:00 p.m. — Monthly Commission Meeting. Commission meetings are at the GTMNERR main conference room, 9741 N Oceanshore Blvd. (Official record: <a href=\"https://www.townofmarineland.org/Calendar.aspx?EID=291\" target=\"_blank\" rel=\"noopener\">Town of Marineland calendar</a>.)",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

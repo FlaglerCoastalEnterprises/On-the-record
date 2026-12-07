@@ -1,0 +1,35 @@
+{
+ "id": 25,
+ "slug": "bunnell-police-department",
+ "kind": "facility",
+ "name": "Bunnell Police Department",
+ "short": "Police · Commerce Pkwy, Bunnell",
+ "type": "Law Enforcement · Public Safety",
+ "address": "2400 Commerce Pkwy, Bunnell",
+ "mapsQ": "Bunnell Police Department 2400 Commerce Pkwy Bunnell FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is the Bunnell Police Department, in the city’s Administration &amp; Police complex.</p><p><strong>Phone:</strong> (386) 437-7508</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Bunnell's police department — based in the new city complex on Commerce Pkwy.",
+   "badge": "ALWAYS ON",
+   "storyDate": "",
+   "bullets": [
+    "The Police Department's official listing gives its physical address as 2400 Commerce Pkwy — the same Administration & Police complex as the Commission Chambers (pin offset so both stay clickable).",
+    "The department's service traces to 1913, when Ernest Walter Johnston became Bunnell's first Town Marshal.",
+    "Phone: (386) 437-7508.",
+    "Source: City of Bunnell Police Department (bunnellcity.us).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Open — phone (386) 437-7508; emergencies 911.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

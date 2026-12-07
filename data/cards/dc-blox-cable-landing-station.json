@@ -1,0 +1,35 @@
+{
+ "id": 31,
+ "slug": "dc-blox-cable-landing-station",
+ "kind": "facility",
+ "name": "DC BLOX Cable Landing Station",
+ "short": "Under Construction · Town Center",
+ "type": "Development Project · Infrastructure",
+ "address": "1035 Town Center Blvd, Palm Coast",
+ "mapsQ": "DC BLOX 1035 Town Center Blvd Palm Coast FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is a development site. The project was permitted by the City of Palm Coast; see palmcoast.gov/cls for the city’s project page.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "A transatlantic internet cable is landing in Palm Coast — the DC BLOX station is under construction in Town Center.",
+   "badge": "UNDER CONSTRUCTION",
+   "storyDate": "",
+   "bullets": [
+    "One building, 33,760 sq ft; building permit issued April 8, 2026; currently under construction (City of Palm Coast).",
+    "This is the U.S. landing station for Google's Sol subsea cable (Spain–Azores–Bermuda–Florida); the cable comes ashore at Flagler Beach and runs inland to this site.",
+    "DC BLOX expects the facility operational in Q1 2027 (company). No second building has been submitted or approved (City of Palm Coast).",
+    "Source: City of Palm Coast cable landing station page (palmcoast.gov/cls).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Under construction — operational target Q1 2027.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": 7,
+ "slug": "flagler-beach-city-hall",
+ "kind": "facility",
+ "name": "Flagler Beach City Hall",
+ "short": "City Commission · Flagler Beach",
+ "type": "City Government · Flagler Beach Commission",
+ "address": "105 S 2nd St, Flagler Beach",
+ "mapsQ": "Flagler Beach City Hall 105 S 2nd St Flagler Beach FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">Flagler Beach City Commission</p><p><strong>Meets:</strong> usually 2nd &amp; 4th Thursday · 5:30 p.m. In November and December 2026 there is one meeting a month: Nov 12 and Dec 10.</p><p><strong>Agendas, packets, minutes &amp; video:</strong> <a href=\"https://flaglerbeach-fl.municodemeetings.com/\" target=\"_blank\" rel=\"noopener\">Flagler Beach meetings hub</a></p><p><strong>Meeting video:</strong> the city’s meetings hub carries agendas, packets, minutes and meeting video.</p><p><strong>Public records:</strong> City Clerk Penny Overstreet · poverstreet@cityofflaglerbeach.com · (386) 517-2000 x233 · 105 S. 2nd St., Flagler Beach · <a href=\"https://www.cityofflaglerbeach.com/DocumentCenter/View/1211/For-public-records-requests?bidId=\" target=\"_blank\" rel=\"noopener\">How to request records</a></p><p><strong>Police records:</strong> (386) 517-2020 · Sbuttner@fbpd.org · 204 S. Flagler Ave.</p>",
+ "shareLine": "Flagler Beach's Holiday at the Beach runs Fri Dec. 4–Sat Dec. 5 — First Friday in Veterans Park, then the Rotary parade Sat at 1 p.m. with skydiving Santa.",
+ "meetings": [
+  {
+   "date": "2026-12-10",
+   "time": "5:30 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "date": "2026-11-12",
+   "time": "5:30 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "date": "2026-10-22",
+   "time": "5:30 p.m.",
+   "title": "Regular meeting",
+   "status": "On regular schedule",
+   "officialSource": "https://flaglerbeach-fl.municodemeetings.com/"
+  }
+ ],
+ "documents": [
+  {
+   "date": "2026-11-23",
+   "title": "2027 City Elections: Flagler Beach mayor and one commission seat",
+   "url": "https://www.flaglerelections.gov/Elections/2027-City-Elections",
+   "summary": "Flagler Beach and Beverly Beach hold city elections on Tue., March 2, 2027 (polls 7 a.m. to 7 p.m.; no early voting). Flagler Beach: mayor and one city commissioner; candidate petition deadline Nov. 24, 2026; qualifying Dec. 22–28, 2026, 9 a.m. to 5 p.m., with the City Clerk. New voter registration deadline Feb. 1, 2027; vote-by-mail requests by Feb. 18 at 5 p.m. Beverly Beach: candidate petition deadline Dec. 8, 2026; qualifying Jan. 5–11, 2027. Bunnell has no 2027 election; Palm Coast's next is 2028."
+  },
+  {
+   "date": "",
+   "title": "Flagler Beach 2026 regular commission meeting schedule",
+   "url": "https://cityofflaglerbeach.com/DocumentCenter/View/6796/2026-Regular-Commission-Meeting-Schedule",
+   "summary": "Official list of 2026 City Commission meeting dates and agenda cut-off dates. Meetings start at 5:30 p.m. The last 2026 meeting is Dec. 10 (November and December have one meeting each; none on Thanksgiving, Nov. 26). Agenda items are due by 4:30 p.m. on the Tuesday three weeks before each meeting."
+  },
+  {
+   "date": "",
+   "title": "Public records requests: City of Flagler Beach",
+   "url": "https://www.cityofflaglerbeach.com/DocumentCenter/View/1211/For-public-records-requests?bidId=",
+   "summary": "The City of Flagler Beach's public records request information, as linked from Flagler County's public records page."
+  },
+  {
+   "date": "",
+   "title": "Flagler Beach meetings, agendas and packets",
+   "url": "https://flaglerbeach-fl.municodemeetings.com/",
+   "summary": "City Commission agendas, agenda packets, minutes and meeting video for the City of Flagler Beach."
+  }
+ ],
+ "stories": [
+  {
+   "headline": "Holiday at the Beach runs Dec. 4–5 — First Friday in Veterans Park, parade Saturday.",
+   "badge": "NEWS THIS WEEK",
+   "storyDate": "",
+   "bullets": [
+    "Flagler Beach’s Holiday at the Beach runs Fri Dec. 4–Sat Dec. 5. First Friday in Veterans Park on Dec. 4, 6–9 p.m., with the lighting of the park at 6 p.m., pictures with Santa 6:20–8:30 p.m., and live music and performances by local schools and community groups 6:20–9 p.m. The parade, presented by the Rotary Club of Flagler Beach, starts Sat Dec. 5 at 1 p.m., when skydiving Santa lands, running south on A1A from North 6th Street to South 6th Street, followed by a Santa Claus party 2–4 p.m. in the Commission Chamber. Police detours on A1A start at 12:15 p.m. and last about two hours. (Official record: <a href=\"https://cityofflaglerbeach.com/DocumentCenter/View/7822/2026-Holiday-at-the-beach-Flier-posted-11042026\" target=\"_blank\" rel=\"noopener\">City of Flagler Beach holiday flier</a> and <a href=\"https://cityofflaglerbeach.com/DocumentCenter/View/7835/2026---Public-Safety-Announcement----Holiday-at-the-Beach---Parade-Traffic-Plan-posted-11252026\" target=\"_blank\" rel=\"noopener\">Flagler Beach Police Department parade traffic plan</a>; reported by Staff, <a href=\"https://flaglerlive.com/flagler-beach-holiday/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 29, 2026)",
+    "March election news: Mayor Patti King and Commissioner Eric Cooley are stepping down; Trey Jones and Ken Bryan are running (Bryan for mayor). (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/bryan-cooley-king/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 16, 2026)",
+    "Candidate qualifying for the March 2, 2027 city election — mayor and one commission seat — runs Dec. 22–28, 9 a.m. to 5 p.m., with the City Clerk; the candidate petition deadline was Nov. 24. Election Day is Tue March 2, 2027, polls 7 a.m. to 7 p.m., with no early voting; new voter registration closes Feb. 1, 2027 and vote-by-mail requests are due Feb. 18 at 5 p.m. (Official record: <a href=\"https://www.flaglerelections.gov/Elections/2027-City-Elections\" target=\"_blank\" rel=\"noopener\">Flagler County Supervisor of Elections, 2027 City Elections</a>.)",
+    "Paid parking: FlaglerLive reported commissioners were leery of a next step on the Laz Parking paid-parking presentation at the Nov. 12 meeting. The vote on the $545,785.95 lift-station rehabilitation contract (Lift Station 4 / Pump Station 8) is still unconfirmed. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/laz-parking/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 13, 2026; Flagler Beach Nov. 12 agenda)",
+    "Still open from Nov. 12: Ordinance 2026-28, first reading — rewriting trailer/RV parking on private property: allow driveway parking, limit the expanded allowance to trailers under 25 ft, require sight-triangle visibility. Outcome of the first reading not confirmed in sources checked.",
+    "Mayor Patti King invites any resident within the Flagler Beach city limits to sign up for a Christmas meal delivered to their home on Christmas Eve. Call 386-517-2040 by 8 p.m. Thu Dec. 11 and leave a detailed message with your name, phone number, address and number of meals; include the gender of each adult recipient so a small gift can come with the meal. (Official record: <a href=\"https://www.cityofflaglerbeach.com/DocumentCenter/View/7891/2026-Christmas-Eve-Mayor-posted-12032026\" target=\"_blank\" rel=\"noopener\">City of Flagler Beach, Christmas Dinner flyer</a>, Dec. 3, 2026.)"
+   ],
+   "why": "",
+   "next": "No City Commission meeting this week. Next regular meeting Thu Dec. 10, 2026, 5:30–6:30 p.m. — the only December meeting; the agenda is posted. (Official record: <a href=\"https://www.cityofflaglerbeach.com/Calendar.aspx?EID=3962\" target=\"_blank\" rel=\"noopener\">City of Flagler Beach calendar</a>; <a href=\"https://cityofflaglerbeach.com/DocumentCenter/View/6796/2026-Regular-Commission-Meeting-Schedule\" target=\"_blank\" rel=\"noopener\">City of Flagler Beach 2026 Regular Commission Meeting Schedule</a>)",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  },
+  {
+   "headline": "Flagler Beach Commission last met Nov. 12",
+   "badge": "",
+   "storyDate": "",
+   "bullets": [],
+   "why": "",
+   "next": "",
+   "sourceName": "Official record",
+   "sourceUrl": "",
+   "week": "2026-11-16"
+  },
+  {
+   "headline": "March election: Mayor King and Commissioner Cooley stepping down",
+   "badge": "",
+   "storyDate": "",
+   "bullets": [],
+   "why": "",
+   "next": "",
+   "sourceName": "FlaglerLive reporting",
+   "sourceUrl": "",
+   "week": "2026-11-23"
+  },
+  {
+   "headline": "Holiday at the Beach runs Dec. 4–5",
+   "badge": "",
+   "storyDate": "",
+   "bullets": [],
+   "why": "",
+   "next": "",
+   "sourceName": "Official record",
+   "sourceUrl": "",
+   "week": "2026-11-23"
+  }
+ ]
+}

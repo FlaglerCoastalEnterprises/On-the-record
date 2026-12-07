@@ -1,0 +1,34 @@
+{
+ "id": 20,
+ "slug": "flagler-executive-airport",
+ "kind": "facility",
+ "name": "Flagler Executive Airport",
+ "short": "County Airport · Airport Rd",
+ "type": "County Airport · Flagler County",
+ "address": "201 Airport Rd, Palm Coast",
+ "mapsQ": "Flagler Executive Airport 201 Airport Rd Palm Coast FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No public board meets here</p><p>This is Flagler County’s public-use airport, run by the county’s Airport department.</p>",
+ "shareLine": "",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "Flagler County's public airport, off Airport Road in Palm Coast.",
+   "badge": "QUIET THIS WEEK",
+   "storyDate": "",
+   "bullets": [
+    "County-owned and operated general-aviation airport (FAA: KFIN).",
+    "The county reports more than 175,000 takeoffs and landings a year, and a new General Aviation Terminal.",
+    "Sources: Flagler County airport page (flaglercounty.gov); FDOT Florida Aviation Database (facility active, inspected Feb 10, 2026).",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Operating daily.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "id": 8,
+ "slug": "flagler-beach-pier",
+ "kind": "facility",
+ "name": "Flagler Beach Pier",
+ "short": "New pier · Ocean Shore Blvd",
+ "type": "Development · Landmark Project",
+ "address": "S Ocean Shore Blvd, Flagler Beach",
+ "mapsQ": "Flagler Beach Pier FL",
+ "moneyLabel": "",
+ "moneyAmount": "",
+ "meetsHtml": "<p class=\"m-who\">No board meets here</p><p>This is the city-owned pier, under reconstruction.</p><p>Pier decisions are made by the Flagler Beach City Commission — see its <a href=\"https://flaglerbeach-fl.municodemeetings.com/\" target=\"_blank\" rel=\"noopener\">meetings hub</a> for agendas and decisions.</p>",
+ "shareLine": "The pier is under reconstruction as a new concrete structure (closed since fall 2022); substantial completion is targeted for January 2027.",
+ "meetings": [],
+ "documents": [],
+ "stories": [
+  {
+   "headline": "The new concrete pier is rising — 28 ft above the sea, built to survive what took the last one.",
+   "badge": "UNDER CONSTRUCTION",
+   "storyDate": "",
+   "bullets": [
+    "New concrete pier rising 28 ft above sea level, with pylons driven 80–125 ft deep.",
+    "On course for a spring opening.",
+    "Commission decision: no access charge for the first year or two; planned open hours 5am–10pm.",
+    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+   ],
+   "why": "",
+   "next": "Spring opening — watch City Hall's pin for any vote on hours, fees, or opening date.",
+   "sourceName": "",
+   "sourceUrl": "",
+   "week": "2026-11-30"
+  }
+ ]
+}
