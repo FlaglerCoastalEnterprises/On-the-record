@@ -4,8 +4,9 @@
      .otr-welcome-banner, .otr-welcome-close,
      .otr-drawer, .otr-panel-strong-contrast,
      .otr-drawer-source, .otr-drawer-newsletter,
-     .otr-glance, .otr-mobile-toggle,
-     body.otr-show-map / body.otr-show-briefing
+     .otr-glance
+     (the .otr-mobile-toggle / body.otr-show-* hooks were retired
+     with the Order 0006 fold, Dec 7, 2026)
    All figures are computed at runtime from the site's own data
    (FACILITIES, COUNTY_SETTINGS.calendar30, WEEK_META / pickTopStories).
    No figure is invented or hard-coded as a display value.
@@ -133,44 +134,16 @@
     }
   }
 
-  /* ---------- Mobile sticky Map | Briefing toggle ---------- */
-  function initMobileToggle() {
-    var btns = document.querySelectorAll("[data-otr-view-toggle]");
-    function apply(mode) {
-      document.body.classList.toggle("otr-show-map", mode === "map");
-      document.body.classList.toggle("otr-show-briefing", mode === "briefing");
-      btns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-otr-view-toggle") === mode ? "true" : "false"); });
-      var split = document.querySelector(".map-split");
-      if (split) split.setAttribute("data-otr-mobile-mode", mode);
-      if (mode === "map" && typeof refreshMapSize === "function") refreshMapSize(80);
-    }
-    if (btns.length) {
-      btns.forEach(function (b) {
-        if (b.getAttribute("data-otr-wired")) return;
-        b.setAttribute("data-otr-wired", "1");
-        b.addEventListener("click", function () { apply(b.getAttribute("data-otr-view-toggle")); });
-      });
-      apply(document.body.classList.contains("otr-show-briefing") ? "briefing" : "map");
-      return;
-    }
-    /* No markup hook yet: build the toggle in JS so the behavior exists
-       regardless of which lane's markup lands first. CSS lane hook:
-       .otr-mobile-toggle (sticky, mobile only). */
-    var host = document.querySelector(".map-split") || document.getElementById("view-map");
-    if (!host || document.querySelector(".otr-mobile-toggle")) return;
-    var bar = document.createElement("div");
-    bar.className = "otr-mobile-toggle";
-    bar.setAttribute("role", "group");
-    bar.setAttribute("aria-label", "Choose map or briefing");
-    bar.innerHTML = '<button type="button" data-otr-view-toggle="map" aria-pressed="true" style="min-height:48px">Map</button>' +
-      '<button type="button" data-otr-view-toggle="briefing" aria-pressed="false" style="min-height:48px">Briefing</button>';
-    host.parentNode.insertBefore(bar, host);
-    btns = bar.querySelectorAll("[data-otr-view-toggle]");
-    btns.forEach(function (b) {
-      b.addEventListener("click", function () { apply(b.getAttribute("data-otr-view-toggle")); });
-    });
-    apply("map");
-  }
+  /* ---------- Mobile Map | Briefing toggle: RETIRED ----------
+     Order 0006 fold (Dec 7, 2026): this lane's initMobileToggle
+     fallback builder used to inject a second Map | Briefing
+     toggle (.otr-mobile-toggle) into the map view at runtime —
+     a duplicate "Map" control beside the Map/List pair, whose
+     Briefing half flipped body classes no CSS consumes. The
+     whole mechanism is removed: no [data-otr-view-toggle]
+     control is built or wired anywhere. The home view's
+     markup toggle (data-home-pane) is the Briefing entry;
+     the Map/List pair's Map is the one "Map" toggle. */
 
   /* ---------- Detail drawer augmentation ----------
      renderPanel() already renders, in order: headline (decision),
@@ -183,7 +156,11 @@
        5. Inline newsletter capture — the REAL follow form via
           postToForms(), type "follow", honeypot company_website,
           inline Sending / success / error states. Not a mailto. */
-  /* ---------- Homepage mobile Map | Briefing toggle ---------- */
+  /* ---------- Homepage mobile Briefing entry ----------
+     Order 0006 fold (Dec 7, 2026): the toggle's Map half was removed —
+     the floating entry is "Briefing" alone, and the one control labeled
+     "Map" is the Map/List pair's in the map view. The wiring below stays
+     generic over [data-home-pane]. */
   function initHomePaneToggle() {
     var btns = document.querySelectorAll("[data-home-pane]");
     var split = document.getElementById("homeSplit");
@@ -468,7 +445,6 @@
     renderGlance(stats);
     initSponsorVisibility();
     initWelcomeBanner();
-    initMobileToggle();
     initHomePaneToggle();
     initPlaceDrawer();
     hookPanel();

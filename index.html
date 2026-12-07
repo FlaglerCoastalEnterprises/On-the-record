@@ -859,7 +859,7 @@ html,body{overflow-x:clip}
 .map-toast{position:absolute;left:50%;bottom:84px;transform:translateX(-50%);z-index:1250;max-width:min(92%,420px);background:var(--navy);color:#fff;border:1px solid var(--gold2);padding:11px 14px;font-size:15px;line-height:1.45;text-align:center;pointer-events:none}
 .map-toast[hidden]{display:none}
 .near-me-dot{width:18px;height:18px;background:#2563EB;border:3px solid #fff;}
-.otr-map-nav{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.otr-map-nav{display:flex;flex-direction:row;gap:8px;align-items:center}
 .otr-map-nav button{background:rgba(255,254,251,.96);border:1px solid var(--line);padding:9px 14px;font-family:Inter,system-ui,sans-serif;font-size:12.5px;font-weight:600;color:var(--navy);cursor:pointer;min-height:44px;white-space:nowrap}
 .otr-map-nav button:active{background:#F5F1E8}
 .fs-bar{display:none}
@@ -878,9 +878,10 @@ html,body{overflow-x:clip}
  /* Filter chips + Exit, floating over the top of the full-screen map. */
  .fs-bar{position:absolute;top:56px;left:10px;right:10px;z-index:1250;gap:8px;align-items:flex-start;pointer-events:none}
  .fs-bar>*{pointer-events:auto}
- .fs-chips{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;flex:1;min-width:0;padding-bottom:2px}
- .fs-chips::-webkit-scrollbar{display:none}
- .fs-chips .chip{flex-shrink:0;white-space:nowrap;background:rgba(255,254,251,.96);color:var(--navy)}
+ .fs-chip-slot{display:flex;flex:1;min-width:0}
+ .fs-chip-slot .chips{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;flex:1;min-width:0;padding-bottom:2px}
+ .fs-chip-slot .chips::-webkit-scrollbar{display:none}
+ .fs-chip-slot .chip{flex-shrink:0;white-space:nowrap;background:rgba(255,254,251,.96);color:var(--navy)}
  .fs-chips .chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
  .fs-exit{flex-shrink:0;background:var(--navy);color:#fff;border:1px solid var(--gold2);padding:10px 16px;font-weight:700;font-size:13px;cursor:pointer;min-height:44px;}
  /* Bottom sheet over the full-screen map: the building panel itself,
@@ -1062,8 +1063,7 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
     <p class="hero-trust">Free and nonpartisan — every story names its source.</p>
   </section>
   <div class="record-tools record-tools-home" role="group" aria-label="Record tools"><span class="rt-label">Take the record with you</span><div class="rt-actions"><button type="button" class="rt-btn" data-rt-print><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this page</button><button type="button" class="rt-btn rt-btn-ghost" data-rt-share><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>Share</button></div><span class="rt-note" role="status" aria-live="polite"></span></div>
-  <div class="home-pane-toggle" role="group" aria-label="Choose map or briefing view">
-    <button class="home-pane-btn" type="button" data-home-pane="map" aria-pressed="false">Map</button>
+  <div class="home-pane-toggle" role="group" aria-label="Show the briefing">
     <button class="home-pane-btn" type="button" data-home-pane="briefing" aria-pressed="true">Briefing</button>
   </div>
   <div class="home-split" id="homeSplit" data-active-pane="briefing">
@@ -1222,19 +1222,15 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
       <div class="map-legend-title">Pin legend</div>
       <div class="map-legend-row"><span class="legend-pin legend-pin-gold" aria-hidden="true"><span>●</span></span><span><strong>Gold pin</strong> — News this week</span></div>
       <div class="map-legend-row"><span class="legend-pin legend-pin-gray" aria-hidden="true"><span>○</span></span><span><strong>Gray pin</strong> — Quiet this week</span></div>
+      <div class="map-legend-row"><span class="legend-cluster" aria-hidden="true">12</span><span>Boxes with a number group nearby places — tap to zoom in.</span></div>
       <div class="map-legend-note">Tap any pin to open that building’s page.</div>
     </div>
-    <div class="map-foot" id="mapFoot"><span><strong>Tap a pin</strong> to open its living page — latest decision, next meeting, and timeline.</span></div>
+    <div class="map-foot" id="mapFoot"><span><strong>Tap a pin</strong> to open its living page — latest decision, next meeting, and timeline. Boxes with a number group nearby places — tap to zoom in.</span></div>
     <div class="fs-bar" id="fsBar" aria-label="Full-screen map controls">
-      <div class="fs-chips" role="group" aria-label="Filter map by topic">
-        <button class="chip" data-filter="all" aria-pressed="true">All places</button>
-        <button class="chip" data-filter="meetings" aria-pressed="false">Meetings</button>
-        <button class="chip" data-filter="money" aria-pressed="false">Money</button>
-        <button class="chip" data-filter="development" aria-pressed="false">Development</button>
-        <button class="chip" data-filter="safety" aria-pressed="false">Safety</button>
-        <button class="chip" data-filter="schools" aria-pressed="false">Schools</button>
-        <button class="chip" data-filter="community" aria-pressed="false">Community</button>
-      </div>
+      <!-- Order 0006 fix 1: ONE filter set exists — the toolbar chips.
+           In full screen the same element moves into this slot (see
+           enterFullscreen/exitFullscreen); there is no second set. -->
+      <div class="fs-chip-slot" id="fsChipSlot"></div>
       <button class="fs-exit" id="fsExit" type="button">✕ Exit</button>
     </div>
     <div class="fs-sheet" id="fsSheet" data-snap="half" data-open="false">
@@ -1299,6 +1295,28 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
 .mc-sec{border-top:1px solid var(--line);padding:8px 0}
 .mc-sec-h{margin:0}
 .mc-sec-btn{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:48px;background:none;border:none;padding:6px 0;font:inherit;font-size:15px;font-weight:700;color:var(--navy);cursor:pointer;text-align:left}
+.mc-keyfacts{font-size:14.5px;line-height:1.5;margin:2px 0 12px}
+.mc-keyfacts div{padding:3px 0}
+.mc-keyfacts b{color:var(--navy)}
+.mc-chart-kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dark,#8a6d3b);font-weight:700;margin:14px 0 0}
+.map-card .mc{margin:2px 0 4px}
+.map-card .mc-total{font-family:"Source Serif 4",Georgia,serif;font-size:30px;color:var(--navy);margin:4px 0 0}
+.map-card .mc-total small{font-size:13px;color:#5a6a7a;font-family:Inter,sans-serif}
+.map-card .mc-chart{margin-top:8px}
+.map-card .mc-row{display:block;text-decoration:none;color:inherit;padding:9px 0 8px;border-bottom:1px solid var(--line);min-height:48px;box-sizing:border-box}
+.map-card .mc-lab{display:flex;justify-content:space-between;align-items:baseline;font-size:14.5px}
+.map-card .mc-nm{font-weight:600;flex:1 1 auto;padding-right:10px}
+.map-card .mc-amt{flex:0 0 auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+.map-card .mc-amt b{color:var(--navy)}
+.map-card .mc-amt span{color:#5a6a7a;font-size:12.5px}
+.map-card .mc-track{display:block;height:10px;background:#eee9dd;border-radius:5px;margin-top:6px}
+.map-card .mc-fill{display:block;height:10px;border-radius:5px}
+.map-card .mc-absence{padding:10px 0 8px;border-bottom:1px solid var(--line);font-size:13.5px;color:#5a6a7a;min-height:48px;box-sizing:border-box}
+.map-card .mc-absence b{color:#33475c}
+.map-card .mc-caption{font-size:14px;line-height:1.45;margin:12px 0 0}
+.map-card .mc-source{font-size:11.5px;line-height:1.5;color:#77828e;margin:8px 0 0}
+.map-card .mc-note{font-size:11.5px;line-height:1.5;color:#77828e;margin:2px 0 0}
+.legend-cluster{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;background:#8A94A6;color:#fff;font-size:11px;font-weight:700;border-radius:3px;flex:0 0 auto}
 .mc-list{margin:6px 0 8px;padding-left:18px;font-size:14.5px;line-height:1.5}
 .mc-list li{margin-bottom:7px}
 .mc-date{font-weight:600;color:var(--navy)}
@@ -1582,7 +1600,7 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
   </div>
 </div>
 
-<footer>
+<footer id="siteFooter">
   <div class="footer-box">
     <div class="footer-parent">
       <strong>On The Record is published by Flagler Coastal Enterprises LLC</strong> — a Palm Coast company rooted in community. Keeping neighbors informed and connected.
@@ -2621,6 +2639,7 @@ function setViewMode(mode){
   var grid=document.querySelector(".list-section"); if(grid) grid.style.display=isList?"none":"";
   var lv=document.getElementById("listView"); if(lv) lv.hidden=!isList;
   var vm=document.getElementById("view-map"); if(vm) vm.classList.toggle("vm-list",isList); /* Phase 6: list mode hides the desktop list column / mobile sheet */
+  syncFooterPlacement();
   var sh=document.getElementById("searchHint");
   if(sh&&!(currentQuery||"").trim()) sh.textContent=isList?"Search filters this list — tap a card to open that place on the map.":"Search by place, board, or topic — tap a result and the map flies there and opens its card.";
   if(isList){ renderList(); }
@@ -3053,10 +3072,12 @@ function addMobileMapControls(streetTiles,satelliteTiles){
     return wrap;
   };
   fsCtl.addTo(map);
-  /* Whole county + Near me (owner, Nov 25): bottom-right, under the zoom
-     control. Whole county re-fits the default Flagler view; Near me asks
+  /* Whole county + Near me (owner, Nov 25): bottom-LEFT since Order
+     0006 fix 2 — the bottom-right stack sat over pins in the default
+     view; the west edge of the county frame is clear of the pin field.
+     Whole county re-fits the default Flagler view; Near me asks
      the phone for its location only when tapped — never automatically. */
-  var navCtl=L.control({position:"bottomright"});
+  var navCtl=L.control({position:"bottomleft"});
   navCtl.onAdd=function(){
     var wrap=L.DomUtil.create("div","otr-map-nav");
     var whole=document.createElement("button");
@@ -3106,9 +3127,49 @@ function hideFsSheet(){
   var sheet=document.getElementById("fsSheet");
   if(sheet){ sheet.setAttribute("data-open","false"); sheet.style.height=""; }
 }
+var __chipsHome=null;
+function moveChipsToFs(){
+  var chips=document.querySelector(".toolbar-top .chips");
+  var slot=document.getElementById("fsChipSlot");
+  if(!chips||!slot||chips.parentNode===slot) return;
+  __chipsHome=document.createComment("chips-home");
+  chips.parentNode.insertBefore(__chipsHome,chips);
+  slot.appendChild(chips);
+}
+function restoreChips(){
+  var chips=document.querySelector("#fsChipSlot .chips");
+  if(!chips||!__chipsHome||!__chipsHome.parentNode) return;
+  __chipsHome.parentNode.insertBefore(chips,__chipsHome);
+  __chipsHome.remove(); __chipsHome=null;
+}
+/* Order 0006 fix 5 (Product Acceptance reproduction, Dec 7, 2026): in
+   Map mode the place list scrolls inside its own pane while the page
+   footer sat right below the split — reachable after one page-scroll
+   with 40+ places still unviewed in the pane. The footer now lives at
+   the END of the list's own scroll in Map mode: it can only be reached
+   by scrolling the list to its bottom. In List mode and every other
+   view it sits in the page flow, exactly as before. */
+var __footerHome=null;
+function syncFooterPlacement(){
+  var footer=document.getElementById("siteFooter");
+  var sheet=document.getElementById("sheetScroll");
+  if(!footer||!sheet) return;
+  var inMapMode=(typeof currentView!=="undefined"&&currentView==="map"&&typeof viewMode!=="undefined"&&viewMode!=="list");
+  if(inMapMode){
+    if(footer.parentNode!==sheet){
+      if(!__footerHome) __footerHome=document.createComment("footer-home");
+      if(footer.parentNode) footer.parentNode.insertBefore(__footerHome,footer);
+      sheet.appendChild(footer);
+    }
+  } else if(__footerHome&&__footerHome.parentNode){
+    __footerHome.parentNode.insertBefore(footer,__footerHome);
+    __footerHome.remove(); __footerHome=null;
+  }
+}
 function enterFullscreen(){
   if(fullscreenOpen||!map) return;
   fullscreenOpen=true; __fsEntryTop=true;
+  moveChipsToFs();
   document.body.classList.add("map-fullscreen");
   var btn=document.getElementById("fullscreenBtn"); if(btn) btn.setAttribute("aria-label","Exit full-screen map");
   /* A history entry so Browser Back exits full screen instead of
@@ -3126,6 +3187,7 @@ function exitFullscreen(fromPopstate){
      expires shortly after if the hash did not change. */
   window.__otrFsExitNav=true;
   setTimeout(function(){ window.__otrFsExitNav=false; },150);
+  restoreChips();
   document.body.classList.remove("map-fullscreen");
   hideFsSheet();
   var panel=document.getElementById("detailPanel");
@@ -4130,6 +4192,7 @@ function showView(name,param,section){
     /* Leaving the Map view: never leave wheel zoom armed behind us. */
     try{ map.scrollWheelZoom.disable(); }catch(e){}
   }
+  syncFooterPlacement();
   if(section){
     setTimeout(function(){ var t=document.getElementById(section); if(t) t.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"}); },90);
   } else if(name==="map"){

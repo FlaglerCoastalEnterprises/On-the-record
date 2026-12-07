@@ -87,6 +87,41 @@
     if (mapEl) { try { mapEl.focus({ preventScroll: true }); } catch (e) {} }
   }
 
+  /* The four governments' map cards carry the Money at a Glance chart
+     (Order 0006). Bunnell's government sits at its Commission Chambers —
+     the "Old Bunnell City Hall" card is the historic building. */
+  var GOV_CHARTS = {
+    "government-services-building": "county",
+    "palm-coast-city-hall": "palm-coast",
+    "bunnell-commission-chambers": "bunnell",
+    "flagler-beach-city-hall": "flagler-beach"
+  };
+  var chartLibPromise = null;
+  function ensureChartLib() {
+    if (window.OTRMoneyCharts) return Promise.resolve();
+    if (!chartLibPromise) {
+      chartLibPromise = new Promise(function (resolve, reject) {
+        var s = document.createElement("script");
+        s.src = "/money-chart.js";
+        s.onload = resolve;
+        s.onerror = reject;
+        document.head.appendChild(s);
+      });
+    }
+    return chartLibPromise;
+  }
+  function fillChartSlot(slug) {
+    var slot = body.querySelector(".mc-chart-slot");
+    if (!slot) return;
+    ensureChartLib().then(function () {
+      if (currentSlug !== slug) return;
+      slot.innerHTML = window.OTRMoneyCharts.render(slot.getAttribute("data-gov-chart"), "/budget");
+    }).catch(function () {
+      if (currentSlug !== slug) return;
+      slot.innerHTML = '<p class="mc-status-line">The money chart could not load — see the full breakdown on <a href="/budget">the budget page</a>.</p>';
+    });
+  }
+
   function section(label, inner, open) {
     var id = "mc-sec-" + label.replace(/[^a-z0-9]+/gi, "-").toLowerCase();
     return '<div class="mc-sec"><h3 class="mc-sec-h"><button type="button" class="mc-sec-btn" aria-expanded="' + (open ? "true" : "false") + '" aria-controls="' + id + '">' + esc(label) + ' <span class="mc-sec-arrow" aria-hidden="true">' + (open ? "▾" : "▸") + "</span></button></h3>" +
@@ -119,6 +154,23 @@
       }
     }
     var html = "";
+    /* Key facts lead the card (Order 0006, Part 2 fix 4): what the
+       place is, its next meeting, its money line — before detail. */
+    if (card.kind !== "project") {
+      var kf = [];
+      var what = card.type || card.short || pin.short;
+      if (what) kf.push("<div><b>What:</b> " + esc(what) + "</div>");
+      var meetingsList = card.meetings || [];
+      var todayIso = new Date().toISOString().slice(0, 10);
+      var next = null;
+      for (var i = 0; i < meetingsList.length; i++) { if (meetingsList[i].date && meetingsList[i].date >= todayIso) { next = meetingsList[i]; break; } }
+      if (!next && meetingsList.length) next = meetingsList[0];
+      if (next) kf.push("<div><b>Next meeting:</b> " + esc(fmtDate(next.date)) + (next.time ? " · " + esc(next.time) : "") + (next.title ? " — " + esc(next.title) : "") + "</div>");
+      if (card.moneyAmount) kf.push("<div><b>Money:</b> " + esc(card.moneyLabel || "Amount") + " — " + esc(card.moneyAmount) + "</div>");
+      if (kf.length) html += '<div class="mc-keyfacts">' + kf.join("") + "</div>";
+      var govKey = GOV_CHARTS[pin.slug];
+      if (govKey) html += '<p class="mc-chart-kicker">Money at a glance</p><div class="mc-chart-slot" data-gov-chart="' + govKey + '"><p class="mc-status-line" role="status">Loading the money chart…</p></div>';
+    }
     if (card.kind === "project") {
       var facts = [];
       if (card.location) facts.push("<p><strong>Location:</strong> " + esc(card.location) + "</p>");
@@ -131,9 +183,6 @@
       }).join("");
       if (srcs) html += section("Sources", '<ul class="mc-list">' + srcs + "</ul>", false);
     } else {
-      if (card.moneyAmount) {
-        html += '<div class="mc-money"><span class="mc-money-label">' + esc(card.moneyLabel || "Amount") + '</span><span class="mc-money-amt">' + esc(card.moneyAmount) + "</span></div>";
-      }
       var meets = (card.meetings || []).map(function (mt) {
         return '<li><span class="mc-date">' + esc(fmtDate(mt.date)) + (mt.time ? " · " + esc(mt.time) : "") + '</span> <a href="' + esc(mt.officialSource) + '" target="_blank" rel="noopener">' + esc(mt.title || "Meeting") + "</a>" + (mt.status && mt.status !== "Confirmed" ? ' <span class="mc-status">' + esc(mt.status) + "</span>" : "") + "</li>";
       }).join("");
@@ -151,6 +200,7 @@
     }
     body.innerHTML = html;
     wireSections();
+    if (card.kind !== "project" && GOV_CHARTS[pin.slug]) fillChartSlot(pin.slug);
   }
 
   function openPin(pin) {

@@ -70,6 +70,32 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 footer nav a{color:var(--navy);text-decoration:none;font-weight:500}
 footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.facts li{grid-template-columns:1fr;gap:2px}h1{font-size:32px}.gov .total{font-size:32px}}
+/* Money at a Glance chart (Order 0006) — mirrors the phone mockup Product confirmed */
+.mc{margin:4px 0 6px}
+.mc-total{font-family:"Source Serif 4",Georgia,serif;font-size:34px;color:var(--navy);margin:2px 0 0}
+.mc-total small{font-size:14px;color:#5a6a7a;font-family:Inter,sans-serif}
+.mc-chart{margin-top:10px}
+.mc-row{display:block;text-decoration:none;color:inherit;padding:9px 0 8px;border-bottom:1px solid #e5e1d8;min-height:48px;box-sizing:border-box}
+.mc-lab{display:flex;justify-content:space-between;align-items:baseline;font-size:15px}
+.mc-nm{font-weight:600;flex:1 1 auto;padding-right:10px}
+.mc-amt{flex:0 0 auto;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mc-amt b{color:var(--navy)}
+.mc-amt span{color:#5a6a7a;font-size:13px}
+.mc-track{display:block;height:10px;background:#eee9dd;border-radius:5px;margin-top:6px}
+.mc-fill{display:block;height:10px;border-radius:5px}
+.mc-absence{padding:10px 0 8px;border-bottom:1px solid #e5e1d8;font-size:14px;color:#5a6a7a;min-height:48px;box-sizing:border-box}
+.mc-absence b{color:#33475c}
+.mc-caption{font-size:14.5px;line-height:1.45;margin:14px 0 0;max-width:65ch}
+.mc-source{font-size:12px;line-height:1.5;color:#77828e;margin:8px 0 0;max-width:65ch}
+.mc-note{font-size:12px;line-height:1.5;color:#77828e;margin:2px 0 0}
+.record-text{margin-top:16px;border-top:1px solid #e5e1d8;padding-top:10px}
+.record-text summary{cursor:pointer;font-weight:600;color:var(--navy);min-height:48px;display:flex;align-items:center}
+.itemize{margin:6px 0 14px}
+.itemize h3{font-size:17px;color:var(--navy);margin:10px 0 4px}
+.iz{padding:8px 0;border-bottom:1px solid #efece4;scroll-margin-top:16px}
+.iz h4{font-size:15px;margin:0 0 3px;color:var(--navy)}
+.iz ul{margin:0;padding-left:18px;font-size:14.5px;line-height:1.5}
+.iz p{font-size:13.5px;color:#5a6a7a;margin:4px 0 0;line-height:1.45}
 @media print{header .bar nav,.record-tools{display:none}body{font-size:12pt}}
 </style>
 <style id="otr-refresh-css-budget">
@@ -105,59 +131,107 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 
   <section class="gov" aria-labelledby="g-county">
     <h2 id="g-county">Flagler County &mdash; Board of County Commissioners</h2>
-    <div class="total">$333,288,593</div>
-    <div class="total-label">Adopted total budget</div>
+    <div data-money-chart="county"></div>
+    <details class="record-text">
+    <summary>The record &mdash; where the money goes, line by line, and how this budget was adopted</summary>
+    <div class="itemize">
+      <h3>Where the General Fund goes, line by line</h3>
+      <div class="iz" id="county-public-safety"><h4>Public safety &mdash; $35,056,762</h4><ul><li>Public Safety, as printed in Schedule A &mdash; $35,056,762</li></ul></div>
+      <div class="iz" id="county-roads"><h4>Roads &amp; transportation &mdash; $1,430,994</h4><ul><li>Transportation &mdash; $1,430,994</li></ul></div>
+      <div class="iz" id="county-parks"><h4>Parks &amp; recreation &mdash; $5,458,690</h4><ul><li>Culture/Recreation &mdash; $5,458,690</li></ul><p>Culture/Recreation is broader than parks alone &mdash; it includes the library and cultural programs.</p></div>
+      <div class="iz" id="county-running"><h4>Running the government &mdash; $30,658,384</h4><ul><li>General Government &mdash; $30,658,384</li></ul></div>
+      <div class="iz" id="county-debt"><h4>Debt &mdash; $285,660</h4><ul><li>Debt Service &mdash; $285,660</li></ul></div>
+      <div class="iz" id="county-everything-else"><h4>Everything else &mdash; including reserves &amp; transfers &mdash; $143,555,704</h4><ul><li>Transfer to Constitutional Officers &mdash; $63,258,917</li><li>Reserves &mdash; $60,323,645</li><li>Interfund Transfers &mdash; $12,170,810</li><li>Human Services &mdash; $6,262,915</li><li>Court Related &mdash; $575,703</li><li>Physical Environment &mdash; $534,988</li><li>Economic Environment &mdash; $428,726</li></ul></div>
+    </div>
     <ul class="facts">
       <li><b>Adopted</b><span>Resolution 2026-53, adopted September 14, 2026 (final millage: Resolution 2026-52).</span></li>
+      <li><b>Adopted total budget</b><span>$333,288,593.</span></li>
       <li><b>Tax rate (millage)</b><span>8.0698 mills total &mdash; County Operating 7.97370 + Voted 0.09610 (Tax Collector&rsquo;s official Millage Rates 2026 table).</span></li>
-      <li><b>General Fund</b><span class="gap">Not published as a complete figure in the official record we could open, so we do not show one.</span></li>
+      <li><b>General Fund</b><span>$216,446,194 &mdash; Schedule A (Fund 1001) of the adopted budget, Resolution 2026-53.</span></li>
       <li><b>Changed since adoption</b><span>November 16, 2026 &mdash; the annual carry-forward added $130,559,368, re-appropriating purchase orders, projects, and grants not completed in FY2025-26. Amended total (computed): $463,847,961. Smaller transfers: November 2 &mdash; $20,963 (Humane Society / animal control); November 16 consent &mdash; $100,657 (Malacompra Canal Restoration).</span></li>
       <li><b>Actually spent</b><span class="gap">The county publishes no monthly or quarterly budget-vs.-actual report. The Clerk&rsquo;s monthly Revenue Collected Report tracks cash collections only &mdash; it is not a budget-vs.-actual report.</span></li>
       <li><b>Looking ahead</b><span>County staff have presented Amendment 3 planning figures for FY2027-28 &mdash; projected revenue losses of about $33.1 million in year one and about $59.3 million in year two. Those are next year&rsquo;s planning numbers; they do not change the FY2026-27 budget above.</span></li>
     </ul>
     <p class="src-line">Source: <a href="https://www.flaglercounty.gov/files/assets/county/v/1/financial-services/documents/current-budget/fy-2026-27-adopted-budget.pdf" target="_blank" rel="noopener">FY 2026-27 Adopted Budget (county Financial Services)</a> &middot; Carry-forward: Nov. 16, 2026 BOCC agenda packet, Item 9.a (CivicClerk).</p>
+    </details>
   </section>
 
   <section class="gov" aria-labelledby="g-palmcoast">
     <h2 id="g-palmcoast">City of Palm Coast</h2>
-    <div class="total">$533,947,885</div>
-    <div class="total-label">Adopted total budget</div>
+    <div data-money-chart="palm-coast"></div>
+    <details class="record-text">
+    <summary>The record &mdash; where the money goes, line by line, and how this budget was adopted</summary>
+    <div class="itemize">
+      <h3>Where the General Fund goes, line by line</h3>
+      <div class="iz" id="palm-coast-public-safety"><h4>Public safety &mdash; $29,515,918</h4><ul><li>Fire and Law Enforcement departments, combined &mdash; $29,515,918</li></ul></div>
+      <div class="iz" id="palm-coast-roads"><h4>Roads &amp; transportation &mdash; $10,921,336</h4><ul><li>Streets Maintenance &mdash; $10,921,336</li></ul></div>
+      <div class="iz" id="palm-coast-parks"><h4>Parks &amp; recreation &mdash; $10,225,590</h4><ul><li>Parks &amp; Recreation, Parks Maintenance, the Aquatic Center, the Southern Recreation Center and the Palm Harbor Golf Club, combined &mdash; $10,225,590</li></ul></div>
+      <div class="iz" id="palm-coast-running"><h4>Running the government &mdash; $7,107,394</h4><ul><li>City Council, City Manager, City Attorney, Financial Services, Human Resources and Communications, combined &mdash; $7,107,394</li></ul></div>
+      <div class="iz" id="palm-coast-everything-else"><h4>Everything else &mdash; including reserves &amp; transfers &mdash; $30,236,679</h4><ul><li>Non-Departmental &mdash; $19,579,570</li><li>Planning, Code Enforcement &amp; Business Tax &mdash; $7,920,299</li><li>Construction Management &amp; Engineering &mdash; $1,366,858</li><li>All other printed lines &mdash; $1,369,952 (computed)</li></ul><p>The General Fund includes $11,000,000 in loan proceeds and $8,033,310 of appropriated fund balance &mdash; it is not tax money only.</p></div>
+      <p style="font-size:13px;color:#77828e;margin:8px 0 0">Figures: Exhibit A, General Fund sheet, packet PDF p. 6.</p>
+    </div>
     <ul class="facts">
-      <li><b>Adopted</b><span>Resolutions 2026-124 (millage) and 2026-125 (budget), adopted September 23, 2026.</span></li>
+      <li><b>Adopted</b><span>Resolution 2026-125 (the budget), adopted September 23, 2026. The millage was set separately by Resolution 2026-124.</span></li>
+      <li><b>Adopted total budget</b><span>$533,947,885.</span></li>
       <li><b>General Fund</b><span>$88,006,917.</span></li>
       <li><b>Tax rate (millage)</b><span>4.1387 mills &mdash; at the rolled-back rate.</span></li>
       <li><b>Changed since adoption</b><span>None found for FY2026-27, as of November 29, 2026.</span></li>
       <li><b>Actually spent</b><span>From the city&rsquo;s Finance Transparency Dashboard (read November 29, 2026; it updates weekly): revenues collected $40,663,885 and expenditures $26,152,823, against a revised budget of $533,947,885 &mdash; unchanged from the adopted budget. Two months into the fiscal year, that is 7.6% of expected revenue collected and 4.9% of the budget spent, with about 16% of the year elapsed (percentages computed from the dashboard figures).</span></li>
     </ul>
     <p class="src-line">Sources: <a href="https://agendas.palmcoastgov.com/meetings/2026/9/123_M_Special_Council_Meeting_26-09-23_Minutes.pdf" target="_blank" rel="noopener">Final budget hearing minutes, Sept. 23, 2026</a> &middot; <a href="https://palmcoastfl.finance.socrata.com/#!/dashboard" target="_blank" rel="noopener">Finance Transparency Dashboard</a></p>
+    </details>
   </section>
 
   <section class="gov" aria-labelledby="g-bunnell">
     <h2 id="g-bunnell">City of Bunnell</h2>
-    <div class="total">$43,209,475</div>
-    <div class="total-label">Adopted total budget</div>
+    <div data-money-chart="bunnell"></div>
+    <details class="record-text">
+    <summary>The record &mdash; where the money goes, line by line, and how this budget was adopted</summary>
+    <div class="itemize">
+      <h3>Where the General Fund goes, line by line</h3>
+      <div class="iz" id="bunnell-public-safety"><h4>Public safety &mdash; $2,918,072</h4><ul><li>Police &mdash; $2,918,072</li></ul><p>Police only &mdash; there is no fire line in Bunnell&rsquo;s General Fund.</p></div>
+      <div class="iz" id="bunnell-roads"><h4>Roads &amp; transportation &mdash; $1,156,823</h4><ul><li>Public Works &mdash; $1,022,838</li><li>Fleet Maintenance &mdash; $133,985</li></ul><p>Public Works includes non-road public-works costs; the adopted book does not split it.</p></div>
+      <div class="iz" id="bunnell-water"><h4>Water &amp; utilities &mdash; $47,100</h4><ul><li>Stormwater Management &mdash; $47,100</li></ul><p>Stormwater only &mdash; water, sewer and trash are fee-funded in separate enterprise funds.</p></div>
+      <div class="iz" id="bunnell-parks"><h4>Parks &amp; recreation &mdash; $482,992</h4><ul><li>Parks &amp; Recreation &mdash; $482,992</li></ul></div>
+      <div class="iz" id="bunnell-running"><h4>Running the government &mdash; $2,464,250</h4><ul><li>Legislative &mdash; $227,973</li><li>Executive &mdash; $682,785</li><li>Financial &amp; Administrative &mdash; $616,182</li><li>Legal &mdash; $125,590</li><li>IT &mdash; $165,919</li><li>Municipal Complex &mdash; $160,152</li><li>Community Development &mdash; $485,649</li></ul></div>
+      <div class="iz" id="bunnell-debt"><h4>Debt &mdash; $1,016,250</h4><ul><li>Debt Service, as printed &mdash; $1,016,250</li></ul></div>
+      <div class="iz" id="bunnell-everything-else"><h4>Everything else &mdash; including reserves &amp; transfers &mdash; $1,385,540</h4><ul><li>Reserves &mdash; $1,325,000</li><li>Health Services &mdash; $36,240</li><li>Special Events &mdash; $24,300</li></ul></div>
+    </div>
     <ul class="facts">
       <li><b>Adopted</b><span>Resolution 2026-15, adopted September 28, 2026.</span></li>
+      <li><b>Adopted total budget</b><span>$43,209,475.</span></li>
       <li><b>General Fund</b><span>$9,471,027.</span></li>
       <li><b>Tax rate (millage)</b><span>7.93 mills. The rate appears in the budget&rsquo;s Exhibit A.</span></li>
       <li><b>Changed since adoption</b><span>None found for FY2026-2027, as of November 29, 2026.</span></li>
       <li><b>Actually spent</b><span class="gap">Bunnell publishes no monthly or quarterly budget report &mdash; only annual audited statements. In its response to the FY2025 audit, city management committed to monthly budget-to-actual reporting; that is a commitment, not a publication we can link yet.</span></li>
     </ul>
     <p class="src-line">Sources: <a href="https://www.bunnellcity.us/DocumentCenter/View/2399/Reso-2026-15-FY2026-2027-Operating-Budget?bidId=" target="_blank" rel="noopener">Resolution 2026-15 &mdash; FY2026-2027 Operating Budget</a> &middot; <a href="https://www.bunnellcity.us/1242/Budgets" target="_blank" rel="noopener">City of Bunnell budgets page</a></p>
+    </details>
   </section>
 
   <section class="gov" aria-labelledby="g-flaglerbeach">
     <h2 id="g-flaglerbeach">City of Flagler Beach</h2>
-    <div class="total">$44,493,404</div>
-    <div class="total-label">Adopted total budget</div>
+    <div data-money-chart="flagler-beach"></div>
+    <details class="record-text">
+    <summary>The record &mdash; where the money goes, line by line, and how this budget was adopted</summary>
+    <div class="itemize">
+      <h3>Where the General Fund goes, line by line</h3>
+      <div class="iz" id="flagler-beach-public-safety"><h4>Public safety &mdash; $5,594,723</h4><ul><li>Public Safety, as printed in the budget book (p. 23) &mdash; $5,594,723</li></ul></div>
+      <div class="iz" id="flagler-beach-roads"><h4>Roads &amp; transportation &mdash; $552,963</h4><ul><li>Transportation &mdash; $552,963</li></ul></div>
+      <div class="iz" id="flagler-beach-parks"><h4>Parks &amp; recreation &mdash; $716,652</h4><ul><li>Culture and Recreation &mdash; $716,652</li></ul></div>
+      <div class="iz" id="flagler-beach-running"><h4>Running the government &mdash; $4,233,193</h4><ul><li>General Government Services &mdash; $1,851,470</li><li>Financial and Administrative &mdash; $2,381,723</li></ul></div>
+      <div class="iz" id="flagler-beach-everything-else"><h4>Everything else &mdash; including reserves &amp; transfers &mdash; $5,100,424</h4><ul><li>Fund Balance Policy&ndash;Emergencies &mdash; $3,239,591</li><li>Transfers Out &mdash; $1,487,224</li><li>Physical Environment &mdash; $373,609</li></ul></div>
+    </div>
     <ul class="facts">
       <li><b>Adopted</b><span>Resolution 2026-69, adopted September 24, 2026.</span></li>
+      <li><b>Adopted total budget</b><span>$44,493,404.</span></li>
       <li><b>General Fund</b><span>$16,197,955.</span></li>
       <li><b>Tax rate (millage)</b><span>5.4500 mills &mdash; the same as last year. The budget book presents it as a 0.6% tax cut versus the rolled-back rate; the book does not print a numeric rolled-back rate, and we could not find one in official sources, so we do not show one.</span></li>
       <li><b>Changed since adoption</b><span>None found, as of November 29, 2026.</span></li>
       <li><b>Actually spent</b><span class="gap">No FY2026-27 report published yet &mdash; the first quarter (October&ndash;December 2026) has not ended. The first quarterly report is expected around February 2027.</span></li>
     </ul>
     <p class="src-line">Source: <a href="https://www.cityofflaglerbeach.com/DocumentCenter/View/7771/FY27-Adopted-Budget-posted-102126" target="_blank" rel="noopener">FY27 Adopted Budget book (City of Flagler Beach)</a></p>
+    </details>
   </section>
 
   <section class="glossary" aria-labelledby="g-glossary">
@@ -196,6 +270,28 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
     if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done).catch(function(){ note.textContent=url; }); }
     else{ note.textContent=url; }
   });
+})();
+</script>
+<script src="/money-chart.js" defer></script>
+<script>
+/* Tapping a chart bar jumps to that slice's itemization inside the
+   collapsed record below it — open the record first so the jump lands
+   on visible text. Same when the page is opened at a slice anchor. */
+(function(){
+  function openForHash(){
+    var id=window.location.hash.slice(1); if(!id) return;
+    var t=document.getElementById(id); if(!t) return;
+    var d=t.closest("details"); if(d) d.open=true;
+  }
+  document.addEventListener("click",function(e){
+    var a=e.target.closest?e.target.closest("a.mc-row"):null; if(!a) return;
+    var href=a.getAttribute("href")||"";
+    if(href.charAt(0)!=="#") return;
+    var t=document.getElementById(href.slice(1)); if(!t) return;
+    var d=t.closest("details"); if(d) d.open=true;
+  });
+  window.addEventListener("hashchange",openForHash);
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",openForHash); else openForHash();
 })();
 </script>
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c68d8265fc6d4f238d67c9b7cf71df1e"}'></script>
