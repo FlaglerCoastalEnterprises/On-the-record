@@ -134,10 +134,10 @@
     "follow": "School Board workshop Dec 8"
    },
    {
-    "date": "Mon Dec 14",
+    "date": "Tue Dec 8",
     "time": "6 p.m.",
     "title": "School Board — regular meeting",
-    "follow": "School Board meeting Dec 14"
+    "follow": "School Board meeting Dec 8"
    },
    {
     "date": "Tue Aug 10, 2027",
@@ -189,6 +189,12 @@
   {
    "date": "Tue Dec 8",
    "time": "6 p.m.",
+   "board": "School Board",
+   "title": "regular meeting"
+  },
+  {
+   "date": "Tue Dec 8",
+   "time": "6 p.m.",
    "board": "County Planning and Development Board",
    "title": "regular meeting"
   },
@@ -208,12 +214,6 @@
    "date": "Mon Dec 14",
    "time": "5 p.m.",
    "board": "County Commission",
-   "title": "regular meeting"
-  },
-  {
-   "date": "Mon Dec 14",
-   "time": "6 p.m.",
-   "board": "School Board",
    "title": "regular meeting"
   },
   {
@@ -247,12 +247,6 @@
    "title": "regular meeting"
   },
   {
-   "date": "Wed Dec 16",
-   "time": "5 p.m.",
-   "board": "Contractor Review Board",
-   "title": "regular meeting"
-  },
-  {
    "date": "Thu Dec 17",
    "time": "6 p.m.",
    "board": "Town of Marineland Commission",
@@ -267,7 +261,7 @@
  ],
  "calendarNote": "Dates follow each board’s published regular schedule — confirm on the board’s agenda page before you go.",
  "schoolsWeek": {
-  "headline": "Agenda workshop Tue Dec. 8, 3 p.m.; regular meeting Mon Dec. 14, 6 p.m.",
+  "headline": "Agenda workshop Tue Dec. 8, 3 p.m.; regular meeting Tue Dec. 8, 6 p.m.",
   "votes": [
    "Nov 17 — Ramirez chair / Ruddy vice chair",
    "Nov 17 — $3M YMCA share approved unanimously (35-year lease)",
@@ -277,7 +271,7 @@
    "District grade A in 2026, first A since 2019 — first in six years (FLDOE)",
    "Every graded school earned an A or B except iFlagler, graded Incomplete"
   ],
-  "next": "Regular meeting Mon Dec 14, 6 p.m.; workshop Tue Dec 8, 3 p.m."
+  "next": "Regular meeting Tue Dec 8, 6 p.m.; workshop Tue Dec 8, 3 p.m."
  },
  "budgetWatch": {
   "text": "The adopted budgets for all four Flagler governments — county, Palm Coast, Bunnell and Flagler Beach — with every figure traced to the official record.",
