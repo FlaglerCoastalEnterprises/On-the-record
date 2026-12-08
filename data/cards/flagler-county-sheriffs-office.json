@@ -27,10 +27,11 @@
     "The Sheriff's Office received another $2.4 million in state grant money through the Florida Department of Law Enforcement. Nearly $1.5 million replaces the county's 20-year-old 911 dispatch system, and the rest pays for a Rapid DNA system, jail body and X-ray scanners, narcotics detection devices and other equipment. The agency says its state grant awards this year total more than $8.1 million, paid by the state rather than local taxpayers. (Official record: <a href=\"https://flaglersheriff.com/news\" target=\"_blank\" rel=\"noopener\">Flagler County Sheriff's Office news releases</a>; reported by Chris Wright, <a href=\"https://www.wftv.com/news/local/flagler-county-sheriffs-office-secures-24-million-state-grant-tech-upgrades/CTPRX3CC5NAV7BSPUHEWU6AYJQ/\" target=\"_blank\" rel=\"noopener\">WFTV Channel 9</a>, Nov. 16, 2026)"
    ],
    "why": "The return is the first public accounting of the federal detention money that flowed through the Sheriff’s Office — and it feeds the county’s debate over a new tax for policing.",
-   "next": "Watch whether the Sheriff's proposed dedicated property tax — and the special taxing district for countywide policing being explored with the County Commission — moves to a formal agenda item.",
+   "cardNext": "Watch whether the Sheriff’s proposed dedicated property tax — and the special taxing district for countywide policing — reaches a formal agenda.",
    "sourceName": "FlaglerLive — reporting by Pierre Tristam",
    "sourceUrl": "https://flaglerlive.com/reversion-ice/",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": ""
   },
   {
    "headline": "Sheriff’s Office returns $4 million in unspent funds to the county",
@@ -38,10 +39,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "FlaglerLive reporting",
    "sourceUrl": "",
-   "week": "2026-11-23"
+   "week": "2026-11-23",
+   "id": ""
   },
   {
    "headline": "Shots fired at Seminole Woods park; no one hurt, four teens detained",
@@ -49,10 +51,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Flagler County Sheriff’s Office",
    "sourceUrl": "",
-   "week": "2026-11-23"
+   "week": "2026-11-23",
+   "id": ""
   },
   {
    "headline": "Sheriff’s Office receives $2.4 million state grant for new technology",
@@ -60,10 +63,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Flagler County Sheriff’s Office",
    "sourceUrl": "",
-   "week": "2026-11-23"
+   "week": "2026-11-23",
+   "id": ""
   }
  ]
 }

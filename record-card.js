@@ -33,7 +33,11 @@
         sourceName:it.sourceName, sourceUrl:it.sourceUrl,
         checked:it.checked, storyDate:it.storyDate,
         status_history:it.status_history||[], dates:it.dates||{},
-        corrections:it.corrections||[], weekId:week.id
+        corrections:it.corrections||[], weekId:week.id,
+        /* Addendum 3 (Dec. 8, 2026): the registry collects the instrument
+           (shared footer + citation) and the figures (the map card's record
+           block renders them from the registry, never from the payload). */
+        instrument:it.instrument||null, figures:it.figures||[]
       };
       byKey[week.id+"|"+it.facilityId]=rec;
       byId[it.id]=rec;
@@ -75,6 +79,16 @@
     var pub="Published "+fmtDate(rec.publication_date)+".";
     if(st) pub+=" Status: "+cap(st.status)+" "+fmtDate(st.date)+".";
     lines.push(pub);
+    /* Addendum 3 (Dec. 8, 2026): the schema's citation line is
+       "title · body · date · instrument # · permanent URL" — the shipped
+       citation omitted the instrument number. Rendered only where the
+       record carries one; the permanent-URL element stays out until the
+       per-story citable-URL project lands. */
+    if(rec.instrument){
+      var ins=(rec.instrument.type||"")+(rec.instrument.number?" "+rec.instrument.number:"");
+      if(rec.instrument.action_date) ins+=", "+fmtDate(rec.instrument.action_date);
+      if(ins) lines.push("Instrument: "+ins+".");
+    }
     if(rec.sourceName||rec.sourceUrl){
       lines.push("Source: "+(rec.sourceName||"")+(rec.sourceUrl?" \u2014 "+rec.sourceUrl:""));
     }
@@ -88,6 +102,11 @@
     var st=latestStatus(rec);
     var html='<span class="card-meta record-meta">Record <b>'+esc(rec.id)+'</b> \u00B7 Published '+esc(fmtDate(rec.publication_date));
     if(st) html+=' \u00B7 '+esc(cap(st.status))+' '+esc(fmtDate(st.date));
+    /* Addendum 3 (Dec. 8, 2026): the instrument number joins the footer
+       line, only where the record carries one. */
+    if(rec.instrument&&(rec.instrument.type||rec.instrument.number)){
+      html+=' \u00B7 '+esc((rec.instrument.type||"")+(rec.instrument.number?" "+rec.instrument.number:""));
+    }
     html+='</span> <button type="button" class="record-copy" data-record-copy="'+esc(rec.id)+'">Copy citation</button>';
     html+=' <a href="#corrections" class="record-corr">Corrections to this record</a>';
     return html;

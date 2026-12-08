@@ -25,10 +25,11 @@
     "Source: City of Palm Coast community center page (palmcoast.gov)."
    ],
    "why": "",
-   "next": "Open Mon–Fri 8 a.m.–6 p.m.",
+   "cardNext": "",
    "sourceName": "",
    "sourceUrl": "",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": ""
   }
  ]
 }

@@ -32,6 +32,104 @@
     return DAYS[dt.getUTCDay()] + " " + MONTHS[mo - 1] + " " + d + ", " + y;
   }
 
+  /* B-1 record block (Product Addendum 3, Dec. 8, 2026 — supersedes
+     Addendum 2): the projection carries the story's permanent id and
+     ONLY the id as the B-1 join. The footer data comes from the registry
+     (record-card.js's OTRRecords.byId, built from the week JSONs) at
+     render time — byId(id) is exact per story, where a (week, facility)
+     lookup would attach one record to several stories sharing a week.
+     A story without an id is grandfathered: no block, no inference.
+     `draft` is never projected and never renders; its presence must not
+     suppress a story. The Copy button uses data-map-record-copy (not
+     data-record-copy) so it does not collide with record-card.js's own
+     delegated handler. */
+  function cap(s) { return String(s || "").charAt(0).toUpperCase() + String(s || "").slice(1); }
+  function latestStatus(s) {
+    var h = s.status_history || [];
+    if (!h.length) return null;
+    var last = h[h.length - 1];
+    return { status: last.status, date: last.date };
+  }
+  function instrumentText(ins) {
+    if (!ins) return "";
+    var t = (ins.type || "") + (ins.number ? " " + ins.number : "");
+    if (ins.action_date) t += ", " + fmtDate(ins.action_date);
+    return t;
+  }
+  function citationText(s) {
+    var lines = [];
+    lines.push("\u201C" + (s.headline || "") + "\u201D");
+    lines.push("On The Record");
+    lines.push("Record " + s.id + ".");
+    var pub = "Published " + fmtDate(s.publication_date) + ".";
+    var st = latestStatus(s);
+    if (st) pub += " Status: " + cap(st.status) + " " + fmtDate(st.date) + ".";
+    lines.push(pub);
+    var ins = instrumentText(s.instrument);
+    if (ins) lines.push("Instrument: " + ins + ".");
+    if (s.sourceName || s.sourceUrl) lines.push("Source: " + (s.sourceName || "") + (s.sourceUrl ? " \u2014 " + s.sourceUrl : ""));
+    return lines.join("\n");
+  }
+  var citeById = {};
+  /* The block renders in two beats: the id-only line is written with the
+     story (the id is projected and always true); the rest fills in once
+     the registry is ready. If the registry never arrives (record-card.js
+     absent or its fetch failed), the story still shows its id and nothing
+     is invented. */
+  function recordBlock(s) {
+    if (!s.id) return "";
+    return '<div class="mc-record" data-record-id="' + esc(s.id) + '"><p class="mc-recordline">Record <b>' + esc(s.id) + "</b></p></div>";
+  }
+  function recordBlockInner(rec) {
+    var st = latestStatus(rec);
+    var html = '<p class="mc-recordline">Record <b>' + esc(rec.id) + '</b>'
+      + (rec.type ? " \u00B7 " + esc(rec.type) : "")
+      + (rec.publication_date ? " \u00B7 Published " + esc(fmtDate(rec.publication_date)) : "")
+      + (st ? " \u00B7 " + esc(cap(st.status)) + " " + esc(fmtDate(st.date)) : "") + "</p>";
+    var ins = instrumentText(rec.instrument);
+    if (ins) html += '<p class="mc-instrument">Instrument: ' + esc(ins) + "</p>";
+    var figs = (rec.figures || []).map(function (f) {
+      var t = (f && f.text) || "";
+      if (f && f.computed) t += " (computed)";
+      return t;
+    }).filter(function (t) { return t; });
+    if (figs.length) html += '<p class="mc-figures">Figures: ' + esc(figs.join("; ")) + "</p>";
+    var cite = citationText(rec);
+    citeById[rec.id] = cite;
+    html += '<p class="mc-cite">' + esc(cite.split("\n").join(" ")) + "</p>";
+    html += ' <button type="button" class="record-copy" data-map-record-copy="' + esc(rec.id) + '">Copy citation</button>';
+    html += ' <a href="#corrections" class="record-corr">Corrections to this record</a>';
+    return html;
+  }
+  function fillRecordFooters() {
+    var R = window.OTRRecords;
+    if (!R || !R.ready || typeof R.byId !== "function") return;
+    R.ready.then(function () {
+      if (!body) return;
+      body.querySelectorAll("[data-record-id]").forEach(function (slot) {
+        var rec = null;
+        try { rec = R.byId(slot.getAttribute("data-record-id")); } catch (e) { rec = null; }
+        if (!rec) return; /* unknown id: the id-only line stands, nothing invented */
+        slot.innerHTML = recordBlockInner(rec);
+      });
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target && e.target.closest ? e.target.closest("[data-map-record-copy]") : null;
+    if (!b) return;
+    var text = citeById[b.getAttribute("data-map-record-copy")] || "";
+    if (!text) return;
+    var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy citation"; }, 2000); };
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, function () {}); }
+    else {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (err) {}
+      document.body.removeChild(ta);
+    }
+  });
+
   function fallbackPins() {
     var out = [];
     try {
@@ -193,13 +291,20 @@
       if (docs) html += section("Documents", '<ul class="mc-list">' + docs + "</ul>", false);
       var stories = (card.stories || []).map(function (s) {
         var bullets = (s.bullets || []).map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("");
-        return '<article class="mc-story"><h4>' + esc(s.headline) + '</h4><p class="mc-date">' + esc(fmtDate(s.storyDate)) + "</p>" + (bullets ? '<ul class="mc-list">' + bullets + "</ul>" : "") + (s.sourceName ? '<p class="mc-src">Source: ' + (s.sourceUrl ? '<a href="' + esc(s.sourceUrl) + '" target="_blank" rel="noopener">' + esc(s.sourceName) + "</a>" : esc(s.sourceName)) + "</p>" : "") + "</article>";
+        var html = '<article class="mc-story"><h4>' + esc(s.headline) + '</h4><p class="mc-date">' + esc(fmtDate(s.storyDate)) + "</p>"
+          + (bullets ? '<ul class="mc-list">' + bullets + "</ul>" : "")
+          + (s.sourceName ? '<p class="mc-src">Source: ' + (s.sourceUrl ? '<a href="' + esc(s.sourceUrl) + '" target="_blank" rel="noopener">' + esc(s.sourceName) + "</a>" : esc(s.sourceName)) + "</p>" : "")
+          + (s.cardNext ? '<p class="mc-next">Next: ' + esc(s.cardNext) + "</p>" : "")
+          + recordBlock(s)
+          + "</article>";
+        return html;
       }).join("");
       html += section("Stories from the record", stories || "<p>No stories on the record for this place yet.</p>", false);
       if (card.meetsHtml) html += section("About this place", '<div class="mc-meets">' + card.meetsHtml + "</div>", false);
     }
     body.innerHTML = html;
     wireSections();
+    fillRecordFooters();
     if (card.kind !== "project" && GOV_CHARTS[pin.slug]) fillChartSlot(pin.slug);
   }
 

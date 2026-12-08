@@ -28,10 +28,11 @@
     "FDOT holds a week-long public hearing Mon Dec. 14 through Fri Dec. 18 on its tentative five-year work program for fiscal years 2027/28 through 2031/32, covering nine counties including Flagler. The virtual hearing is open 24 hours a day at fdot.gov/WPPH/District5, and an in-person open house runs Wed Dec. 16, 3–5:30 p.m., at the FDOT District Five office, 719 S. Woodland Blvd., DeLand. Comments must be submitted by Jan. 4, 2027 to enter the hearing record. (Official record: <a href=\"https://www.fdot.gov/topics/fdot-work-program/district-5-wp-public-hearings\" target=\"_blank\" rel=\"noopener\">FDOT District Five work program public hearings</a>; comment deadline in the FDOT hearing notice, <a href=\"https://www.r2ctpo.org/2026/11/17/public-hearing-tentative-five-year-work-program/\" target=\"_blank\" rel=\"noopener\">River to Sea TPO</a>)"
    ],
    "why": "S.R. 40 is Palm Coast’s link to St. Augustine — a week of lane closures and a closed entrance at Rodeo Road affects daily commutes.",
-   "next": "Expected completion fall 2027 — northbound traffic stays on the southbound bridge until the new northbound bridge is built.",
+   "cardNext": "Closures run through Fri Dec. 11; the Rodeo Road entrance reopens Dec. 10. The U.S. 1 bridge work continues to fall 2027.",
    "sourceName": "FDOT District 5 — lane closures",
    "sourceUrl": "https://www.cflroads.com/laneclosures/County/Flagler",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": "OTR-flagler-fdot-district-5-2026-12-07-sr-40-lane-closures"
   },
   {
    "headline": "U.S. 1 bridges over Pellicer Creek being replaced; northbound traffic on the southbound bridge until fall 2027",
@@ -39,10 +40,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-23"
+   "week": "2026-11-23",
+   "id": ""
   },
   {
    "headline": "FDOT work program hearing Dec. 14–18",
@@ -50,10 +52,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-30"
+   "week": "2026-11-30",
+   "id": ""
   }
  ]
 }

@@ -19,7 +19,6 @@
    "badge": "NEWS THIS WEEK",
    "storyDate": "Updated Dec. 1, 2026",
    "bullets": [
-    "Dec. 1: the East Flagler Mosquito Control District said mosquito numbers after the November rains are high enough to count as an emergency, and the county asked the state for help, including countywide aerial spraying. The district's own helicopter and trucks reach only about 23 percent of the county, per FlaglerLive. FlaglerLive also reports the request went in Nov. 23, would cost about $700,000 paid or reimbursed by the state, and that planes are scheduled for Dec. 13–14, weather permitting — those dates and the cost are reported by FlaglerLive only and are not confirmed in the district release. (Official record: <a href=\"https://flaglerlive.com/wp-content/uploads/Mosquito_Control_PSA.docx.pdf\" target=\"_blank\" rel=\"noopener\">East Flagler Mosquito Control District release, Dec. 1, 2026</a>; treatment notices at <a href=\"https://flaglermosquito.gov/operations/treatments/\" target=\"_blank\" rel=\"noopener\">flaglermosquito.gov</a>. Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/mosquito-wait/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Dec. 7, 2026.)",
     "Flood recovery continues: the county is still taking damage reports through its online Public Damage Assessment Tool or by calling 386-313-4200, the countywide no-wake order remains in effect until rescinded, and FEMA’s Nov. 27 declaration covers government costs — residents still cannot apply for individual aid. (Official record: Flagler County Emergency Management; FEMA)",
     "State bridge loans are now open to Flagler businesses hurt by the November flooding: FloridaCommerce activated $10 million in short-term, zero-interest Small Business Emergency Bridge Loans on Nov. 23 for 21 counties, including Flagler. Businesses with fewer than 100 employees can borrow up to $100,000 — up to $150,000 for agriculture and aquaculture — for one year, and the loans must be repaid. Applications run through Jan. 1, 2027, or until the money runs out. On Dec. 1 the county asked affected businesses to also complete the state's Business Damage Assessment Survey, which documents losses for state and federal relief programs. (Official record: <a href=\"https://www.floridadisaster.org/news-media/news/icymi-floridacommerce-activates-the-florida-small-business-emergency-bridge-loan-program-making-$10-million-available-for-businesses-impacted-by-the-2026-fall-flooding/\" target=\"_blank\" rel=\"noopener\">FloridaCommerce, Nov. 23, 2026</a>; <a href=\"https://www.flaglercounty.gov/News-articles/2026-12-01_2-Florida-Disaster.-biz-and-EBL\" target=\"_blank\" rel=\"noopener\">Flagler County, Dec. 1, 2026</a>; apply at <a href=\"https://floridajobs.org/disaster-recovery/small-business-emergency-bridge-loan\" target=\"_blank\" rel=\"noopener\">FloridaJobs.org</a>, help line 833-832-4494; reported by Angel Green, <a href=\"https://www.wftv.com/news/local/volusia-county/florida-small-businesses-can-access-10-million-emergency-bridge-loans/HWGP3LFQUFAXTJCUUCVZLZMVGM/\" target=\"_blank\" rel=\"noopener\">WFTV Channel 9</a>, Nov. 25, 2026 — the WFTV story covers Volusia; Flagler's eligibility is in the state release)",
     "Home of Flagler County Emergency Management — the EOC is Building 3, behind the Government Services Building at 1769 E. Moody Blvd (Flagler County Emergency Management).",
@@ -34,10 +33,11 @@
     "The Nov. 20 flooding also overwhelmed wastewater systems: Palm Coast’s treatment plant reported a sanitary sewer overflow of 575,000 gallons of treated effluent/reclaimed water, discovered at 7 a.m. Nov. 20; none was recovered. The overflow ended Nov. 21. (Official record: <a href=\"https://dirtywaterwatch.org/event/fl-dep-pnp~3A202611974-20261121T165249/\" target=\"_blank\" rel=\"noopener\">Florida Department of Environmental Protection, Public Notice of Pollution, record 202611974</a>, reported Nov. 21, 2026)"
    ],
    "why": "Flagler homes and businesses are still recovering from the November floods. What aid exists — and what doesn’t — decides who can afford to rebuild.",
-   "next": "Residents with flood damage should report it through the county’s Public Damage Assessment Tool or by calling 386-313-4200 — a report is for information only, not a request for aid. The countywide no-wake order remains in effect until rescinded. The quarterly Local Mitigation Strategy meeting Mon Dec. 15 at 10:30 a.m. tracks flood-recovery grant projects. Flood-hit businesses can apply for a state zero-interest bridge loan through Jan. 1, 2027 — see the bridge-loan item above.",
+   "cardNext": "Report flood damage through the county’s online damage assessment tool or at 386-313-4200. The no-wake order stays in effect until rescinded; flood-recovery grants are tracked at the Dec. 15 mitigation meeting.",
    "sourceName": "FEMA — Major Disaster Declaration, Nov. 27, 2026",
    "sourceUrl": "https://www.fema.gov/press-release/20261127/president-donald-j-trump-approves-major-disaster-declaration-florida",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": "OTR-flagler-emergency-management-2026-12-07-flood-recovery-business-survey"
   },
   {
    "headline": "FEMA adds Flagler to federal disaster declaration for government aid",
@@ -45,10 +45,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "FEMA / WESH 2 reporting",
    "sourceUrl": "",
-   "week": "2026-11-23"
+   "week": "2026-11-23",
+   "id": ""
   },
   {
    "headline": "Flagler joins state flooding emergency; county asks residents to report damage",
@@ -56,10 +57,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-23"
+   "week": "2026-11-23",
+   "id": ""
   },
   {
    "headline": "County asks flood-hit businesses to report damage; bridge loans open",
@@ -67,10 +69,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-30"
+   "week": "2026-11-30",
+   "id": ""
   },
   {
    "headline": "Palm Coast treatment plant reports 575,000-gallon sewer overflow",
@@ -78,10 +81,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-30"
+   "week": "2026-11-30",
+   "id": ""
   }
  ]
 }

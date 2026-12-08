@@ -25,10 +25,11 @@
     "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
    ],
    "why": "",
-   "next": "Open on school days — see the school site for hours and calendar.",
+   "cardNext": "",
    "sourceName": "",
    "sourceUrl": "",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": ""
   }
  ]
 }

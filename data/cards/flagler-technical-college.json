@@ -24,10 +24,11 @@
     "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
    ],
    "why": "",
-   "next": "See flaglertech.edu for programs and enrollment.",
+   "cardNext": "",
    "sourceName": "",
    "sourceUrl": "",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": ""
   }
  ]
 }

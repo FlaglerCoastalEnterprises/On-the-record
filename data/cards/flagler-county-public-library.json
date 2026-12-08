@@ -23,10 +23,11 @@
     "A real On The Record needs quiet pins too — otherwise “no pin” would look like “doesn't exist.” Every public building gets a page; most weeks, most pages are quiet."
    ],
    "why": "",
-   "next": "No upcoming item this week.",
+   "cardNext": "",
    "sourceName": "",
    "sourceUrl": "",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": ""
   }
  ]
 }

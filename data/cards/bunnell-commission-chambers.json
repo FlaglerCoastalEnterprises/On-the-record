@@ -64,7 +64,7 @@
  ],
  "stories": [
   {
-   "headline": "Landfill developers seek mediation after Bunnell's denial of the 610-acre Project Butterfly site.",
+   "headline": "Bunnell adopts wastewater plan and three land-use ordinances at Nov. 23 meeting.",
    "badge": "NEWS THIS WEEK",
    "storyDate": "",
    "bullets": [
@@ -74,14 +74,14 @@
     "Why Res. 2026-16 matters: approving the wastewater facility plan and sending it to the Florida Department of Environmental Protection is the step required to unlock the city's awarded State Revolving Fund (SRF) SA-HMW funding — the Supplemental Appropriation for Hurricanes Helene and Milton and the Hawaii Wildfires — for wastewater treatment plant improvements.",
     "City news: storm debris collection began Mon Nov. 23 (separate piles for yard waste, construction debris, and appliances). A portion of E. Woodlawn St. between W. SR 100 and N. Anderson St. is closed until further notice — impassable from storm flooding/damage. City offices are closed Thu–Fri Nov. 26–27 for Thanksgiving; no trash service Thu Nov. 26. City Manager applications are open through Dec. 31, 2026. (Official record: City of Bunnell news page, bunnellcity.us)",
     "Recent context: Oct. 28, in a special hearing, the Commission denied the contested Project Butterfly 610-acre landfill west of Bunnell after 18 appeals. This building is the city's new Administration & Police complex — city offices and the Bunnell Police Department are based here too.",
-    "Dec. 2: the landowners and the would-be operator filed a request under Florida's land-use dispute resolution law (FLUEDRA) challenging the commission's Oct. 28 denial of a special exception for a Class I landfill at 261 County Road 45. A special magistrate would hold mediation at an open meeting and make a recommendation, which the commission can accept or reject. The city attorney says a magistrate must be chosen within 10 days and mediation scheduled within 45 days unless the parties agree otherwise. At its Dec. 7 meeting, the County Commission's attorney gained consensus to seek to intervene in the case, citing intergovernmental coordination. (Official record: FLUEDRA request filed with the City of Bunnell, <a href=\"https://flaglerlive.com/wp-content/uploads/Request-for-FLUEDRA-Proceedings_City-of-Bunnell-FL-entire-package24643258.1.pdf\" target=\"_blank\" rel=\"noopener\">copy posted by FlaglerLive</a>. Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/landfill-mediation/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Dec. 7, 2026; county intervention reported by Kim Hunt, <a href=\"https://flaglercountybuzz.com/flagler-commission-rejects-fire-tax-plan-and-wrestles-with-amendment-3-cuts/\" target=\"_blank\" rel=\"noopener\">Flagler County Buzz</a>, Dec. 7, 2026.)",
     "Nov. 20: the Bunnell wastewater treatment plant reported a sanitary sewer overflow of untreated wastewater during the flooding; the notice says it ended the same day and gives no volume. (Official record: <a href=\"https://dirtywaterwatch.org/event/fl-dep-pnp~3A202611837-20261124T142801/\" target=\"_blank\" rel=\"noopener\">Florida Department of Environmental Protection, Public Notice of Pollution, record 202611837</a>, reported Nov. 24, 2026)"
    ],
    "why": "",
-   "next": "Next regular meeting Mon Dec. 14, 2026, 7:00 p.m. The Nov. 23 minutes are expected to be approved at that meeting.",
+   "cardNext": "",
    "sourceName": "",
    "sourceUrl": "",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": ""
   },
   {
    "headline": "Bunnell meets Nov. 23; wastewater vote outcome still unconfirmed",
@@ -89,10 +89,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "FlaglerLive reporting",
    "sourceUrl": "",
-   "week": "2026-11-23"
+   "week": "2026-11-23",
+   "id": ""
   },
   {
    "headline": "Bunnell adopts wastewater plan and three land-use ordinances",
@@ -100,10 +101,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-30"
+   "week": "2026-11-30",
+   "id": ""
   }
  ]
 }

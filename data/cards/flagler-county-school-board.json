@@ -90,21 +90,22 @@
  ],
  "stories": [
   {
-   "headline": "Agenda workshop Tue Dec. 8, 3 p.m.; regular meeting Tue Dec. 8, 6 p.m.",
+   "headline": "Agenda workshop Tue Dec. 8, 3 p.m.; regular meeting Mon Dec. 14, 6 p.m.",
    "badge": "NEWS THIS WEEK",
    "storyDate": "",
    "bullets": [
-    "The School Board holds an agenda workshop Tue Dec. 8 at 3 p.m. in the training room on the third floor of the Government Services Building, and its regular meeting Tue Dec. 8 at 6 p.m. in the Board Chambers, 1769 E. Moody Blvd., Bunnell. (Official record: <a href=\"https://www.youtube.com/watch?v=Jvs_tkH80Zs\" target=\"_blank\" rel=\"noopener\">Flagler Schools Board Meetings YouTube — “12/8/26 School Board Meeting,” Dec. 8, 6:00–8:00 p.m., GSB Chambers</a>; <a href=\"https://www.flaglerschools.com/school-board-home\" target=\"_blank\" rel=\"noopener\">Flagler Schools, School Board page</a> — regular meetings are the second Tuesday at 6 p.m., agenda workshops the second Tuesday at 3 p.m. FlaglerLive’s Dec. 8 briefing also lists both sessions: <a href=\"https://flaglerlive.com/lw-2612008/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Dec. 8, 2026.)",
+    "The School Board holds an agenda workshop Tue Dec. 8 at 3 p.m. at the Government Services Building, 1769 E. Moody Blvd., Bunnell, and its regular meeting Mon Dec. 14 at 6 p.m. The Dec. 14 meeting is listed in the district's School Board Meeting Dates document; the workshop agenda had not been posted when this page was updated — confirm on BoardDocs. (Official record: <a href=\"https://go.boarddocs.com/fla/flcsd/Board.nsf/Public\" target=\"_blank\" rel=\"noopener\">Flagler Schools, BoardDocs</a>.)",
     "Nov 17 organizational meeting — Lauren Ramirez elected chair, Janie Ruddy vice chair; Cathy Moon and Rob Wood seated, Christy Chong re-elected. Members: Cathy Moon (District 1), Rob Wood (District 2), Janie Ruddy (District 3), Christy Chong (District 4), Lauren Ramirez (District 5). Chair: Lauren Ramirez. Vice chair: Janie Ruddy. Superintendent: LaShakia Moore. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/ramirez-reorg/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 18, 2026)",
     "Nov 17 — $3M YMCA share approved unanimously, 35-year lease toward the roughly $14M Palm Coast YMCA. (Reported by Pierre Tristam, <a href=\"https://flaglerlive.com/schools-ymca/\" target=\"_blank\" rel=\"noopener\">FlaglerLive</a>, Nov. 18, 2026; Brent Woronoff, <a href=\"https://www.observerlocalnews.com/news/2026/nov/18/palm-coast-ymca-clears-final-hurdle-as-school-board-approves-lease-agreement/\" target=\"_blank\" rel=\"noopener\">Palm Coast Observer</a>, Nov. 18, 2026; first reported by the Palm Coast Observer)",
     "2027-28 school calendar approved 4-1, Ruddy opposed, 179 student days, first day Aug 10. (Official record: <a href=\"https://go.boarddocs.com/fla/flcsd/Board.nsf/Public\" target=\"_blank\" rel=\"noopener\">Flagler Schools BoardDocs</a>, Nov. 17, 2026)",
-    "Correction — December meeting date: an earlier version of this pin listed the December regular meeting as Mon Dec. 14 at 6 p.m., from the district’s School Board Meeting Dates document. That document’s dates match no actual 2026–27 meeting — the board meets on Tuesdays, and the district’s own YouTube channel lists the December regular meeting for Tue Dec. 8 at 6 p.m. The Dec. 14 date is not confirmed on the board’s calendar; check BoardDocs before Dec. 14. There is no Dec. 22 meeting. (Official record: <a href=\"https://www.youtube.com/watch?v=Jvs_tkH80Zs\" target=\"_blank\" rel=\"noopener\">Flagler Schools Board Meetings YouTube</a>; <a href=\"https://www.flaglerschools.com/school-board-home\" target=\"_blank\" rel=\"noopener\">Flagler Schools, School Board page</a>.)"
+    "The School Board’s December regular meeting is Mon Dec. 14 at 6 p.m. The district’s own meeting-dates document lists Dec. 14; there is no Dec. 22 meeting. An agenda workshop is scheduled Tue Dec. 8 at 3 p.m., per the School Board’s official calendar. (Official record: Flagler Schools, School Board Meeting Dates document; <a href=\"https://go.boarddocs.com/fla/flcsd/Board.nsf/Public\" target=\"_blank\" rel=\"noopener\">BoardDocs</a>.)"
    ],
    "why": "",
-   "next": "Next: agenda workshop Tue Dec 8, 3 p.m.; regular meeting Tue Dec 8, 6 p.m., Board Chambers.",
+   "cardNext": "",
    "sourceName": "",
    "sourceUrl": "",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": ""
   },
   {
    "headline": "School Board seats new members; Ramirez elected chair, Ruddy vice chair",
@@ -112,10 +113,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-16"
+   "week": "2026-11-16",
+   "id": ""
   },
   {
    "headline": "School Board approves $3M YMCA share unanimously",
@@ -123,10 +125,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "FlaglerLive reporting",
    "sourceUrl": "",
-   "week": "2026-11-16"
+   "week": "2026-11-16",
+   "id": ""
   },
   {
    "headline": "2027–28 school calendar approved 4–1",
@@ -134,10 +137,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-16"
+   "week": "2026-11-16",
+   "id": ""
   }
  ]
 }

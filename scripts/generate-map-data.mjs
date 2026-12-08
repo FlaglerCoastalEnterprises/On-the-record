@@ -16,6 +16,27 @@ const projects = read('data/projects.json');
 const weekIndex = read('data/weeks/index.json');
 
 // Stories: every week file's items, linked by facilityId.
+//
+// Card schema (stories[] on data/cards/<slug>.json) — the projection IS
+// the schema; a card renders exactly what is projected here, nothing more.
+// Enrichment fields (why, sourceName, sourceUrl, storyDate, checked,
+// cardNext) per the data-layer ruling (Product, Dec. 7, 2026): consumers
+// read the week JSONs, and the generator is the only hop.
+// B-1 join (Product Addendum 3, Dec. 8, 2026 — supersedes Addendum 2):
+// the projection carries the story's permanent `id` — and ONLY the id as
+// the B-1 join. type, publication_date, dates, figures, status_history,
+// change_log stay OFF the payload; the footer data comes from the registry
+// (record-card.js's OTRRecords.byId, built from the week JSONs) at render
+// time. Why id-only: five stories can share one week for the same facility
+// (GSB, week Nov. 30), so a (week, facility) lookup would attach one record
+// to five different stories (the registry keeps last-wins per key);
+// byId(id) is exact per story. The card stays a one-way projection from
+// the same canonical store through this generator — not a second store.
+// Grandfather rule: a story without an id renders no record block.
+// `draft` is never projected and never renders.
+// cardNext (not `next`): `next` on Dec. 7 items is the long meeting-detail
+// narrative; cardNext is the card line. The `next` field was projected by
+// mistake and is dropped here.
 const storiesByFacility = new Map();
 for (const w of weekIndex) {
   const wk = read('data/weeks/' + w.file.split('/').pop());
@@ -24,8 +45,9 @@ for (const w of weekIndex) {
     const list = storiesByFacility.get(it.facilityId) || [];
     list.push({
       headline: it.headline || '', badge: it.badge || '', storyDate: it.storyDate || '',
-      bullets: it.bullets || [], why: it.why || '', next: it.next || '',
+      bullets: it.bullets || [], why: it.why || '', cardNext: it.cardNext || '',
       sourceName: it.sourceName || '', sourceUrl: it.sourceUrl || '', week: w.id,
+      id: it.id || '',
     });
     storiesByFacility.set(it.facilityId, list);
   }

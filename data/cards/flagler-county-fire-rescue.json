@@ -15,22 +15,22 @@
  "documents": [],
  "stories": [
   {
-   "headline": "County Commission rejects fire-services assessment 5–0 — no new fire tax for unincorporated Flagler for now.",
-   "badge": "NEWS THIS WEEK",
+   "headline": "Dec 7 hearing: the County Commission considers using the tax bill to collect fire-rescue assessments — and the department passed its state EMS inspection in full.",
+   "badge": "HEARING DEC 7",
    "storyDate": "",
    "bullets": [
-    "Mon Dec. 7: the County Commission voted 5–0 against a resolution of intent for a fire-services special assessment (MSBU) for unincorporated Flagler. The assessment would have covered about 12,000 properties starting with the 2028 assessment year, at an estimated $600 to $1,000 a year per property. (Official record: Dec. 7 regular meeting agenda and packet, <a href=\"https://flaglercofl.portal.civicclerk.com/\" target=\"_blank\" rel=\"noopener\">Flagler County CivicClerk portal</a>; meeting video, <a href=\"https://cpmedia.azureedge.net/flaglercofl/1a2c84c104.mp4\" target=\"_blank\" rel=\"noopener\">county recording</a>. Reported by Kim Hunt, <a href=\"https://flaglercountybuzz.com/flagler-commission-rejects-fire-tax-plan-and-wrestles-with-amendment-3-cuts/\" target=\"_blank\" rel=\"noopener\">Flagler County Buzz</a>, Dec. 7, 2026. Tally as reported; minutes have not posted yet.)",
-    "Mon Dec 7, 2026, 9:30 a.m., Board Chambers, 1769 E Moody Blvd, Bldg 2, Bunnell: at a public hearing, the County Commission considered a resolution to use a uniform collection method (the tax bill) for fire-rescue assessments in unincorporated Flagler County, Beverly Beach, Bunnell and Marineland. Assessments would begin Oct 1, 2027 and continue annually unless the county ends them. (Official record: public-hearing notice, Nov. 12, 2026)",
+    "Mon Dec 7, 2026, 9:30 a.m., Board Chambers, 1769 E Moody Blvd, Bldg 2, Bunnell: the County Commission considers a resolution to use a uniform collection method (the tax bill) for fire-rescue assessments in unincorporated Flagler County, Beverly Beach, Bunnell and Marineland. Assessments would begin Oct 1, 2027 and continue annually unless the county ends them. (Official record: public-hearing notice, Nov. 12, 2026)",
     "Flagler County Fire Rescue runs 13 stations across 571 square miles, staffed around the clock by paramedics and EMTs. (Official record: <a href=\"https://www.flaglercounty.gov/County-Services/Public-Safety/Flagler-County-Fire-Rescue\" target=\"_blank\" rel=\"noopener\">flaglercounty.gov — Fire Rescue</a>)",
     "It passed its 2026 Florida Department of Health EMS inspection on Oct 27, 2026, all areas in full compliance.",
     "Flagler County Fire Rescue Captain Jon Moscowitz graduated from the Emergency Services Leadership Institute, a two-year program run by the Florida Fire Chiefs' Association for mid-level to chief officers, covering human resources, leadership, government relations, finance, emergency management and community risk reduction. Graduates can use the coursework toward Fire Officer 3 and 4 certification from the State Fire Marshal. (Official record: <a href=\"https://www.flaglercounty.gov/News-articles/2026-12-01-Moscowitz\" target=\"_blank\" rel=\"noopener\">Flagler County, Dec. 1, 2026</a>)",
     "Free CPR classes: Flagler County Fire Rescue now teaches CPR twice a month, on the first and third Saturdays. The next classes are Sat Dec. 5 and Sat Dec. 19. Register through the county's CPR training page or email CPRtraining@FlaglerCounty.gov. (Official record: <a href=\"https://www.flaglercounty.gov/News-articles/2026-10-13-CPR-classes-x-2-per-month\" target=\"_blank\" rel=\"noopener\">Flagler County</a>, Oct. 13, 2026)"
    ],
    "why": "",
-   "next": "Dec. 7 outcome: the County Commission voted 5–0 against the fire-services assessment resolution, so unincorporated property owners face no new fire assessment for now. The county still has to cover fire-rescue costs as Amendment 3 shrinks its tax base; the Amendment 3 citizens committee comes up Dec. 14.",
+   "cardNext": "",
    "sourceName": "",
    "sourceUrl": "",
-   "week": "2026-12-07"
+   "week": "2026-12-07",
+   "id": ""
   },
   {
    "headline": "Dec. 7 hearing set on collecting fire-rescue assessments on the tax bill",
@@ -38,10 +38,11 @@
    "storyDate": "",
    "bullets": [],
    "why": "",
-   "next": "",
+   "cardNext": "",
    "sourceName": "Official record",
    "sourceUrl": "",
-   "week": "2026-11-23"
+   "week": "2026-11-23",
+   "id": ""
   }
  ]
 }
