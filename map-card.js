@@ -290,7 +290,10 @@
       }).join("");
       if (docs) html += section("Documents", '<ul class="mc-list">' + docs + "</ul>", false);
       var stories = (card.stories || []).map(function (s) {
-        var bullets = (s.bullets || []).map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("");
+        /* Bullets are authored HTML (source links included) and the week
+           view renders them as HTML; the card must match, not escape them
+           into visible <a href> text. Same authored store, same rendering. */
+        var bullets = (s.bullets || []).map(function (b) { return "<li>" + b + "</li>"; }).join("");
         var html = '<article class="mc-story"><h4>' + esc(s.headline) + '</h4><p class="mc-date">' + esc(fmtDate(s.storyDate)) + "</p>"
           + (bullets ? '<ul class="mc-list">' + bullets + "</ul>" : "")
           + (s.sourceName ? '<p class="mc-src">Source: ' + (s.sourceUrl ? '<a href="' + esc(s.sourceUrl) + '" target="_blank" rel="noopener">' + esc(s.sourceName) + "</a>" : esc(s.sourceName)) + "</p>" : "")
