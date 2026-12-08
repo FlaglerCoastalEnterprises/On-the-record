@@ -97,6 +97,38 @@
         { label: "Human services", text: "no General Fund amount in the adopted book." }
       ],
       caption: "The pier rebuild — $7.2M — is paid from its own fund, not this General Fund."
+    },
+    "beverly-beach": {
+      name: "Town of Beverly Beach",
+      gf: 1486447, total: 1609840,
+      basisNote: "Town of Beverly Beach published FY2027 budget summary; the town does not publish its adoption instrument",
+      labelOverride: { "running": "Government & debt", "water": "Water & utilities (sanitation only)" },
+      slices: {
+        "public-safety": { absence: "no police or fire line is printed in the town's budget." },
+        "roads": 75525,
+        "water": 118694,
+        "parks": { absence: "no parks line is printed in the town's budget." },
+        "running": 169418,
+        "debt": { absence: "no debt-service line is printed — combined in the Government & debt bar above." },
+        "everything-else": 1122810
+      },
+      caption: "Reserves are most of this chart: the town carries a $1,122,810 fund balance — three times its $363,637 operating budget — 75.5% of everything appropriated. The operating budget underneath runs mostly on sanitation, government, and roads."
+    },
+    "marineland": {
+      name: "Town of Marineland",
+      gf: 224520, total: 224520,
+      resolution: "2026-05", adopted: "Sept. 28, 2026",
+      labelOverride: { "running": "Government & debt" },
+      slices: {
+        "public-safety": { absence: "no police or fire line is printed in the adopted budget." },
+        "roads": { absence: "no roads line is printed in the adopted budget." },
+        "water": { absence: "no water or utilities line is printed in the adopted budget." },
+        "parks": { absence: "no parks line is printed in the adopted budget." },
+        "running": 138093,
+        "debt": { absence: "debt service prints $0 in the adopted budget — combined in the Government & debt bar above." },
+        "everything-else": 86427
+      },
+      caption: "Everything else is two printed lines: a $74,776 transfer to the Community Redevelopment Area and $11,652 of Physical environment. Marineland sits in both Flagler and St. Johns counties — this budget is town-wide, and no official document splits it by county."
     }
   };
 
@@ -145,9 +177,18 @@
     });
     h += '</div>';
     h += '<p class="mc-caption">' + esc(g.caption) + '</p>';
-    h += '<p class="mc-source">FY2026-27 adopted budget · ' + esc(g.name) + ' · Resolution ' + g.resolution
-      + ' · adopted ' + g.adopted + ' · General Fund ' + dollars(g.gf) + ' of ' + dollars(g.total)
-      + ' total · Shares computed from the adopted figures. Tap a bar to see its section.</p>';
+    if (g.basisNote) {
+      /* No verified adoption instrument (Beverly Beach): the figures
+         line carries the publication basis in words instead of a
+         resolution cite. Never invent an instrument. */
+      h += '<p class="mc-source">FY2026-27 budget · ' + esc(g.basisNote)
+        + ' · General Fund ' + dollars(g.gf) + ' of ' + dollars(g.total)
+        + ' total · Shares computed from the published figures. Tap a bar to see its section.</p>';
+    } else {
+      h += '<p class="mc-source">FY2026-27 adopted budget · ' + esc(g.name) + ' · Resolution ' + g.resolution
+        + ' · adopted ' + g.adopted + ' · General Fund ' + dollars(g.gf) + ' of ' + dollars(g.total)
+        + ' total · Shares computed from the adopted figures. Tap a bar to see its section.</p>';
+    }
     h += '<p class="mc-note">Percentages may not sum to exactly 100 (rounding) — the dollars are the record.</p>';
     h += '</div>';
     return h;
@@ -164,6 +205,71 @@
     ["bunnell", "Bunnell"],
     ["flagler-beach", "Flagler Beach"]
   ];
+
+  /* The two smaller towns (Jetmir's direction, Dec. 8, 2026): behind a
+     "More" tile so the first screen stays compact. Until a town's
+     adopted budget is verified from its official record (Order 0006
+     standard), its tile is an honest placeholder in words — never
+     zeros. The day a verified entry lands in GOVS under the town's
+     key, the same tile renders its chart with no markup change. */
+  var MORE_TOWNS = [
+    { key: "beverly-beach", name: "Town of Beverly Beach", short: "Beverly Beach", card: "beverly-beach-town-hall" },
+    { key: "marineland", name: "Town of Marineland", short: "Marineland", card: "town-of-marineland" }
+  ];
+  function townPlaceholder(t, linkBase) {
+    var mapHref = linkBase ? "#/map" : "/#/map";
+    return '<p class="mc-townname">' + esc(t.name) + '</p>'
+      + '<p class="mc-soon">Budget chart coming soon — we\'re verifying the adopted budget from the town\'s official record.</p>'
+      + '<p class="mc-tracked">What we track now: ' + esc(t.short) + '\'s meetings and records. '
+      + '<a href="' + mapHref + '" data-place="' + esc(t.card) + '">See ' + esc(t.short) + ' on the map &rarr;</a></p>';
+  }
+  /* renderMore(linkBase, showGov): the "More" tile + its expanding
+     panel. showGov (homepage switcher only) swaps a verified town's
+     chart into the main slot; on /budget a verified town's chart
+     renders inside its tile instead. */
+  function renderMore(linkBase, showGov) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "mc-govtab mc-moretab";
+    btn.setAttribute("aria-expanded", "false");
+    btn.textContent = "More";
+    var panel = document.createElement("div");
+    panel.className = "mc-morepanel";
+    panel.hidden = true;
+    MORE_TOWNS.forEach(function (t) {
+      if (GOVS[t.key] && showGov) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "mc-govtab mc-towntab";
+        b.setAttribute("data-gov", t.key);
+        b.setAttribute("aria-pressed", "false");
+        b.textContent = t.name;
+        b.addEventListener("click", function () { showGov(t.key); });
+        panel.appendChild(b);
+      } else {
+        var tile = document.createElement("div");
+        tile.className = "mc-town";
+        tile.innerHTML = GOVS[t.key] ? render(t.key, linkBase) : townPlaceholder(t, linkBase);
+        panel.appendChild(tile);
+      }
+    });
+    btn.addEventListener("click", function () {
+      var open = panel.hidden;
+      panel.hidden = !open;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    /* Same pattern as archive search's Place results: the "#/map" href
+       lands the reader on the map; where the map lives on this page,
+       open the town's record card once it is there. */
+    panel.addEventListener("click", function (e) {
+      var a = e.target && e.target.closest ? e.target.closest("a[data-place]") : null;
+      if (!a) return;
+      var slug = a.getAttribute("data-place");
+      setTimeout(function () { if (window.OTRMapCards) window.OTRMapCards.openBySlug(slug); }, 400);
+    });
+    return { btn: btn, panel: panel };
+  }
+
   function renderTabs(container) {
     var tabs = document.createElement("div");
     tabs.className = "mc-govtabs";
@@ -172,7 +278,7 @@
     var slot = document.createElement("div");
     function show(key) {
       slot.innerHTML = render(key, "/budget");
-      var btns = tabs.querySelectorAll(".mc-govtab");
+      var btns = tabs.querySelectorAll(".mc-govtab[data-gov]");
       for (var i = 0; i < btns.length; i++) {
         btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-gov") === key ? "true" : "false");
       }
@@ -187,20 +293,33 @@
       b.addEventListener("click", function () { show(pair[0]); });
       tabs.appendChild(b);
     });
+    var more = renderMore("/budget", show);
+    tabs.appendChild(more.btn);
+    tabs.appendChild(more.panel);
     container.appendChild(tabs);
     container.appendChild(slot);
     show("county");
   }
 
-  window.OTRMoneyCharts = { GOVS: GOVS, render: render, renderTabs: renderTabs, SLICE_LABEL: SLICE_LABEL };
+  window.OTRMoneyCharts = { GOVS: GOVS, render: render, renderTabs: renderTabs, renderMore: renderMore, SLICE_LABEL: SLICE_LABEL };
 
-  /* /budget: auto-render every [data-money-chart] container in place.
+  /* /budget: auto-render every [data-money-chart] container in place,
+     and every [data-money-more] host with the More expander.
      Homepage: auto-build every [data-money-tabs] switcher. */
   function autoRender() {
     var nodes = document.querySelectorAll("[data-money-chart]");
     for (var i = 0; i < nodes.length; i++) {
       var key = nodes[i].getAttribute("data-money-chart");
       nodes[i].innerHTML = render(key, "");
+    }
+    var moreHosts = document.querySelectorAll("[data-money-more]");
+    for (var k = 0; k < moreHosts.length; k++) {
+      var wrap = document.createElement("div");
+      wrap.className = "mc-morewrap";
+      var m = renderMore("", null);
+      wrap.appendChild(m.btn);
+      wrap.appendChild(m.panel);
+      moreHosts[k].appendChild(wrap);
     }
     var tabHosts = document.querySelectorAll("[data-money-tabs]");
     for (var j = 0; j < tabHosts.length; j++) renderTabs(tabHosts[j]);

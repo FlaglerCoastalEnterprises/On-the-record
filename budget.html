@@ -74,6 +74,18 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 .mc{margin:4px 0 6px}
 .mc-total{font-family:"Source Serif 4",Georgia,serif;font-size:34px;color:var(--navy);margin:2px 0 0}
 .mc-total small{font-size:14px;color:#5a6a7a;font-family:Inter,sans-serif}
+/* More expander (Dec 8, 2026): Beverly Beach + Marineland behind one
+   tile — full-width under the switcher on phones, in-row on desktop. */
+.mc-moretab{flex:1 1 100%}
+@media(min-width:700px){.mc-moretab{flex:1 1 0}}
+.mc-morewrap .mc-moretab{display:block;width:100%}
+.mc-morepanel{flex:1 1 100%;display:grid;gap:10px;margin-top:2px}
+.mc-morepanel[hidden]{display:none}
+.mc-town{border:1px solid var(--rule,#E4E6EA);border-top:3px solid var(--gold,#B28D57);border-radius:8px;padding:16px;background:#fff}
+.mc-townname{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--navy);margin:0 0 6px}
+.mc-soon{margin:0 0 10px;font-size:15.5px}
+.mc-tracked{margin:0;font-size:14.5px;color:#5a6a7a}
+.mc-tracked a{color:var(--navy);font-weight:700}
 .mc-chart{margin-top:10px}
 .mc-row{display:block;text-decoration:none;color:inherit;padding:9px 0 8px;border-bottom:1px solid #e5e1d8;min-height:48px;box-sizing:border-box}
 .mc-lab{display:flex;justify-content:space-between;align-items:baseline;font-size:15px}
@@ -231,6 +243,45 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
       <li><b>Actually spent</b><span class="gap">No FY2026-27 report published yet &mdash; the first quarter (October&ndash;December 2026) has not ended. The first quarterly report is expected around February 2027.</span></li>
     </ul>
     <p class="src-line">Source: <a href="https://www.cityofflaglerbeach.com/DocumentCenter/View/7771/FY27-Adopted-Budget-posted-102126" target="_blank" rel="noopener">FY27 Adopted Budget book (City of Flagler Beach)</a></p>
+    </details>
+  </section>
+
+  <section class="gov" aria-labelledby="g-more">
+    <h2 id="g-more">More towns</h2>
+    <div data-money-more></div>
+    <details class="record-text">
+    <summary>The record &mdash; Town of Beverly Beach, line by line</summary>
+    <div class="itemize">
+      <h3>Where the General Fund goes, line by line</h3>
+      <div class="iz" id="beverly-beach-running"><h4>Government &amp; debt &mdash; $169,418</h4><ul><li>Payroll Expense &mdash; $52,893</li><li>Professional and Consulting Fees (accounting, legal, NEFRC) &mdash; $46,000</li><li>Elected Officials' Stipends &mdash; $36,600</li><li>Insurances &mdash; $17,330</li><li>Telephone/Internet/Electric &ndash; Town Hall &amp; Meeting Hall &mdash; $6,000</li><li>Office Operations &mdash; $4,400</li><li>Dues, Publications, Education &amp; Training &mdash; $2,945</li><li>Election Expense &mdash; $2,500</li><li>Auto/Mileage Reimbursement &mdash; $750</li><li>No debt-service line is printed in the town's budget.</li></ul></div>
+      <div class="iz" id="beverly-beach-roads"><h4>Roads &amp; transportation &mdash; $75,525</h4><ul><li>Infrastructure Maintenance Upgrades/Improvements &mdash; $42,261</li><li>Infrastructure Repair &amp; Maintenance (roads, walkovers, ROW) &mdash; $33,264</li><li>Mapping note: the upgrades line's own label does not say &ldquo;roads&rdquo;; it is grouped with the repair &amp; maintenance line, whose label defines the town's infrastructure as roads, walkovers and rights-of-way.</li></ul></div>
+      <div class="iz" id="beverly-beach-water"><h4>Water &amp; utilities (sanitation only) &mdash; $118,694</h4><ul><li>Waste, Sanitation, Recycling and Commissions &mdash; $118,694</li><li>Funded by the town's $118,694 non-ad valorem sanitation assessment. The town runs no water or sewer utility of its own.</li></ul></div>
+      <div class="iz" id="beverly-beach-everything-else"><h4>Everything else &mdash; including reserves &amp; transfers &mdash; $1,122,810</h4><ul><li>Fund balances/reserves carried in &mdash; $1,122,810</li></ul></div>
+    </div>
+    <ul class="facts">
+      <li><b>Published basis</b><span>The town's published FY2027 budget summary (the statutory form). The town does not publish its adoption instrument &mdash; no resolution number or adoption date appears in the public record we could reach, so we do not show one.</span></li>
+      <li><b>General Fund</b><span>$1,486,447 total appropriated &mdash; $363,637 operating plus the $1,122,810 carried balance.</span></li>
+      <li><b>Town total budget</b><span>$1,609,840, including the Special Revenue Funds.</span></li>
+      <li><b>Tax rate (millage)</b><span>1.04 mills &mdash; ad valorem $141,440, as printed on the summary.</span></li>
+      <li><b>Actually spent</b><span class="gap">No FY2026-27 report published yet &mdash; the first quarter (October&ndash;December 2026) has not ended.</span></li>
+    </ul>
+    <p class="src-line">Source: <a href="https://mybeverlybeach.org/2027-fiscal-year-budget" target="_blank" rel="noopener">2027 Fiscal Year Budget summary (Town of Beverly Beach)</a></p>
+    </details>
+    <details class="record-text">
+    <summary>The record &mdash; Town of Marineland, line by line, and how this budget was adopted</summary>
+    <div class="itemize">
+      <h3>Where the General Fund goes, line by line</h3>
+      <div class="iz" id="marineland-running"><h4>Government &amp; debt &mdash; $138,093</h4><ul><li>General government &mdash; $138,093</li><li>Debt service &mdash; $0, as printed in Resolution 2026-05.</li></ul></div>
+      <div class="iz" id="marineland-everything-else"><h4>Everything else &mdash; including reserves &amp; transfers &mdash; $86,427</h4><ul><li>Community Redevelopment Area transfer &mdash; $74,776</li><li>Physical environment &mdash; $11,652</li></ul></div>
+    </div>
+    <ul class="facts">
+      <li><b>Adopted</b><span>Resolution 2026-05, adopted September 28, 2026.</span></li>
+      <li><b>Total budget</b><span>$224,520 &mdash; Marineland runs a single General Fund, so the whole adopted budget is the General Fund.</span></li>
+      <li><b>Tax rate (millage)</b><span>10.0000 mills (Resolution 2026-04, adopted the same night; rolled-back rate 10.5255).</span></li>
+      <li><b>Changed since adoption</b><span>None found, as of December 8, 2026.</span></li>
+      <li><b>Actually spent</b><span class="gap">No FY2026-27 report published yet &mdash; the first quarter (October&ndash;December 2026) has not ended.</span></li>
+    </ul>
+    <p class="src-line">Source: <a href="https://www.townofmarineland.org/AgendaCenter/ViewFile/Agenda/_09282026-62" target="_blank" rel="noopener">Final Budget Hearing packet, September 28, 2026 (Town of Marineland AgendaCenter)</a></p>
     </details>
   </section>
 

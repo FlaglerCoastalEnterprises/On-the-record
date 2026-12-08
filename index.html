@@ -1330,6 +1330,18 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
 .mc-govtab{flex:1 1 40%;min-height:48px;padding:10px 12px;background:var(--paper);border:1px solid var(--navy);color:var(--navy);font-weight:700;font-size:15px;cursor:pointer;border-radius:8px}
 .mc-govtab[aria-pressed="true"]{background:var(--navy);color:#fff}
 @media(min-width:700px){.mc-govtab{flex:1 1 0}}
+/* More expander (Dec 8, 2026): Beverly Beach + Marineland behind one
+   tile — full-width under the switcher on phones, in-row on desktop. */
+.mc-moretab{flex:1 1 100%}
+@media(min-width:700px){.mc-moretab{flex:1 1 0}}
+.mc-morewrap .mc-moretab{display:block;width:100%}
+.mc-morepanel{flex:1 1 100%;display:grid;gap:10px;margin-top:2px}
+.mc-morepanel[hidden]{display:none}
+.mc-town{border:1px solid var(--rule,#E4E6EA);border-top:3px solid var(--gold,#B28D57);border-radius:8px;padding:16px;background:#fff}
+.mc-townname{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--navy);margin:0 0 6px}
+.mc-soon{margin:0 0 10px;font-size:15.5px}
+.mc-tracked{margin:0;font-size:14.5px;color:#5a6a7a}
+.mc-tracked a{color:var(--navy);font-weight:700}
 .mc-home .mc{margin:6px 0 4px;max-width:760px}
 .mc-home .mc-total{font-family:"Source Serif 4",Georgia,serif;font-size:34px;color:var(--navy);margin:4px 0 0}
 .mc-home .mc-total small{font-size:13px;color:#5a6a7a;font-family:Inter,sans-serif}
