@@ -153,15 +153,57 @@
     return h;
   }
 
-  window.OTRMoneyCharts = { GOVS: GOVS, render: render, SLICE_LABEL: SLICE_LABEL };
+  /* Homepage module: the same charts behind a government switcher.
+     County leads; the other three swap in on a labeled tap. Bars use
+     the "/budget" link base — a tap opens /budget at that slice.
+     Figures, captions, version keys and the rounding note come from
+     render() unchanged. */
+  var TAB_ORDER = [
+    ["county", "Flagler County"],
+    ["palm-coast", "Palm Coast"],
+    ["bunnell", "Bunnell"],
+    ["flagler-beach", "Flagler Beach"]
+  ];
+  function renderTabs(container) {
+    var tabs = document.createElement("div");
+    tabs.className = "mc-govtabs";
+    tabs.setAttribute("role", "group");
+    tabs.setAttribute("aria-label", "Choose a government");
+    var slot = document.createElement("div");
+    function show(key) {
+      slot.innerHTML = render(key, "/budget");
+      var btns = tabs.querySelectorAll(".mc-govtab");
+      for (var i = 0; i < btns.length; i++) {
+        btns[i].setAttribute("aria-pressed", btns[i].getAttribute("data-gov") === key ? "true" : "false");
+      }
+    }
+    TAB_ORDER.forEach(function (pair) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "mc-govtab";
+      b.setAttribute("data-gov", pair[0]);
+      b.setAttribute("aria-pressed", pair[0] === "county" ? "true" : "false");
+      b.textContent = pair[1];
+      b.addEventListener("click", function () { show(pair[0]); });
+      tabs.appendChild(b);
+    });
+    container.appendChild(tabs);
+    container.appendChild(slot);
+    show("county");
+  }
 
-  /* /budget: auto-render every [data-money-chart] container in place. */
+  window.OTRMoneyCharts = { GOVS: GOVS, render: render, renderTabs: renderTabs, SLICE_LABEL: SLICE_LABEL };
+
+  /* /budget: auto-render every [data-money-chart] container in place.
+     Homepage: auto-build every [data-money-tabs] switcher. */
   function autoRender() {
     var nodes = document.querySelectorAll("[data-money-chart]");
     for (var i = 0; i < nodes.length; i++) {
       var key = nodes[i].getAttribute("data-money-chart");
       nodes[i].innerHTML = render(key, "");
     }
+    var tabHosts = document.querySelectorAll("[data-money-tabs]");
+    for (var j = 0; j < tabHosts.length; j++) renderTabs(tabHosts[j]);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", autoRender);
   else autoRender();

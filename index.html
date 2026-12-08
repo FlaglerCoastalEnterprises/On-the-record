@@ -1051,6 +1051,11 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
 
 <div class="view" id="view-home">
   <div class="print-masthead" aria-hidden="true"><span class="pm-name">On The Record</span><span class="pm-line">Flagler County government &mdash; what was decided, what it costs, and what&rsquo;s next. Every story names its source. on-the-record.coastalenterprises386.workers.dev</span></div>
+  <section class="home-section mc-home" aria-label="Money at a glance">
+    <div class="eyebrow">Follow the money</div>
+    <h3>Money at a glance</h3>
+    <div data-money-tabs></div>
+  </section>
   <div class="welcome-banner" id="welcomeBanner" role="region" aria-label="Welcome to On The Record">
     <p class="welcome-text"><strong>Welcome to On The Record.</strong> Flagler County government, building by building — what was decided, what it cost, and what happens next. Every item names its source.</p>
     <button class="welcome-dismiss" id="welcomeDismiss" type="button" aria-label="Dismiss the welcome message">Dismiss</button>
@@ -1316,6 +1321,31 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
 .map-card .mc-caption{font-size:14px;line-height:1.45;margin:12px 0 0}
 .map-card .mc-source{font-size:11.5px;line-height:1.5;color:#77828e;margin:8px 0 0}
 .map-card .mc-note{font-size:11.5px;line-height:1.5;color:#77828e;margin:2px 0 0}
+/* Homepage chart module (build order Dec 7, 2026): the same component,
+   full-size, with a government switcher. Rows keep the component's own
+   sizing; the switcher buttons are 48px taps, 2x2 on phones. */
+.mc-home{padding-bottom:6px;border-bottom:1px solid var(--line)}
+.mc-home h3{font-family:var(--serif);font-weight:600;font-size:26px;color:var(--navy);margin:6px 0 2px}
+.mc-govtabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+.mc-govtab{flex:1 1 40%;min-height:48px;padding:10px 12px;background:var(--paper);border:1px solid var(--navy);color:var(--navy);font-weight:700;font-size:15px;cursor:pointer;border-radius:8px}
+.mc-govtab[aria-pressed="true"]{background:var(--navy);color:#fff}
+@media(min-width:700px){.mc-govtab{flex:1 1 0}}
+.mc-home .mc{margin:6px 0 4px;max-width:760px}
+.mc-home .mc-total{font-family:"Source Serif 4",Georgia,serif;font-size:34px;color:var(--navy);margin:4px 0 0}
+.mc-home .mc-total small{font-size:13px;color:#5a6a7a;font-family:Inter,sans-serif}
+.mc-home .mc-row{display:block;text-decoration:none;color:inherit;padding:7px 0;min-height:48px;box-sizing:border-box}
+.mc-home .mc-lab{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.mc-home .mc-nm{font-size:14.5px;color:var(--navy)}
+.mc-home .mc-amt{font-size:14px;white-space:nowrap}
+.mc-home .mc-amt b{color:var(--navy)}
+.mc-home .mc-amt span{color:#77828e}
+.mc-home .mc-track{display:block;height:14px;background:#eceae2;margin-top:4px}
+.mc-home .mc-fill{display:block;height:100%}
+.mc-home .mc-absence{font-size:14px;color:#5a6a7a;padding:7px 0;min-height:48px;box-sizing:border-box}
+.mc-home .mc-absence b{color:var(--navy)}
+.mc-home .mc-caption{font-size:14.5px;line-height:1.55;color:#3c4a59;margin:10px 0 0;max-width:760px}
+.mc-home .mc-source{font-size:12px;line-height:1.5;color:#77828e;margin:6px 0 0}
+.mc-home .mc-note{font-size:12px;line-height:1.5;color:#77828e;margin:2px 0 0}
 .legend-cluster{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;background:#8A94A6;color:#fff;font-size:11px;font-weight:700;border-radius:3px;flex:0 0 auto}
 .mc-list{margin:6px 0 8px;padding-left:18px;font-size:14.5px;line-height:1.5}
 .mc-list li{margin-bottom:7px}
@@ -4949,6 +4979,7 @@ input[type="email"],input[type="text"],input[type="search"]{border-radius:8px}
    genuinely floating elements only. No card shadows, no hover lift. */
 .site-nav,.tabbar,.panel,.place-drawer,.fs-sheet,.cluster-picker{box-shadow:0 1px 2px rgba(10,35,66,.06)}
 </style>
+<script src="/money-chart.js" defer></script>
 <script src="/archive-search.js" defer></script>
 <script src="/corrections-view.js" defer></script>
 <script src="/map-card.js" defer></script>
