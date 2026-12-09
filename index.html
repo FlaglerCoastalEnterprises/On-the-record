@@ -1137,6 +1137,7 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
       <p><strong>Mid-edition break — $25</strong> — One Sunday edition.</p>
       <p>Sponsors never influence what we publish. Every sponsored spot is labeled.</p>
     </div>
+    <p style="margin:12px 0 0"><a class="support-alt" href="#/sponsor">See the sponsor packages \u2192</a></p>
     <div class="support-actions"><a class="btn-hero" href="/shop">Shop and support</a><a class="support-alt" href="#/partner">Partner with us</a></div>
     <p style="font-size:14px;color:var(--muted);margin:14px 0 0">Or start with the book behind the briefing: <a href="/links#h-book"><em>Know Before They Vote</em></a> &mdash; how local government decisions get made, and how to follow them before the vote.</p>
   </section>
@@ -1647,6 +1648,63 @@ a.bs-company,a.bs-pub{color:inherit;text-decoration:none}a.bs-company:hover,a.bs
         <p class="form-status" id="parStatus" role="status"></p>
         <p class="form-thanks" id="parThanks" role="status">Thanks — your inquiry is in. We’ll reply by email.</p>
       </form>
+    </section>
+  </div>
+</div>
+
+<div class="view" id="view-sponsor" hidden>
+  <div class="page-wrap" style="max-width:980px">
+    <div class="eyebrow">Sponsor</div>
+    <h1>Sponsor the weekly briefing</h1>
+    <p class="page-lede">Your business in front of Flagler County readers — in the Sunday email briefing and on this site. One sponsorship covers the Flagler Coastal Enterprises newsletter (the weekly meeting calendar and On The Record) and the meeting-calendar site.</p>
+    <div class="partner-grid" style="grid-template-columns:1fr">
+      <article class="partner-card">
+        <span class="pc-kicker">First sponsor only</span>
+        <h2>Founding Sponsor — $150</h2>
+        <p>Both sponsor slots in four Sunday editions of the newsletter, plus your logo on the meeting calendar’s homepage and results pages during those four weeks. This rate is locked for your first three months.</p>
+      </article>
+      <article class="partner-card">
+        <span class="pc-kicker">One edition</span>
+        <h2>“Presented by” — $50</h2>
+        <p>Your business named as the presenter of one Sunday edition — on both newsletter sections and the calendar site’s sponsor spot for that week.</p>
+      </article>
+      <article class="partner-card">
+        <span class="pc-kicker">One edition</span>
+        <h2>Mid-edition break — $25</h2>
+        <p>A featured sponsor message inside one Sunday edition.</p>
+      </article>
+    </div>
+    <p><strong>What you get</strong></p>
+    <ul>
+      <li>Your slot in the Sunday newsletter, labeled as sponsorship</li>
+      <li>Your logo and link on the meeting calendar’s homepage and results pages while your sponsorship runs</li>
+      <li>Sponsor copy you approve before it runs</li>
+      <li>No surprises: sponsorship never buys coverage, placement in results, or influence</li>
+    </ul>
+    <p>Sponsors never influence what we publish. Every sponsored spot is labeled.</p>
+    <section class="info-card" style="margin-top:22px" aria-label="Reserve a sponsor spot">
+      <div class="eyebrow">Reserve a spot</div>
+      <h2 style="font-size:24px">Start the conversation</h2>
+      <form class="pform" id="sponsorForm">
+        <label>Your name<input type="text" id="spoName" autocomplete="name" required></label>
+        <label>Business<input type="text" id="spoBusiness" autocomplete="organization"></label>
+        <label>Your email<input type="email" id="spoEmail" autocomplete="email" required></label>
+        <label>Package
+          <select id="spoInterest">
+            <option>Founding Sponsor — $150</option>
+            <option>Presented by — $50</option>
+            <option>Mid-edition break — $25</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <label>Message<textarea id="spoMessage" placeholder="What are you working on, and what would help?"></textarea></label>
+        <p class="hp" aria-hidden="true"><label>Leave this field blank<input type="text" id="spoHp" name="company_website" tabindex="-1" autocomplete="off"></label></p>
+        <p class="form-disclosure">The inquiry goes straight to the Flagler Coastal Enterprises team — no account needed. We keep what you type here so we can read it and reply.</p>
+        <button class="form-submit" type="submit">Send the inquiry →</button>
+        <p class="form-status" id="spoStatus" role="status"></p>
+        <p class="form-thanks" id="spoThanks" role="status">Thanks — your inquiry is in. We’ll reply by email.</p>
+      </form>
+      <p style="margin-top:14px">Prefer email? <a href="mailto:coastalenterprises386@gmail.com">coastalenterprises386@gmail.com</a></p>
     </section>
   </div>
 </div>
@@ -4143,6 +4201,18 @@ function wirePhase4Forms(){
       pf.reset(); if(btn){ btn.disabled=false; btn.textContent="Send the inquiry →"; }
     }).catch(function(err){ formFail(st,btn,"Send the inquiry →",err); });
   });
+  var sf=document.getElementById("sponsorForm");
+  if(sf) sf.addEventListener("submit",function(e){
+    e.preventDefault();
+    var btn=sf.querySelector(".form-submit"), st=document.getElementById("spoStatus"), th=document.getElementById("spoThanks");
+    if(btn){ btn.disabled=true; btn.textContent="Sending\u2026"; }
+    if(st){ st.textContent="Sending\u2026"; st.classList.add("show","sending"); }
+    postToForms({type:"sponsor",site:"on-the-record",name:fieldVal("spoName"),business:fieldVal("spoBusiness"),email:fieldVal("spoEmail"),interest:fieldVal("spoInterest"),message:fieldVal("spoMessage"),company_website:fieldVal("spoHp")}).then(function(){
+      if(st){ st.textContent=""; st.classList.remove("show","sending"); }
+      if(th) th.classList.add("show");
+      sf.reset(); if(btn){ btn.disabled=false; btn.textContent="Send the inquiry \u2192"; }
+    }).catch(function(err){ formFail(st,btn,"Send the inquiry \u2192",err); });
+  });
   var tb=document.getElementById("topicFollowBtn"), tp=document.getElementById("topicFollowPanel");
   if(tb&&tp) tb.addEventListener("click",function(){ var open=tp.hidden; tp.hidden=!open; tb.setAttribute("aria-expanded",open?"true":"false"); tb.textContent=open?"− Follow this topic":"＋ Follow this topic"; });
   var tg=document.getElementById("topicFollowGo");
@@ -4199,7 +4269,7 @@ function scrollMapPaneIntoView(){
   de.style.scrollBehavior=prev;
 }
 /* ---------- Router ---------- */
-var VIEW_IDS=["view-home","view-map","view-week","view-archive","view-topic","view-newsletter","view-coverage","view-partner","view-about"];
+var VIEW_IDS=["view-home","view-map","view-week","view-archive","view-topic","view-newsletter","view-coverage","view-partner","view-about","view-sponsor"];
 var currentView="home", mapShownOnce=false;
 function showView(name,param,section){
   currentView=name;
@@ -4210,7 +4280,7 @@ function showView(name,param,section){
     else act=(a.getAttribute("data-nav")===name);
     a.classList.toggle("active",!!act);
   });
-  var titles={home:"On The Record \u2014 Flagler County \u2014 Know before they vote.",map:"Map \u2014 On The Record",week:"This Week \u2014 On The Record",archive:"Archive \u2014 On The Record",topic:(TOPIC_META[param]?TOPIC_META[param].title+" \u2014 ":"")+"On The Record",newsletter:"Newsletter \u2014 On The Record",coverage:"Coverage \u2014 On The Record",partner:"Partner With Us \u2014 On The Record",about:"About \u2014 On The Record"};
+  var titles={home:"On The Record \u2014 Flagler County \u2014 Know before they vote.",map:"Map \u2014 On The Record",week:"This Week \u2014 On The Record",archive:"Archive \u2014 On The Record",topic:(TOPIC_META[param]?TOPIC_META[param].title+" \u2014 ":"")+"On The Record",newsletter:"Newsletter \u2014 On The Record",coverage:"Coverage \u2014 On The Record",partner:"Partner With Us \u2014 On The Record",sponsor:"Sponsor \u2014 On The Record",about:"About \u2014 On The Record"};
   document.title=titles[name]||titles.home;
   var moreBtn=document.getElementById("navMoreBtn");
   if(moreBtn) moreBtn.classList.toggle("active",name==="coverage"||name==="partner"||name==="about");
@@ -4261,7 +4331,7 @@ function handleRoute(){
   if(h.indexOf("#/")===0){
     var parts=h.slice(2).split("/"); var v=parts[0]||"home";
     if(v==="topics"){ var t=parts[1]||"meetings"; if(!TOPIC_META[t]) t="meetings"; renderTopic(t); showView("topic",t); }
-    else if(v==="home"||v==="map"||v==="week"||v==="archive"||v==="newsletter"||v==="coverage"||v==="partner"||v==="about") showView(v);
+    else if(v==="home"||v==="map"||v==="week"||v==="archive"||v==="newsletter"||v==="coverage"||v==="partner"||v==="about"||v==="sponsor") showView(v);
     else showView("home");
     return;
   }
