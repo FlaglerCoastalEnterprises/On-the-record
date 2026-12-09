@@ -42,7 +42,7 @@
   "money": "Mon Dec 7, 9:30 a.m. — fire-rescue assessment hearing",
   "development": "Tue Dec 8, 9 a.m. — Palm Coast City Council workshop",
   "safety": "Mon Dec 7, 9:30 a.m. — fire-rescue assessment hearing",
-  "schools": "Mon Dec 14, 6 p.m. — School Board regular meeting",
+  "schools": "Tue Jan 12, 2027, 3 p.m. — School Board agenda workshop",
   "community": "Library Board of Trustees — monthly, date not yet posted"
  },
  "keyDates": {
@@ -128,16 +128,16 @@
   ],
   "schools": [
    {
-    "date": "Tue Dec 8",
+    "date": "Tue Jan 12, 2027",
     "time": "3 p.m.",
     "title": "School Board — agenda workshop",
-    "follow": "School Board workshop Dec 8"
+    "follow": "School Board workshop Jan 12"
    },
    {
-    "date": "Tue Dec 8",
+    "date": "Tue Jan 26, 2027",
     "time": "6 p.m.",
     "title": "School Board — regular meeting",
-    "follow": "School Board meeting Dec 8"
+    "follow": "School Board meeting Jan 26"
    },
    {
     "date": "Tue Aug 10, 2027",
@@ -182,15 +182,9 @@
   },
   {
    "date": "Tue Dec 8",
-   "time": "3 p.m.",
+   "time": "1 p.m.",
    "board": "School Board",
    "title": "agenda workshop"
-  },
-  {
-   "date": "Tue Dec 8",
-   "time": "6 p.m.",
-   "board": "School Board",
-   "title": "regular meeting"
   },
   {
    "date": "Tue Dec 8",
@@ -261,7 +255,7 @@
  ],
  "calendarNote": "Dates follow each board’s published regular schedule — confirm on the board’s agenda page before you go.",
  "schoolsWeek": {
-  "headline": "Agenda workshop Tue Dec. 8, 3 p.m.; regular meeting Tue Dec. 8, 6 p.m.",
+  "headline": "Agenda workshop Tue Jan. 12, 3 p.m.; regular meeting Tue Jan. 26, 6 p.m.",
   "votes": [
    "Nov 17 — Ramirez chair / Ruddy vice chair",
    "Nov 17 — $3M YMCA share approved unanimously (35-year lease)",
@@ -271,7 +265,7 @@
    "District grade A in 2026, first A since 2019 — first in six years (FLDOE)",
    "Every graded school earned an A or B except iFlagler, graded Incomplete"
   ],
-  "next": "Regular meeting Tue Dec 8, 6 p.m.; workshop Tue Dec 8, 3 p.m."
+  "next": "Regular meeting Tue Jan 26, 6 p.m.; workshop Tue Jan 12, 3 p.m."
  },
  "budgetWatch": {
   "text": "The adopted budgets for all four Flagler governments — county, Palm Coast, Bunnell and Flagler Beach — with every figure traced to the official record.",

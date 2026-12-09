@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:46:12.209Z",
+ "generated": "2026-12-09T15:43:50.143Z",
  "count": 54,
  "pins": [
   {
@@ -19,7 +19,7 @@
    ],
    "news": true,
    "counts": {
-    "meetings": 7,
+    "meetings": 9,
     "documents": 7,
     "stories": 10
    }
@@ -62,7 +62,7 @@
    ],
    "news": true,
    "counts": {
-    "meetings": 6,
+    "meetings": 10,
     "documents": 4,
     "stories": 8
    }
@@ -105,7 +105,7 @@
    ],
    "news": true,
    "counts": {
-    "meetings": 5,
+    "meetings": 8,
     "documents": 2,
     "stories": 1
    }
@@ -128,7 +128,7 @@
    ],
    "news": true,
    "counts": {
-    "meetings": 5,
+    "meetings": 8,
     "documents": 2,
     "stories": 3
    }
@@ -929,7 +929,7 @@
    ],
    "news": true,
    "counts": {
-    "meetings": 7,
+    "meetings": 14,
     "documents": 4,
     "stories": 1
    }
@@ -951,7 +951,7 @@
    ],
    "news": true,
    "counts": {
-    "meetings": 7,
+    "meetings": 14,
     "documents": 4,
     "stories": 4
    }

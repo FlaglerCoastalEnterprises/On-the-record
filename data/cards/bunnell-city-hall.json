@@ -13,10 +13,31 @@
  "shareLine": "",
  "meetings": [
   {
+   "date": "2027-01-25",
+   "time": "7:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "date": "2027-01-11",
+   "time": "7:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "7:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
    "date": "2026-12-14",
    "time": "7:00 p.m.",
    "title": "Regular meeting",
-   "status": "On regular schedule",
+   "status": "Confirmed",
    "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
   },
   {

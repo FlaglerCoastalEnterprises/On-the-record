@@ -13,9 +13,44 @@
  "shareLine": "",
  "meetings": [
   {
-   "date": "2026-12-14",
+   "date": "2027-02-23",
+   "time": "1:00 p.m.",
+   "title": "Information workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2027-02-23",
    "time": "6:00 p.m.",
    "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2027-02-16",
+   "time": "3:00 p.m.",
+   "title": "Agenda workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "1:00 p.m.",
+   "title": "Information workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "6:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "3:00 p.m.",
+   "title": "Agenda workshop",
    "status": "Confirmed",
    "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
   },
@@ -23,6 +58,20 @@
    "date": "2026-12-08",
    "time": "3:00 p.m.",
    "title": "Agenda workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "1:00 p.m.",
+   "title": "Agenda workshop",
+   "status": "Confirmed",
+   "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "6:00 p.m.",
+   "title": "Regular meeting",
    "status": "Confirmed",
    "officialSource": "https://go.boarddocs.com/fla/flcsd/Board.nsf/Public"
   },
