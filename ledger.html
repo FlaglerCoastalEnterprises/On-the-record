@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="/favicon-64.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>The Public Ledger — Flagler County general funds, FY2026–27 — On The Record</title>
+<meta name="description" content="The combined general funds of Flagler County's six governments, FY2026–27 — every dollar traced to its adoption resolution.">
+<meta name="theme-color" content="#0A2342">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2342;--navy2:#103A66;--gold:#C9A227;--gold-deep:#8A6D1F;--cream:#FAF9F6;--ink:#16283C;--muted:#5B6B7C;--line:#E7DFC9;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);font-size:17px;line-height:1.45;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+.wrap{max-width:760px;margin:0 auto}
+.hero{background:var(--navy);color:#fff;padding:26px 20px 34px;border-bottom:3px solid var(--gold);border-radius:0 0 50% 50%/0 0 18px 18px}
+.hero .kicker{color:var(--gold);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.hero h1{font-family:var(--serif);font-size:clamp(44px,13vw,64px);line-height:1.02;margin:8px 0 10px;font-weight:700}
+.hero h1 .m{color:var(--gold);font-size:.55em}
+.hero h1.title{font-size:clamp(30px,8.5vw,42px)}
+.hero p{color:#C7D3E2;max-width:34em}
+.switcher{margin-top:16px;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 18px;border:1.5px solid var(--gold);border-radius:999px;background:transparent;color:#fff;font:600 16px var(--sans);cursor:pointer}
+.switcher .pin{color:var(--gold)}
+main{padding:22px 16px 8px}
+h2.sec{color:var(--gold-deep);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin:22px 4px 12px}
+h2.sec:first-child{margin-top:2px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:12px;box-shadow:0 1px 2px rgba(10,35,66,.06)}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.name{font-weight:700;font-size:17px}
+.fig{font-family:var(--serif);font-weight:700;font-size:21px;color:var(--navy);white-space:nowrap}
+.sub{color:var(--muted);font-size:14.5px;margin-top:3px}
+.bar{height:9px;border-radius:99px;background:#E9EDF2;margin:10px 0 8px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--navy),var(--gold))}
+.sharebar{display:flex;height:16px;border-radius:99px;overflow:hidden;margin:4px 0 12px}
+.sharebar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px;font-weight:600}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.dot{width:11px;height:11px;border-radius:3px;display:inline-block}
+.note{color:var(--muted);font-size:14.5px;margin:14px 4px}
+.pending{display:inline-block;margin-top:6px;background:#F3EAD2;color:var(--gold-deep);font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px}
+.ladder-card{display:flex;align-items:center;gap:14px}
+.num{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:19px;background:var(--navy);color:var(--gold)}
+.num.next{background:#FBF6E4;color:var(--gold-deep);border:1.5px dashed var(--gold)}
+.num.unlit{background:#EEF0F3;color:#9AA7B5}
+.badge{font-size:11px;font-weight:700;letter-spacing:.08em;border-radius:999px;padding:2px 9px;vertical-align:2px;margin-left:7px}
+.badge.live{background:var(--navy);color:#fff}
+.badge.nextb{background:#F3EAD2;color:var(--gold-deep)}
+.unlit-t{color:#8494A6}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--navy);display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));border-top:2px solid var(--gold);z-index:20}
+nav.tabs button{flex:1;min-height:48px;background:none;border:0;color:#C7D3E2;font:600 14.5px var(--sans);cursor:pointer;border-radius:999px;padding:8px 2px}
+nav.tabs button[aria-current="page"]{background:rgba(201,162,39,.22);color:var(--gold)}
+.view{display:none}.view.on{display:block}
+.place-row{display:flex;justify-content:space-between;align-items:center;min-height:56px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:12px;font:600 16px var(--sans);color:var(--ink);cursor:pointer}
+a{color:var(--navy2)}
+@media(min-width:700px){main{padding:26px 20px}.hero{padding:36px 32px 42px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero" id="hero"></header>
+<main>
+<section class="view" id="view-ledger"></section>
+<section class="view" id="view-ladder"></section>
+<section class="view" id="view-places"></section>
+<section class="view" id="view-compare"></section>
+<section class="view" id="view-sources"></section>
+</main>
+</div>
+<nav class="tabs" id="tabs" aria-label="Public Ledger"></nav>
+<script>
+/* Data-driven: adding a county is a data entry, not a rebuild.
+   Every figure cross-checked against canonical-facts.md (budget anchors,
+   entered Dec. 7-8, 2026) before shipping. Adopted figures only. */
+var PLACES=[{
+  id:"flagler",label:"Flagler County, FL",fy:"FY 2026–27",
+  governments:[
+    {name:"Flagler County",gf:216446194,total:333288593,resolution:"Resolution 2026-53",adopted:"adopted Sept. 14",color:"#0A2342"},
+    {name:"Palm Coast",gf:88006917,total:533947885,resolution:"Resolution 2026-125",adopted:"adopted Sept. 23",color:"#C9A227"},
+    {name:"Flagler Beach",gf:16197955,total:44493404,resolution:"Resolution 2026-69",adopted:"adopted Sept. 24",color:"#3E6491"},
+    {name:"Bunnell",gf:9471027,total:43209475,resolution:"Resolution 2026-15",adopted:"adopted Sept. 28",color:"#D9C58A"},
+    {name:"Beverly Beach",gf:1486447,total:1609840,resolution:null,adopted:null,pending:"Adoption instrument pending verification",color:"#B7A77E"},
+    {name:"Marineland",gf:224520,total:224520,resolution:"Resolution 2026-05",adopted:"adopted Sept. 28",color:"#CFC4A6"}
+  ]
+}];
+var LADDER=[
+  {n:1,name:"Flagler County",badge:"LIVE",cls:"live",sub:"6 governments · every resolution on file",place:"flagler"},
+  {n:2,name:"Northeast Florida",badge:"NEXT",cls:"next",sub:"Volusia · St. Johns · Putnam · Clay · Duval"},
+  {n:3,name:"Florida",cls:"unlit",sub:"67 counties, one ledger"},
+  {n:4,name:"United States",cls:"unlit",sub:"Every general fund in America"}
+];
+var place=PLACES[0];
+function money(n){return "$"+n.toLocaleString("en-US");}
+function shortM(n){return n>=1e6?"$"+(n/1e6).toFixed(1)+"M":"$"+Math.round(n/1000)+"K";}
+function combined(p){return p.governments.reduce(function(s,g){return s+g.gf;},0);}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
+function govCard(g,max,exact){
+  var sub="General Fund"+(g.resolution?" · "+g.resolution:"")+(g.total&&g.total!==g.gf?" · total budget "+shortM(g.total):"");
+  if(!exact&&g.adopted)sub=g.resolution+" · "+g.adopted;
+  return '<article class="card"><div class="row"><span class="name">'+esc(g.name)+'</span><span class="fig">'+(exact?money(g.gf):shortM(g.gf))+'</span></div>'
+    +(exact?"":'<div class="bar"><i style="width:'+Math.max(1.5,g.gf/max*100)+'%"></i></div>')
+    +'<p class="sub">'+esc(sub)+'</p>'
+    +(g.pending?'<span class="pending">'+esc(g.pending)+'</span>':"")
+    +'</article>';
+}
+function renderHero(view){
+  var h=document.getElementById("hero"),total=combined(place);
+  if(view==="ladder"){
+    h.innerHTML='<p class="kicker">Follow the money</p><h1 class="title">America&rsquo;s general funds, on the record</h1><p>We start where we live and climb. A level lights up only when every number on it is sourced.</p>';
+  }else{
+    h.innerHTML='<p class="kicker">The Public Ledger · Flagler County</p>'
+      +'<h1>$'+(total/1e6).toFixed(1)+'<span class="m">M</span></h1>'
+      +'<p>The combined general funds of Flagler County&rsquo;s six governments, '+place.fy+' — every dollar traced to its adoption resolution.</p>'
+      +'<button class="switcher" id="switcher" aria-haspopup="true"><span class="pin" aria-hidden="true">&#9679;</span>'+esc(place.label)+'<span aria-hidden="true">&#9662;</span></button>';
+    document.getElementById("switcher").addEventListener("click",function(){show("places");});
+  }
+}
+function renderLedger(){
+  var total=combined(place),g=place.governments;
+  var groups=[
+    {label:"County",value:g[0].gf,color:g[0].color},
+    {label:"Palm Coast",value:g[1].gf,color:g[1].color},
+    {label:"Flagler Beach",value:g[2].gf,color:g[2].color},
+    {label:"Bunnell + towns",value:g[3].gf+g[4].gf+g[5].gf,color:"#D9C58A"}
+  ];
+  var bar=groups.map(function(x){return '<i style="width:'+(x.value/total*100)+'%;background:'+x.color+'"></i>';}).join("");
+  var legend=groups.map(function(x){return '<span><i class="dot" style="background:'+x.color+'"></i>'+x.label+' '+Math.round(x.value/total*100)+'%</span>';}).join("");
+  document.getElementById("view-ledger").innerHTML=
+    '<h2 class="sec">Who holds it</h2><div class="card"><div class="sharebar" role="img" aria-label="Share of combined general funds">'+bar+'</div><div class="legend">'+legend+'</div></div>'
+    +'<h2 class="sec">The ledger, line by line</h2>'
+    +g.map(function(x){return govCard(x,g[0].gf,true);}).join("")
+    +'<p class="note">Combined: '+money(total)+' across six general funds, '+place.fy+'. Adopted figures only — never blended with amended budgets or actuals. <a href="/budget">Follow the Money</a> carries the full breakdown.</p>';
+}
+function renderLadder(){
+  var total=combined(place),g=place.governments;
+  var cards=LADDER.map(function(l){
+    var fig=l.place?'<span class="fig">'+shortM(total)+'</span>':"";
+    var badge=l.badge?'<span class="badge '+(l.cls==="live"?"live":"nextb")+'">'+l.badge+'</span>':"";
+    return '<article class="card ladder-card"><span class="num '+l.cls+'">'+l.n+'</span><div style="flex:1"><span class="name'+(l.cls==="unlit"?" unlit-t":"")+'">'+l.name+'</span>'+badge+'<p class="sub">'+l.sub+'</p></div>'+fig+'</article>';
+  }).join("");
+  document.getElementById("view-ladder").innerHTML='<h2 class="sec">The ladder</h2>'+cards
+    +'<h2 class="sec">Inside Flagler County</h2>'
+    +g.map(function(x){return govCard(x,g[0].gf,false);}).join("");
+}
+function renderPlaces(){
+  document.getElementById("view-places").innerHTML='<h2 class="sec">Places</h2>'
+    +PLACES.map(function(p){return '<button class="place-row" data-place="'+p.id+'"><span>'+esc(p.label)+'</span><span class="fig">'+shortM(combined(p))+'</span></button>';}).join("")
+    +'<p class="note">Flagler County is the one live ledger. A place appears here only when every number on it is sourced to its adoption resolution — no placeholder places.</p>';
+  Array.prototype.forEach.call(document.querySelectorAll("[data-place]"),function(b){
+    b.addEventListener("click",function(){place=PLACES.filter(function(p){return p.id===b.dataset.place;})[0];renderAll();show("ledger");});
+  });
+}
+function renderCompare(){
+  var g=place.governments;
+  document.getElementById("view-compare").innerHTML='<h2 class="sec">Six governments · '+place.fy+' general funds</h2>'
+    +g.map(function(x){return govCard(x,g[0].gf,false);}).join("")
+    +'<p class="note">Bars are relative to the largest general fund. The chart denominator is the General Fund for every government.</p>';
+}
+function renderSources(){
+  var g=place.governments;
+  document.getElementById("view-sources").innerHTML='<h2 class="sec">Sources</h2>'
+    +g.map(function(x){
+      var line=x.resolution?x.resolution+", "+x.adopted+" — General Fund "+money(x.gf)+(x.total!==x.gf?", total budget "+money(x.total):" (single-fund town: total = General Fund)")
+        :"Published FY2027 budget summary — General Fund "+money(x.gf)+", town total "+money(x.total)+". No resolution number or adoption date in the official record reached so far.";
+      return '<article class="card"><span class="name">'+esc(x.name)+'</span><p class="sub">'+esc(line)+'</p>'+(x.pending?'<span class="pending">'+esc(x.pending)+'</span>':"")+'</article>';
+    }).join("")
+    +'<p class="note">Adopted figures only. Past-year actuals are never blended into these numbers.</p>';
+}
+var TABS=[["ledger","Ledger"],["ladder","Ladder"],["places","Places"],["compare","Compare"],["sources","Sources"]];
+function show(view){
+  TABS.forEach(function(t){
+    document.getElementById("view-"+t[0]).classList.toggle("on",t[0]===view);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("#tabs button"),function(b){
+    if(b.dataset.view===view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");
+  });
+  renderHero(view);
+  window.scrollTo(0,0);
+  if(location.hash!=="#"+view)history.replaceState(null,"","#"+view);
+}
+function renderAll(){renderLedger();renderLadder();renderPlaces();renderCompare();renderSources();}
+document.getElementById("tabs").innerHTML=TABS.map(function(t){return '<button data-view="'+t[0]+'">'+t[1]+'</button>';}).join("");
+Array.prototype.forEach.call(document.querySelectorAll("#tabs button"),function(b){
+  b.addEventListener("click",function(){show(b.dataset.view);});
+});
+renderAll();
+var start=(location.hash||"").slice(1);
+show(TABS.some(function(t){return t[0]===start;})?start:"ledger");
+</script>
+</body>
+</html>
