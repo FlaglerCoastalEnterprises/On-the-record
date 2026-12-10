@@ -521,7 +521,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
     <div class="search-box">
       <span class="search-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></span>
       <input id="facilitySearch" type="search" placeholder="Try “YMCA”, “School Board”, “pier”…" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="searchResults">
-      <button id="searchClear" class="search-clear" type="button" hidden aria-label="Clear search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <button id="searchClear" class="search-clear" type="button" hidden aria-label="Clear search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button id="filterBtn" class="filter-btn" type="button" aria-expanded="false" aria-label="Filter places"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg></button>
     </div>
     <div id="searchResults" class="search-results" hidden role="listbox" aria-label="Search results"></div>
     <p class="search-hint" id="searchHint">Search by place, board, or topic — tap a result and the map flies there and opens its card.</p>
@@ -587,7 +587,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
   </div>
   <aside class="panel detail-drawer-panel" id="detailPanel" aria-live="polite"></aside>
 </main>
-<div class="list-head" id="sheetHead"><h3>All facilities</h3><b class="sheet-count" id="sheetCount"></b><span>Tap a card and the map flies to it.</span></div>
+<div class="list-head" id="sheetHead"><h3>All facilities</h3><span class="sheet-sub"><b class="sheet-count" id="sheetCount">47 places</b> · gold where news happened, gray where it was quiet</span><span class="peek-hint">tap to browse</span><svg class="peek-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg></div>
 <section class="glance" aria-label="This week at a glance">
   <div class="eyebrow">This week at a glance — Dec 7–13</div>
   <div class="glance-grid">
@@ -1325,10 +1325,10 @@ var FLAGLER_BOUNDARY={"type":"Feature","geometry":{"type":"Polygon","coordinates
    Marineland 29.6721,-81.2143). Palm Coast, Bunnell and Flagler Beach labels are offset from their
    centers into open space beside the town so the pill never sits on a facility pin at the default zoom. */
 var TOWNS=[
-  {name:"Palm Coast",lat:29.545,lng:-81.190,dx:-46,dy:16},
+  {name:"Palm Coast",lat:29.545,lng:-81.190,dx:-72,dy:30},
   {name:"Bunnell",lat:29.470,lng:-81.305},
-  {name:"Flagler Beach",lat:29.479,lng:-81.070,dx:-38,dy:18},
-  {name:"Beverly Beach",lat:29.522,lng:-81.148},
+  {name:"Flagler Beach",lat:29.479,lng:-81.070,dx:-34,dy:32},
+  {name:"Beverly Beach",lat:29.522,lng:-81.148,dx:40,dy:-16},
   {name:"Marineland",lat:29.672,lng:-81.214}
 ];
 function initMap(){
@@ -1348,7 +1348,7 @@ function initMap(){
       try{ countyBounds=L.geoJSON(FLAGLER_BOUNDARY).getBounds().pad(0.08); }catch(e){}
     }
     if(!countyBounds) countyBounds=L.latLngBounds([29.23,-81.56],[29.70,-81.00]);
-    map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:10,maxBounds:countyBounds,maxBoundsViscosity:1.0}).setView([29.49,-81.24],11);
+    map=L.map("map",{scrollWheelZoom:false,zoomControl:false,minZoom:10,fadeAnimation:false,zoomAnimation:window.innerWidth>1023,markerZoomAnimation:window.innerWidth>1023,maxBounds:countyBounds,maxBoundsViscosity:1.0}).setView([29.49,-81.24],11);
     window.__otrMap=map; /* map-card.js flies here when a place opens from search */
     L.control.zoom({position:"bottomright"}).addTo(map); /* bottom-right: reachable one-thumb on a phone */
     /* Street basemap, owner Nov 25: CARTO Voyager, style voyager.
@@ -1367,14 +1367,14 @@ function initMap(){
     var CARTO_API_KEY="cb1_5g1z_1_d32bd5481dd61a256657c876";
     var streetTiles;
     if(CARTO_API_KEY&&CARTO_API_KEY!=="PASTE_YOUR_CARTO_KEY_HERE"){
-      streetTiles=L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key="+CARTO_API_KEY,{maxZoom:19,maxNativeZoom:18,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors © <a href="https://carto.com/attribution/">CARTO</a>'});
+      streetTiles=L.tileLayer("https://basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key="+CARTO_API_KEY,{maxZoom:19,maxNativeZoom:18,keepBuffer:1,updateWhenIdle:true,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors © <a href="https://carto.com/attribution/">CARTO</a>'});
     }else{
-      streetTiles=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap contributors"});
+      streetTiles=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,keepBuffer:1,updateWhenIdle:true,attribution:"© OpenStreetMap contributors"});
     }
     /* Satellite stays Esri World Imagery: no 2x retina variant exists
        on its public tile endpoint, 256px tiles only, so there is nothing
        sharper to switch to. */
-    var satelliteTiles=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Esri, Maxar, Earthstar Geographics"});
+    var satelliteTiles=L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,keepBuffer:1,updateWhenIdle:true,attribution:"Esri, Maxar, Earthstar Geographics"});
     streetTiles.addTo(map);
     L.control.layers({"Street map":streetTiles,"Satellite":satelliteTiles},null,{collapsed:false}).addTo(map);
     addMobileMapControls(streetTiles,satelliteTiles);
@@ -1424,7 +1424,7 @@ function initMap(){
       buildMarkersFromPins(bootPins);
     }
     TOWNS.forEach(function(t){
-      L.marker([t.lat,t.lng],{interactive:false,keyboard:false,zIndexOffset:-1000,icon:L.divIcon({className:"town-label",html:"<span"+((t.dx||t.dy)?' style="transform:translate(calc(-50% + '+(t.dx||0)+'px),calc(-50% + '+(t.dy||0)+'px))"':"")+">"+t.name+"</span>"})}).addTo(map);
+      L.marker([t.lat,t.lng],{interactive:false,keyboard:false,zIndexOffset:-1000,icon:L.divIcon({className:"town-label town-"+t.name.toLowerCase().replace(/[^a-z]+/g,"-"),html:"<span"+((t.dx||t.dy)?' style="transform:translate(calc(-50% + '+(t.dx||0)+'px),calc(-50% + '+(t.dy||0)+'px))"':"")+">"+t.name+"</span>"})}).addTo(map);
     });
     initClustering();
     /* Phase 6 correction 3 — interaction tracking, the wheel-zoom gate,
@@ -1978,7 +1978,8 @@ function renderCards(){
     var bc=f.active?"badge-news":(f.badge.indexOf("UP NEXT")===0?"badge-next":"badge-quiet");
     var cardUpdate=f.active?f.headline:"No new activity this week.";
     var addrLine=hasCoords(f)?(f.address+' · '+f.short):'Location pending verification';
-    return '<div class="card-cell"><button class="card'+(f.id===selectedId?' active':'')+'" data-id="'+f.id+'" style="animation-delay:'+(i*0.05)+'s"><div class="ic" aria-hidden="true">'+facIcon(f)+'</div><div class="card-top"><h4>'+f.name+'</h4><span class="badge '+bc+'">'+(SCHOOL_SITES[f.id]&&f.id!==43?'<a class="grade-link" href="'+FLDOE_URL+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">'+f.badge+'</a>':f.badge)+'</span></div><p>'+cardUpdate+'</p>'+(f.moneyAmount?'<span class="money-amount">'+moneyDisplayHTML(f)+'</span>':'')+(f.devStatus?'<span class="status-label">'+f.devStatus+'</span>':'')+'<span class="card-src">'+cardSourceHTML(f)+'</span><div class="addr">'+addrLine+'</div></button><a class="report-link" href="#" data-report-for="'+f.id+'">Report an error</a></div>';
+    var city=(f.address||'').split(',').pop().trim();
+    return '<div class="card-cell"><button class="card'+(f.active?' is-news':' is-quiet')+(f.id===selectedId?' active':'')+'" data-id="'+f.id+'" style="animation-delay:'+(i*0.05)+'s"><div class="ic" aria-hidden="true">'+facIcon(f)+'</div><div class="card-top"><h4>'+f.name+'</h4><span class="badge '+bc+'">'+(SCHOOL_SITES[f.id]&&f.id!==43?'<a class="grade-link" href="'+FLDOE_URL+'" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:2px">'+f.badge+'</a>':f.badge)+'</span></div><span class="card-sub">'+f.type+(city?' · '+city:'')+'</span><p>'+cardUpdate+'</p>'+(f.moneyAmount?'<span class="money-amount">'+moneyDisplayHTML(f)+'</span>':'')+(f.devStatus?'<span class="status-label">'+f.devStatus+'</span>':'')+'<span class="card-src">'+cardSourceHTML(f)+'</span><div class="addr">'+addrLine+'</div></button><a class="report-link" href="#" data-report-for="'+f.id+'">Report an error</a></div>';
   }).join("");
   wrap.querySelectorAll(".card").forEach(function(btn){
     btn.addEventListener("click",function(){ selectFacility(parseInt(btn.getAttribute("data-id"),10),true); });
@@ -2118,8 +2119,9 @@ function selectFacility(id,fly,programmatic){
     }catch(e){} },40);
   }
   if(window.innerWidth<1024&&!fullscreenOpen){
-    if(window.__sheetSet) window.__sheetSet("peek"); /* drop the sheet so the panel is readable */
-    document.getElementById("detailPanel").scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+    /* panel opens in the sheet (mapCard); page never scrolls */
+    if(window.__openPlaceInSheet) window.__openPlaceInSheet(f.slug);
+    else setTimeout(function(){ if(window.__openPlaceInSheet) window.__openPlaceInSheet(f.slug); },300);
   }
 }
 /* ---------- BIG PROJECTS: deep links, selection, panel ---------- */
@@ -2149,8 +2151,9 @@ function selectProject(slug,fly,programmatic){
   if(map) showPin();
   else if(fly&&coords) ensureMap(showPin);
   if(window.innerWidth<1024&&!fullscreenOpen){
-    if(window.__sheetSet) window.__sheetSet("peek");
-    if(panelEl) panelEl.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"});
+    /* panel opens in the sheet (mapCard); page never scrolls */
+    if(window.__openPlaceInSheet) window.__openPlaceInSheet(slug);
+    else setTimeout(function(){ if(window.__openPlaceInSheet) window.__openPlaceInSheet(slug); },300);
   }
   if(map&&clusterModeOn()) refreshClusters();
 }
@@ -2436,7 +2439,7 @@ function addMobileMapControls(streetTiles,satelliteTiles){
     var btn=document.createElement("button");
     btn.type="button"; btn.id="basemapToggle";
     btn.setAttribute("aria-label","Switch base map between street and satellite");
-    btn.textContent="Satellite";
+    btn.innerHTML='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg><span>Satellite</span>';
     L.DomEvent.disableClickPropagation(wrap);
     L.DomEvent.on(btn,"click",function(){
       var toSat=currentBase==="street";
@@ -2474,7 +2477,7 @@ function addMobileMapControls(streetTiles,satelliteTiles){
     var whole=document.createElement("button");
     whole.type="button"; whole.id="wholeCountyBtn";
     whole.setAttribute("aria-label","Reset the map to the whole county view");
-    whole.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.2 12 3l9 8.2"/><path d="M5.2 9.8V21h13.6V9.8"/></svg><span>Whole county</span>';
+    whole.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.2 12 3l9 8.2"/><path d="M5.2 9.8V21h13.6V9.8"/></svg><span>County</span>';
     var near=document.createElement("button");
     near.type="button"; near.id="nearMeBtn";
     near.setAttribute("aria-label","Center the map on your current location");
@@ -2612,7 +2615,7 @@ function exitFullscreen(fromPopstate){
     var dy=drag.y-e.clientY;
     if(Math.abs(dy)>4) drag.moved=true;
     var maxH=Math.max(240,window.innerHeight-108);
-    var h=Math.min(maxH,Math.max(120,drag.h+dy));
+    var h=Math.min(maxH,Math.max(54,drag.h+dy));
     sheet.style.height=h+"px";
   });
   function endDrag(){
@@ -3028,7 +3031,13 @@ var COUNTY_SETTINGS={
   community:[]
  }
 };
-/* ---------- Add to calendar (.ics) ----------
+/* ---------- Add to calendar: PD handoff ----------
+   Jetmir Dec 10, 2026: PD owns all calendar functions;
+   OTR links, it does not generate. Pill hrefs DERIVE at
+   render from the meetings.json snapshot PD itself serves
+   (bk+date+time -> its stable id); no match or fetch
+   failure, no pill -- never a wrong-meeting link. */
+/* (retired .ics note follows)
    Weekly improvement cadence, Week 1 (owner-approved Dec 2, 2026).
    CAL_MEETINGS is a small hand-verified list: an entry earns a button
    only when its date, start time, title and location are all confirmed
@@ -3037,15 +3046,15 @@ var COUNTY_SETTINGS={
    duration purely as a calendar convenience. This is UI data only: the
    extractor does not read it and it never enters the JSON data files. */
 var CAL_MEETINGS=[
- {fid:1,ymd:"2026-12-07",hm:"09:00",mins:120,title:"Flagler County Commission \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:"Includes the Comprehensive Plan 2025\u20132050 adoption and a 9:30 a.m. public hearing on fire-rescue assessments."},
- {fid:3,ymd:"2026-12-08",hm:"09:00",mins:120,title:"Palm Coast City Council \u2014 workshop",loc:"Palm Coast City Hall, 160 Lake Ave, Palm Coast, FL",note:"Five items: fire assessment study; revised Chapter 8 animal ordinance and fees; commercial garbage franchise compliance review; wastewater treatment plant expansion overview; council policies review."},
- {fid:45,ymd:"2026-12-08",hm:"13:00",mins:120,title:"Flagler County School Board \u2014 agenda workshop",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:""},
- {fid:45,ymd:"2026-12-08",hm:"18:00",mins:120,title:"Flagler County School Board \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:""},
- {fid:1,ymd:"2026-12-08",hm:"18:00",mins:120,title:"County Planning and Development Board \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:"Two setback variances (4252 Old A1A South; 20 Avalon Terrace); new members welcomed."},
- {fid:7,ymd:"2026-12-10",hm:"17:30",mins:120,title:"Flagler Beach City Commission \u2014 regular meeting",loc:"Flagler Beach City Hall, 105 S 2nd St, Flagler Beach, FL",note:""},
- {fid:1,ymd:"2026-12-14",hm:"17:00",mins:120,title:"Flagler County Commission \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:""},
- {fid:6,ymd:"2026-12-14",hm:"19:00",mins:120,title:"Bunnell City Commission \u2014 regular meeting",loc:"Bunnell Commission Chambers, 2400 Commerce Pkwy, Bunnell, FL",note:""},
- {fid:3,ymd:"2026-12-15",hm:"09:00",mins:120,title:"Palm Coast City Council \u2014 business meeting",loc:"Palm Coast City Hall, 160 Lake Ave, Palm Coast, FL",note:"Agenda not yet posted."},
+ {fid:1,ymd:"2026-12-07",hm:"09:00",bk:"county",mins:120,title:"Flagler County Commission \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:"Includes the Comprehensive Plan 2025\u20132050 adoption and a 9:30 a.m. public hearing on fire-rescue assessments."},
+ {fid:3,ymd:"2026-12-08",hm:"09:00",bk:"pc",mins:120,title:"Palm Coast City Council \u2014 workshop",loc:"Palm Coast City Hall, 160 Lake Ave, Palm Coast, FL",note:"Five items: fire assessment study; revised Chapter 8 animal ordinance and fees; commercial garbage franchise compliance review; wastewater treatment plant expansion overview; council policies review."},
+ {fid:45,ymd:"2026-12-08",hm:"13:00",bk:"sb",mins:120,title:"Flagler County School Board \u2014 agenda workshop",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:""},
+ {fid:45,ymd:"2026-12-08",hm:"18:00",bk:"sb",mins:120,title:"Flagler County School Board \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:""},
+ {fid:1,ymd:"2026-12-08",hm:"18:00",bk:"pdb",mins:120,title:"County Planning and Development Board \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:"Two setback variances (4252 Old A1A South; 20 Avalon Terrace); new members welcomed."},
+ {fid:7,ymd:"2026-12-10",hm:"17:30",bk:"fb",mins:120,title:"Flagler Beach City Commission \u2014 regular meeting",loc:"Flagler Beach City Hall, 105 S 2nd St, Flagler Beach, FL",note:""},
+ {fid:1,ymd:"2026-12-14",hm:"17:00",bk:"county",mins:120,title:"Flagler County Commission \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:""},
+ {fid:6,ymd:"2026-12-14",hm:"19:00",bk:"bun",mins:120,title:"Bunnell City Commission \u2014 regular meeting",loc:"Bunnell Commission Chambers, 2400 Commerce Pkwy, Bunnell, FL",note:""},
+ {fid:3,ymd:"2026-12-15",hm:"09:00",bk:"pc",mins:120,title:"Palm Coast City Council \u2014 business meeting",loc:"Palm Coast City Hall, 160 Lake Ave, Palm Coast, FL",note:"Agenda not yet posted."},
  {fid:21,ymd:"2026-12-15",hm:"10:30",mins:120,title:"Local Mitigation Strategy \u2014 quarterly meeting",loc:"Emergency Operations Center, 1769 E Moody Blvd, Bunnell, FL",note:"Quarterly meeting on grant funding, project progress and flood-insurance rating updates."},
  {fid:21,ymd:"2026-12-15",hm:"13:00",mins:120,title:"Industrial Development Authority \u2014 regular meeting",loc:"Emergency Operations Center, 1769 E Moody Blvd, Bunnell, FL",note:""},
  {fid:1,ymd:"2026-12-16",hm:"09:00",mins:120,title:"Technical Review Committee \u2014 regular meeting",loc:"Government Services Building, 1769 E Moody Blvd, Bunnell, FL",note:""},
@@ -3055,38 +3064,52 @@ function calUpcoming(m){ var s=calStart(m); return (s.getTime()+m.mins*60000)>Da
 var CAL_DAYS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 var CAL_MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function calWhen(m){ var s=calStart(m); var h=s.getHours(), ap=h>=12?"p.m.":"a.m."; var h12=h%12; if(h12===0) h12=12; var min=s.getMinutes(); return CAL_DAYS[s.getDay()]+" "+CAL_MONTHS[s.getMonth()]+" "+s.getDate()+" \u00b7 "+h12+(min?":"+("0"+min).slice(-2):"")+" "+ap; }
-function calBtnHTML(i,panel){ return '<button class="btn-cal'+(panel?' btn-cal-panel':'')+'" type="button" data-cal="'+i+'">\u{1F4C5} Add to calendar</button>'; }
-function calPanelHTML(fid){ for(var i=0;i<CAL_MEETINGS.length;i++){ var m=CAL_MEETINGS[i]; if(m.fid===fid&&calUpcoming(m)) return '<div class="cal-panel">'+calBtnHTML(i,true)+'</div>'; } return ""; }
-function calWeekHTML(){ var rows=""; CAL_MEETINGS.forEach(function(m,i){ if(!calUpcoming(m)) return; rows+='<div class="cal-row"><span class="cal-when">'+calWhen(m)+'</span><span class="cal-what">'+m.title+'<span class="cal-loc">'+m.loc+'</span></span>'+calBtnHTML(i,false)+'</div>'; }); if(!rows) return ""; return '<div class="cal-box"><h2 class="cal-head">Upcoming meetings</h2><p class="cal-sub">Add any meeting to your own calendar \u2014 one tap, no account, nothing stored on this site.</p>'+rows+'</div>'; }
-function icsEscape(t){ return String(t).replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\r?\n/g,"\\n"); }
-function icsFold(line){ var out=""; while(line.length>73){ out+=line.slice(0,73)+"\r\n "; line=line.slice(73); } return out+line; }
-function icsLocal(d){ function p(n){ return ("0"+n).slice(-2); } return d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+"T"+p(d.getHours())+p(d.getMinutes())+p(d.getSeconds()); }
-function icsUTC(d){ function p(n){ return ("0"+n).slice(-2); } return d.getUTCFullYear()+p(d.getUTCMonth()+1)+p(d.getUTCDate())+"T"+p(d.getUTCHours())+p(d.getUTCMinutes())+p(d.getUTCSeconds())+"Z"; }
-function calICS(m){
-  var s=calStart(m), e=new Date(s.getTime()+m.mins*60000);
-  var f=(typeof facilityById==="function")?facilityById(m.fid):null;
-  var url="https://on-the-record.coastalenterprises386.workers.dev/"+(f&&f.slug?("#building="+f.slug):"");
-  var desc=(m.note?m.note+" ":"")+"Details and the public record: "+url;
-  var lines=[
-   "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//On The Record//Flagler Meetings//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH",
-   "BEGIN:VTIMEZONE","TZID:America/New_York","X-LIC-LOCATION:America/New_York",
-   "BEGIN:DAYLIGHT","TZOFFSETFROM:-0500","TZOFFSETTO:-0400","TZNAME:EDT","DTSTART:19700308T020000","RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU","END:DAYLIGHT",
-   "BEGIN:STANDARD","TZOFFSETFROM:-0400","TZOFFSETTO:-0500","TZNAME:EST","DTSTART:19701101T020000","RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU","END:STANDARD",
-   "END:VTIMEZONE",
-   "BEGIN:VEVENT",
-   "UID:otr-"+m.ymd+"-"+m.fid+"-"+m.hm.replace(":","")+"@on-the-record.coastalenterprises386.workers.dev",
-   "DTSTAMP:"+icsUTC(new Date()),
-   "DTSTART;TZID=America/New_York:"+icsLocal(s),
-   "DTEND;TZID=America/New_York:"+icsLocal(e),
-   "SUMMARY:"+icsEscape(m.title),
-   "LOCATION:"+icsEscape(m.loc),
-   "DESCRIPTION:"+icsEscape(desc),
-   "URL:"+url,
-   "END:VEVENT","END:VCALENDAR"];
-  return lines.map(icsFold).join("\r\n")+"\r\n";
+var CAL_PD=null,CAL_PD_LOADING=false;
+function calPillHTML(sid,panel){ return '<a class="btn-cal'+(panel?' btn-cal-panel':'')+'" href="https://publicdocket.coastalenterprises386.workers.dev/?e='+sid+'">' + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Add to calendar<span class="cal-via">via PublicDocket</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg></a>'; }
+function calSidFor(m){ if(!m||!m.bk||!CAL_PD) return ""; return CAL_PD[m.bk+"|"+m.ymd+"|"+m.hm]||""; }
+function calFillSlots(){
+  if(!CAL_PD||typeof document==="undefined") return;
+  var slots=document.querySelectorAll("[data-cal-i],[data-cal-fid]");
+  for(var s=0;s<slots.length;s++){ var el=slots[s],sid="";
+    if(el.hasAttribute("data-cal-i")){ sid=calSidFor(CAL_MEETINGS[+el.getAttribute("data-cal-i")]); }
+    else { var fid=+el.getAttribute("data-cal-fid");
+      for(var i=0;i<CAL_MEETINGS.length;i++){ var m=CAL_MEETINGS[i];
+        if(m.fid===fid&&calUpcoming(m)){ sid=calSidFor(m); if(sid) break; } } }
+    el.innerHTML=sid?calPillHTML(sid,el.getAttribute("data-cal-panel")==="1"):"";
+  }
 }
-function calDownload(i){ var m=CAL_MEETINGS[i]; if(!m) return; var blob=new Blob([calICS(m)],{type:"text/calendar;charset=utf-8"}); var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="on-the-record-"+m.ymd+"-meeting.ics"; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },400); }
-document.addEventListener("click",function(e){ var b=(e.target&&e.target.closest)?e.target.closest("[data-cal]"):null; if(!b) return; calDownload(parseInt(b.getAttribute("data-cal"),10)); });
+function calLoadPD(){
+  if(CAL_PD||CAL_PD_LOADING||typeof fetch==="undefined") return;
+  CAL_PD_LOADING=true;
+  fetch("https://publicdocket.coastalenterprises386.workers.dev/data/meetings.json")
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(data){
+      var map={},rows=(data&&data.meetings)||[];
+      rows.forEach(function(r){
+        if(!r||!r.body_key||!r.date||!r.time||!r.id) return;
+        if(/no longer listed|cancel/i.test(r.status||"")) return;
+        var p=String(r.time).split(" "),tm=p[0].split(":"),h=+tm[0],mi=+tm[1];
+        if(/^p/i.test(p[1]||"")&&h<12)h+=12; if(/^a/i.test(p[1]||"")&&h===12)h=0;
+        var key=r.body_key+"|"+r.date+"|"+("0"+h).slice(-2)+":"+("0"+mi).slice(-2);
+        map[key]=(key in map)?"":r.id; /* ambiguous duplicate: no pill */
+      });
+      CAL_PD=map; calFillSlots();
+    })
+    .catch(function(){ CAL_PD={}; /* fetch failed: slots stay empty, no pill */ });
+}
+function calBtnHTML(i,panel){ var m=CAL_MEETINGS[i]; if(!m||!m.bk) return "";
+  var sid=calSidFor(m); if(sid) return calPillHTML(sid,panel);
+  if(CAL_PD) return ""; /* snapshot loaded, no match: no pill */
+  calLoadPD(); return '<span data-cal-i="'+i+'" data-cal-panel="'+(panel?1:0)+'"></span>'; }
+function calPanelHTML(fid){
+  var any=false;
+  for(var i=0;i<CAL_MEETINGS.length;i++){ var m=CAL_MEETINGS[i];
+    if(m.fid===fid&&m.bk&&calUpcoming(m)){ any=true;
+      var sid=calSidFor(m); if(sid) return '<div class="cal-panel">'+calPillHTML(sid,true)+'</div>'; } }
+  if(!any||CAL_PD) return "";
+  calLoadPD(); return '<div class="cal-panel"><span data-cal-fid="'+fid+'" data-cal-panel="1"></span></div>'; }
+function calWeekHTML(){ var rows=""; CAL_MEETINGS.forEach(function(m,i){ if(!calUpcoming(m)) return; rows+='<div class="cal-row"><span class="cal-when">'+calWhen(m)+'</span><span class="cal-what">'+m.title+'<span class="cal-loc">'+m.loc+'</span></span>'+calBtnHTML(i,false)+'</div>'; }); if(!rows) return ""; return '<div class="cal-box"><h2 class="cal-head">Upcoming meetings</h2><p class="cal-sub">Add any meeting to your own calendar \u2014 the calendar lives on PublicDocket, our meeting calendar. One tap there, no account.</p>'+rows+'</div>'; }
+
 /* ---------- Home: top stories ----------
    The weekly load re-chooses these: WEEK_TOP_IDS names the current week's
    three highest-impact facilities; anything missing falls back to ranking
@@ -3552,6 +3575,7 @@ var VIEW_IDS=["view-home","view-map","view-week","view-archive","view-topic","vi
 var currentView="home", mapShownOnce=false;
 function showView(name,param,section){
   currentView=name;
+  document.body.classList.toggle("map-screen",name==="map");
   VIEW_IDS.forEach(function(id){ var el=document.getElementById(id); if(el) el.hidden=(id!=="view-"+name); });
   document.querySelectorAll(".nav-links a").forEach(function(a){
     var act=false;
@@ -3749,9 +3773,9 @@ document.addEventListener("keydown",function(e){
   var SNAPS=["peek","half","full"];
   function snapHeight(name){
     var vh=window.innerHeight;
-    if(name==="peek") return 104;
-    if(name==="full") return Math.max(240,vh-126);
-    return Math.round(vh*0.52);
+    if(name==="peek") return 54;
+    if(name==="full") return Math.round(vh*0.92);
+    return Math.round(vh*0.55);
   }
   function setSnap(name,skipRefresh){
     if(!col) return;
@@ -3774,16 +3798,17 @@ document.addEventListener("keydown",function(e){
       if(!drag) return;
       var dy=drag.y-e.clientY;
       if(Math.abs(dy)>4) drag.moved=true;
-      var maxH=Math.max(260,window.innerHeight-110);
-      var h=Math.min(maxH,Math.max(120,drag.h+dy));
+      var maxH=Math.round(window.innerHeight*0.92);
+      var h=Math.min(maxH,Math.max(54,drag.h+dy));
       col.style.height=h+"px";
     });
     function endDrag(e){
       if(!drag) return;
       var wasDrag=drag.moved, d=drag; drag=null;
       col.classList.remove("dragging");
-      if(!wasDrag){ /* a tap toggles peek <-> half */
-        setSnap(col.getAttribute("data-snap")==="peek"?"half":"peek");
+      if(!wasDrag){ /* tap cycles peek -> half -> full -> peek */
+        var cur=col.getAttribute("data-snap")||"peek";
+        setSnap(cur==="peek"?"half":cur==="half"?"full":"peek");
         return;
       }
       var h=col.getBoundingClientRect().height, best="half", bestD=1e9;
@@ -3794,7 +3819,7 @@ document.addEventListener("keydown",function(e){
     handle.addEventListener("pointercancel",function(){ drag=null; col.classList.remove("dragging"); col.style.height=""; });
     handle.addEventListener("keydown",function(e){
       var cur=col.getAttribute("data-snap")||"half", i=SNAPS.indexOf(cur);
-      if(e.key==="Enter"||e.key===" "){ e.preventDefault(); setSnap(cur==="peek"?"half":"peek"); }
+      if(e.key==="Enter"||e.key===" "){ e.preventDefault(); setSnap(cur==="peek"?"half":cur==="half"?"full":"peek"); }
       else if(e.key==="ArrowUp"){ e.preventDefault(); setSnap(SNAPS[Math.min(2,i+1)]); }
       else if(e.key==="ArrowDown"){ e.preventDefault(); setSnap(SNAPS[Math.max(0,i-1)]); }
     });
@@ -3802,7 +3827,7 @@ document.addEventListener("keydown",function(e){
     var sHead=document.getElementById("sheetHead");
     if(sHead) sHead.addEventListener("click",function(){ if(isMobile()&&col.getAttribute("data-snap")==="peek") setSnap("half"); });
     var sCount=document.getElementById("sheetCount");
-    function updCount(){ if(!sCount) return; var n=document.querySelectorAll("#cards .card").length; sCount.textContent=n?n+" places":""; }
+    function updCount(){ if(!sCount) return; var n=document.querySelectorAll("#cards .card").length; if(n) sCount.textContent=n+" places"; }
     updCount();
     var cardsEl=document.getElementById("cards");
     if(cardsEl&&window.MutationObserver) new MutationObserver(updCount).observe(cardsEl,{childList:true});
@@ -4181,5 +4206,503 @@ if (window.innerWidth < 560) { var _si = document.getElementById("rdSearchInput"
     } else if(tries>40){ clearInterval(iv); }
   },500);
 })();
-</script></body>
+</script><style id="fix2-2026-12-10">
+
+#app{opacity:1;transform:none;transition:none}
+.card,.lcard,.news-item,.tl-item,.panel-inner,.glance-card,.follow-panel{animation:none!important;transition:border-color .2s ease}
+.chip,.vt-btn,.rd-tile,.sheet-row{transition:none}
+.map-legend,.how-overlay{backdrop-filter:none;-webkit-backdrop-filter:none}
+.map-legend{background:rgba(255,254,251,.98)}
+#siteFooter{box-shadow:none;clip-path:none}
+.sheet-scroll,.toolbar-top .chips,.fs-chip-slot .chips{-webkit-overflow-scrolling:auto}
+
+.site-nav{transform:translateZ(0);isolation:isolate;box-shadow:0 2px 10px rgba(4,16,31,.35)}
+.tabbar{transform:translateZ(0)}
+
+.more-sheet{max-height:86svh;animation:none}
+.map-card{max-height:62svh}
+@media (max-width:1023px){
+  .map-split #map{height:58svh}
+  .map-listcol{height:52svh}
+  .map-listcol[data-snap="half"]{height:52svh}
+  .map-listcol[data-snap="full"]{height:calc(100svh - 126px)}
+  html{scroll-behavior:auto}
+}
+
+.sheet-group{position:relative;z-index:1;background:#fff;padding:10px 0 6px;margin:10px 8px 2px}
+.sheet-scroll{overscroll-behavior:contain}
+
+#view-home{padding-bottom:96px}
+.rd-lead{overflow-wrap:break-word}
+.rd-meta .rd-src{overflow-wrap:anywhere}
+.rd-search{box-shadow:0 0 0 1px rgba(6,26,51,.45),0 4px 14px rgba(1,8,20,.35)}
+
+@media (max-width:899px){
+  .rd-tiles{scroll-padding-left:16px;padding-right:16px}
+  .rd-tile{flex:0 0 min(118px,calc((100vw - 84px)/3.3))}
+}
+
+@media (max-width:899px){
+  #view-map .toolbar{padding:8px 14px 4px}
+  #view-map .search-wrap{margin-bottom:10px}
+  #view-map .toolbar-top{gap:8px}
+  #view-map .map-split{padding:0}
+  #view-map .map-split .layout{padding:0 14px 6px}
+  
+  #view-map .toolbar-top .chips{scroll-snap-type:x proximity;padding-right:14px}
+  #view-map .toolbar-top .chips .chip{scroll-snap-align:start}
+  #view-map .toolbar-top .chips::after{content:"";flex:0 0 2px}
+  
+  #view-map .sheet-handle{display:flex;min-height:52px;padding:10px 0 6px}
+  #view-map .map-listcol[data-snap="peek"]{height:58px}
+  #view-map .map-listcol[data-snap="peek"] .sheet-scroll{display:none}
+  
+  .otr-basemap-toggle button,.otr-fullscreen-toggle button,.otr-map-nav button{min-height:44px;padding:8px 12px;font-size:13.5px}
+  .leaflet-top.leaflet-right{right:6px;top:6px}
+  .leaflet-bottom.leaflet-left{left:6px}
+  .town-label span{font-size:11px;letter-spacing:.04em}
+  
+  #sheetHead .sheet-count{display:none}
+}
+
+@media (max-width:899px){
+  #view-map .map-legend{bottom:calc(76px + env(safe-area-inset-bottom))}
+  #view-map .leaflet-bottom{margin-bottom:calc(66px + env(safe-area-inset-bottom))}
+  #view-map .leaflet-top{margin-top:10px}
+  #view-map .toolbar{padding-bottom:0}
+  #view-map .map-split .layout{padding-top:0}
+  #view-map #map{margin-top:0}
+}
+</style>
+
+<style id="fix2-round2-2026-12-10">
+@media (max-width:1023px){
+  /* Demote round-1 forced layers (WKWebView tile budget) */
+  .site-nav{transform:none;isolation:auto;box-shadow:none}
+  .tabbar{transform:none}
+  /* overflow-x:clip on html breaks sticky/repaint in WKWebView; clip the app wrapper instead */
+  html,body{overflow-x:visible}
+  #app{overflow-x:clip}
+  /* Flatten paint-heavy surfaces */
+  .rd-masthead,.rd-lead,.rd-sponsor{background:var(--rd-navy-900)}
+  .rd-search{box-shadow:none;border:1px solid var(--rd-line)}
+  .rd-search:focus-within{box-shadow:0 0 0 2px var(--rd-gold)}
+  .rd-plate{box-shadow:none}
+  .rd-suggest{box-shadow:0 4px 12px rgba(1,8,20,.25)}
+  .rd-scene{opacity:1;margin:20px 0 0}
+  .rd-btn-gold:hover{filter:none}
+  /* No transitions on touch: hover transitions promote layers mid-scroll */
+  *,*::before,*::after{transition:none!important}
+  /* Map: clip panes at every ancestor; second strip cannot paint outside */
+  #view-map .map-split,#view-map .layout{overflow-x:clip}
+  #view-map .map-wrap{overflow:hidden;isolation:isolate}
+  #view-map #map{position:relative;overflow:hidden;contain:paint}
+  /* Legend back to top-left, compact; bottom-left belongs to Whole county/Near me */
+  #view-map .map-legend{top:10px;bottom:auto;left:10px;padding:8px 10px;max-width:190px}
+  #view-map .map-legend-title,#view-map .map-legend-note{display:none}
+  #view-map .leaflet-bottom{margin-bottom:0}
+  #view-map .leaflet-bottom.leaflet-left{bottom:calc(124px + env(safe-area-inset-bottom))}
+  #view-map .leaflet-bottom.leaflet-right{bottom:calc(124px + env(safe-area-inset-bottom))}
+  /* Chips: no snap (snap-align:start kept last chip from resting fully in view);
+     end padding inside scroll content so Money & Contracts reveals whole */
+  #view-map .toolbar-top .chips{scroll-snap-type:none;padding-right:28px}
+  #view-map .toolbar-top .chips .chip{scroll-snap-align:none}
+  #view-map .toolbar-top .chips .chip:last-child{margin-right:14px}
+}
+</style>
+
+<style id="fix2-round3-2026-12-10">
+@media (max-width:1023px){
+  /* Width discipline: map view can never exceed the phone */
+  #view-map{max-width:100vw;overflow-x:clip}
+  #view-map .map-split,#view-map .layout,#view-map .glance,
+  #view-map #sheetHead,#view-map .toolbar{max-width:100%;box-sizing:border-box}
+  #view-map .layout{grid-template-columns:minmax(0,1fr)}
+  #view-map .layout>*{min-width:0}
+  #view-map .glance{padding-left:14px;padding-right:14px}
+  #view-map .glance-grid{grid-template-columns:minmax(0,1fr)}
+  /* sheetHead is inside .map-split, not a direct child: the old
+     #view-map>#sheetHead padding rule never applied */
+  #view-map #sheetHead{padding:18px 14px 4px;flex-wrap:wrap}
+  #view-map #sheetHead h3{flex:0 1 auto;min-width:0}
+  #view-map #sheetHead span{flex:1 1 160px;min-width:0;text-align:right}
+  #view-map .search-box{min-width:0}
+  #view-map .toolbar-top .chips{max-width:100%}
+}
+@media (max-width:899px){
+  /* Structural clip: wrapper owns the box, #map fills it absolutely.
+     Leaflet panes cannot paint outside the wrapper bounds. */
+  #view-map .map-wrap{position:relative;height:58svh;min-height:340px;
+    width:100%;overflow:hidden;contain:strict;isolation:isolate}
+  #view-map #map{position:absolute;inset:0;width:100%;height:100%!important;
+    min-height:0;overflow:hidden}
+  #view-map .map-foot{display:none}
+  #view-map .map-legend{display:none}
+  body.map-fullscreen .map-wrap{height:auto;contain:none}
+  body.map-fullscreen .map-wrap #map{position:absolute;inset:0;height:100%!important}
+  /* One control stack, clear zones, nothing overlapping:
+     legend top-left, Satellite/Full top-right,
+     County/Near me bottom-left, zoom bottom-right.
+     Bottom controls sit 66px up: clear of the 58px peek sheet. */
+  #view-map .leaflet-top.leaflet-left{top:8px;left:8px}
+  #view-map .leaflet-top.leaflet-right{top:8px;right:8px;margin-top:0}
+  #view-map .leaflet-bottom.leaflet-left{bottom:66px;left:8px}
+  #view-map .leaflet-bottom.leaflet-right{bottom:66px;right:8px}
+  #view-map .leaflet-left .leaflet-control{margin-left:0}
+  #view-map .leaflet-right .leaflet-control{margin-right:0}
+  #view-map .leaflet-top .leaflet-control{margin-top:0}
+  #view-map .leaflet-bottom .leaflet-control{margin-bottom:0}
+  #view-map .map-legend-line{font-size:12px;padding:5px 9px;border-radius:999px}
+  #view-map .otr-basemap-toggle button,
+  #view-map .otr-fullscreen-toggle button,
+  #view-map .otr-map-nav button{min-height:40px;padding:7px 11px;
+    font-size:13px;gap:5px;box-shadow:0 1px 5px rgba(4,16,31,.25)}
+  #view-map .otr-map-nav{gap:6px}
+  #view-map .leaflet-control-attribution{font-size:9px;background:rgba(255,255,255,.75)}
+  /* Label declutter: Beverly Beach + Marineland off on phone,
+     remaining three smaller and pushed into open space */
+  #view-map .town-beverly-beach,#view-map .town-marineland{display:none}
+  #view-map .town-label span{font-size:10.5px;letter-spacing:.03em}
+  #view-map .town-palm-coast span{transform:translate(calc(-50% - 54px),calc(-50% + 46px))!important}
+  #view-map .town-flagler-beach span{transform:translate(calc(-50% - 12px),calc(-50% + 50px))!important}
+  #view-map .town-bunnell span{transform:translate(-50%,calc(-50% + 28px))!important}
+}
+</style>
+
+<script>
+/* Map Screen (Product spec Dec 10): on phone the count head and glance
+   cards live inside the pull-up sheet, below the facility cards.
+   Desktop DOM is untouched. Masthead height feeds the floating toolbar. */
+(function(){
+  function assemble(){
+    if(window.innerWidth>1023) return;
+    var scroll=document.getElementById("sheetScroll");
+    var head=document.getElementById("sheetHead");
+    var glance=document.querySelector("#view-map .glance");
+    var sugg=scroll?scroll.querySelector(".rd-sugg"):null;
+    if(scroll&&head&&head.parentNode!==scroll) scroll.insertBefore(head,scroll.firstChild);
+    if(scroll&&glance&&glance.parentNode!==scroll){
+      if(sugg) scroll.insertBefore(glance,sugg); else scroll.appendChild(glance);
+    }
+    var mast=document.querySelector("#view-map .topbar");
+    if(mast) document.documentElement.style.setProperty("--mast-h",mast.offsetHeight+"px");
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",assemble);
+  else assemble();
+  window.addEventListener("resize",assemble);
+  window.addEventListener("hashchange",function(){ setTimeout(assemble,60); });
+})();
+</script>
+
+<style id="map-screen-2026-12-10">
+@media (max-width:1023px){
+  /* Scroll lock: engages only while Map tab active (body.map-screen
+     toggled in showView on every route change) */
+  body.map-screen{overflow:hidden;height:100dvh;overscroll-behavior:none;
+    padding-bottom:0!important}
+  html:has(body.map-screen){overflow:hidden}
+  /* Fixed screen between masthead and tab bar */
+  #view-map{position:fixed;left:0;right:0;top:0;
+    bottom:calc(58px + env(safe-area-inset-bottom));
+    display:flex;flex-direction:column;overflow:hidden;max-width:100vw;z-index:900}
+  #view-map[hidden]{display:none!important}
+  #view-map .topbar{flex:0 0 auto}
+  /* Floating search pill + chips over the map */
+  #view-map .toolbar{position:absolute;left:8px;right:8px;
+    top:calc(var(--mast-h,52px) + 8px);z-index:960;padding:0;
+    pointer-events:none;background:transparent}
+  #view-map .toolbar>*{pointer-events:auto}
+  #view-map .search-wrap{margin-bottom:8px}
+  #view-map .search-box{background:#fff;border-radius:999px;
+    box-shadow:0 1px 2px rgba(10,35,66,.06),0 6px 18px rgba(4,16,31,.22);
+    min-height:52px}
+  #view-map .toolbar-top{gap:8px}
+  #view-map .toolbar-top .chips{flex:1 1 100%;padding:2px 2px 6px}
+  #view-map .toolbar-top .chip{background:#fff;min-height:44px;
+    box-shadow:0 1px 2px rgba(10,35,66,.06)}
+  #view-map .view-toggle{display:none}
+  #view-map .toolbar .legend{display:none}
+  #view-map .search-results{max-height:46dvh;overflow-y:auto}
+  /* Map fills the rest, hard-clipped */
+  #view-map .map-split{flex:1 1 auto;position:relative;min-height:0;padding:0}
+  #view-map .layout{position:absolute;inset:0;padding:0}
+  #view-map .map-wrap{position:absolute;inset:0;height:auto;min-height:0;
+    width:100%;overflow:hidden;contain:strict;isolation:isolate;border:0}
+  #view-map #map{position:absolute;inset:0;width:100%;height:100%!important;
+    min-height:0;overflow:hidden}
+  #view-map #detailPanel{display:none}
+  #view-map .listview{position:absolute;inset:0;top:calc(var(--mast-h,52px) + 118px);
+    overflow-y:auto;background:var(--off);z-index:940;padding:0 14px 24px}
+  /* Controls overlay, >=48px, clear of sheet peek (18dvh) */
+  #view-map .leaflet-top.leaflet-right{top:calc(var(--mast-h,52px) + 118px);right:8px}
+  #view-map .leaflet-bottom.leaflet-left{bottom:calc(18dvh + 12px);left:8px}
+  #view-map .leaflet-bottom.leaflet-right{bottom:calc(18dvh + 12px);right:8px}
+  #view-map .otr-basemap-toggle button,
+  #view-map .otr-fullscreen-toggle button,
+  #view-map .otr-map-nav button{min-height:48px;padding:10px 14px;font-size:14px}
+  #view-map .leaflet-control-zoom a{width:48px;height:48px;line-height:48px}
+  /* Pull-up sheet: peek 18 / half 55 / full 92 */
+  #view-map .map-listcol{position:fixed;left:0;right:0;
+    bottom:calc(58px + env(safe-area-inset-bottom));z-index:950;
+    background:var(--off);border-top:1px solid var(--gold2);
+    border-radius:18px 18px 0 0;box-shadow:0 -8px 28px rgba(4,16,31,.28);
+    display:flex;flex-direction:column;max-height:92dvh}
+  #view-map .map-listcol[data-snap="peek"]{height:18dvh}
+  #view-map .map-listcol[data-snap="half"]{height:55dvh}
+  #view-map .map-listcol[data-snap="full"]{height:92dvh}
+  #view-map .sheet-handle{display:flex;align-items:center;justify-content:center;
+    min-height:48px;padding:8px 0 2px;flex:0 0 auto;touch-action:none;cursor:grab}
+  #view-map .sheet-scroll{display:block;flex:1 1 auto;min-height:0;
+    overflow-y:auto;overscroll-behavior:contain}
+  #view-map .map-listcol[data-snap="peek"] .sheet-scroll{overflow:hidden}
+  #view-map .map-listcol[data-snap="peek"] .cards{visibility:visible}
+  #view-map #sheetHead{padding:2px 14px 8px}
+  #view-map .map-listcol .card{min-height:56px}
+  #view-map .glance{padding:18px 14px 8px}
+  /* Place panel opens in the sheet: one panel surface over the list,
+     drawn x returns to the list at its prior snap */
+  #view-map .map-card{position:fixed;left:0;right:0;
+    bottom:calc(58px + env(safe-area-inset-bottom));z-index:970;
+    max-height:55dvh;border-radius:18px 18px 0 0;
+    box-shadow:0 -8px 28px rgba(4,16,31,.32)}
+  body.map-fullscreen #view-map .map-wrap{position:fixed;inset:0;
+    bottom:calc(58px + env(safe-area-inset-bottom));height:auto;contain:none}
+  body.map-fullscreen #view-map .toolbar{display:none}
+}
+</style>
+
+<script>
+/* Map screen round 5: place panel in the sheet. Selection records the
+   list's snap, rises to half (full stays full), opens mapCard; closing
+   returns the list to its prior snap. Pin opens are caught by observing
+   mapCard visibility. */
+(function(){
+  var priorSnap=null, panelOpen=false;
+  function col(){ return document.getElementById("mapListCol"); }
+  function snap(){ var c=col(); return c?c.getAttribute("data-snap")||"peek":"peek"; }
+  function rise(){
+    if(priorSnap===null) priorSnap=snap();
+    if(snap()==="peek"&&window.__sheetSet) window.__sheetSet("half");
+  }
+  window.__openPlaceInSheet=function(slug){
+    rise();
+    var tries=0;
+    (function attempt(){
+      if(window.OTRMapCards&&window.OTRMapCards.openBySlug){ window.OTRMapCards.openBySlug(slug); return; }
+      if(++tries<25) setTimeout(attempt,200);
+    })();
+  };
+  function watch(){
+    var card=document.getElementById("mapCard");
+    if(card&&window.MutationObserver){
+      new MutationObserver(function(){
+        var open=!card.hidden;
+        if(open&&!panelOpen){ panelOpen=true; rise(); }
+        else if(!open&&panelOpen){
+          panelOpen=false;
+          if(priorSnap!==null&&window.__sheetSet) window.__sheetSet(priorSnap);
+          priorSnap=null;
+        }
+      }).observe(card,{attributes:true,attributeFilter:["hidden"]});
+    }
+    var nav=document.querySelector(".site-nav");
+    if(nav&&nav.offsetHeight) document.documentElement.style.setProperty("--nav-h",nav.offsetHeight+"px");
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",watch);
+  else watch();
+  window.addEventListener("resize",watch);
+})();
+</script>
+
+<style id="map-screen-round5-2026-12-10">
+@media (max-width:1023px){
+  /* Bug 6: fixed screen starts below the sticky site-nav masthead,
+     not underneath it */
+  #view-map{top:var(--nav-h,61px)}
+  /* Bug 1: peek blank — round-1 display:none on peek sheet-scroll
+     outranked the map-screen layer; count was hidden phone too */
+  #view-map .map-listcol[data-snap="peek"] .sheet-scroll{display:block;overflow:hidden}
+  #view-map #sheetHead .sheet-count{display:inline}
+  #view-map .map-listcol[data-snap="peek"] #sheetHead span{display:none}
+  #view-map #sheetHead{display:flex;align-items:baseline;gap:8px}
+  #view-map .list-section{padding-top:2px}
+  /* Bug 3: search overlay yields when the sheet is full */
+  #view-map:has(.map-listcol[data-snap="full"]) .toolbar{display:none}
+  /* Bug 7: top-right controls yield at half/full instead of being
+     half-covered by the sheet */
+  #view-map:has(.map-listcol[data-snap="half"]) .leaflet-top.leaflet-right,
+  #view-map:has(.map-listcol[data-snap="full"]) .leaflet-top.leaflet-right{display:none}
+  /* Bug 4: selected chip was white-on-white (floating-chip bg rule
+     outranked the pressed rule); chips row reveals last chip whole */
+  #view-map .toolbar-top .chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+  #view-map .toolbar-top .chips{min-width:0;max-width:100%;box-sizing:border-box}
+  #view-map .toolbar-top .chips::after{content:"";flex:0 0 20px}
+  /* Bug 5: search pill floats — no opaque wrap bar; install banner
+     never covers the map screen */
+  #view-map .search-wrap{background:transparent;border:0;padding:0;margin-bottom:8px}
+  #view-map .search-hint{display:none}
+  body.map-screen .install-banner{display:none!important}
+  /* Bug 7: attribution clears legend/zoom, sits above the peek */
+  #view-map .leaflet-control-attribution{margin-bottom:calc(18dvh + 14px);margin-right:64px}
+  #view-map .map-legend-line{max-width:calc(100vw - 150px);overflow:hidden;text-overflow:ellipsis}
+}
+</style>
+
+<style id="fix2-round6">
+@media (max-width:1023px){
+  #view-map .map-listcol[data-snap="peek"]{height:22dvh}
+  .map-card{padding-left:16px;padding-right:16px}
+}
+</style>
+<style id="cal-handoff">
+a.btn-cal{border-radius:999px;text-decoration:none}
+a.btn-cal .cal-via{font-weight:600;font-size:12px;opacity:.75}
+</style>
+
+<script>
+/* Map concept (approved picture Dec 10): chips live behind the filter
+   button on phone; search placeholder matches the picture; the fixed
+   screen starts exactly under the compact masthead. */
+(function(){
+  function init(){
+    var btn=document.getElementById("filterBtn");
+    var toolbar=document.querySelector("#view-map .toolbar");
+    if(btn&&toolbar&&!btn.dataset.wired){
+      btn.dataset.wired="1";
+      btn.addEventListener("click",function(){
+        var open=toolbar.classList.toggle("filters-open");
+        btn.setAttribute("aria-expanded",open?"true":"false");
+      });
+    }
+    var input=document.getElementById("facilitySearch");
+    if(input&&window.innerWidth<=1023) input.placeholder="Search buildings, boards & topics";
+    var mast=document.querySelector(".rd-masthead");
+    if(mast&&mast.offsetHeight) document.documentElement.style.setProperty("--nav-h",mast.offsetHeight+"px");
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",init);
+  else init();
+  window.addEventListener("resize",init);
+})();
+</script>
+
+<style id="map-concept-2026-12-10">
+@media (max-width:1023px){
+  /* Masthead as pictured: compact navy bar, gold rule, on map tab */
+  body.map-screen .rd-masthead{padding:7px 16px;gap:12px;border-bottom:2px solid #c9a227;background:#0a2342}
+  body.map-screen .rd-mark img{height:40px}
+  body.map-screen .rd-mast-text .rd-name{font-size:17px;letter-spacing:.18em}
+  body.map-screen .rd-mast-text .rd-tagline{font-size:9px;letter-spacing:.22em}
+  /* No week bar on the map screen: map is full-bleed masthead->tab bar */
+  #view-map .topbar{display:none}
+  /* Floating search pill, inset 14, filter button at its end */
+  #view-map .toolbar{left:14px;right:14px;top:12px}
+  #view-map .search-wrap{margin-bottom:0}
+  #view-map .search-box{height:52px;min-height:52px;padding:0 8px 0 18px;gap:10px;
+    box-shadow:0 4px 16px rgba(10,35,66,.25)}
+  #view-map .search-box input{font-size:16px}
+  #view-map .filter-btn{width:40px;height:40px;border-radius:50%;background:#0a2342;
+    border:0;display:grid;place-items:center;flex:none;cursor:pointer;padding:0}
+  /* Chips behind the filter button */
+  #view-map .toolbar-top{display:none;margin-top:10px}
+  #view-map .toolbar.filters-open .toolbar-top{display:block}
+  #view-map .toolbar-top .chips{flex-wrap:wrap;overflow:visible;padding:2px}
+  #view-map .toolbar .legend{display:none}
+  /* Corner controls: small white circles, right stack as pictured.
+     layers 76 / near-me 130 / full-screen 184 / zoom 238 (map coords) */
+  #view-map .leaflet-top.leaflet-right{top:76px;right:14px;display:flex;
+    flex-direction:column;gap:64px}
+  #view-map .leaflet-bottom.leaflet-left{top:130px;bottom:auto;left:auto;right:14px}
+  #view-map .leaflet-bottom.leaflet-right{top:238px;bottom:auto;right:14px}
+  #view-map .leaflet-control{margin:0!important}
+  #view-map .map-legend-line{display:none}
+  #view-map #wholeCountyBtn{display:none}
+  #view-map .otr-basemap-toggle button,
+  #view-map .otr-fullscreen-toggle button,
+  #view-map .otr-map-nav button{width:44px;height:44px;min-height:44px;padding:0;
+    border-radius:50%;background:#fff;color:#0a2342;display:grid;place-items:center;
+    box-shadow:0 3px 12px rgba(10,35,66,.28);border:0}
+  #view-map .otr-basemap-toggle button span,
+  #view-map .otr-fullscreen-toggle button span,
+  #view-map .otr-map-nav button span{display:none}
+  #view-map .otr-map-nav{display:block}
+  /* Slim zoom pill */
+  #view-map .leaflet-control-zoom{width:44px;border-radius:22px;background:#fff;
+    box-shadow:0 3px 12px rgba(10,35,66,.28);overflow:hidden;border:0}
+  #view-map .leaflet-control-zoom a{width:44px;height:40px;line-height:40px;
+    font-size:20px;color:#0a2342;background:#fff;border:0}
+  #view-map .leaflet-control-zoom a+a{border-top:1px solid #e4e6ea}
+  /* Attribution small, above the peek bar */
+  #view-map .leaflet-control-attribution{position:fixed;right:10px;margin:0;
+    bottom:calc(58px + env(safe-area-inset-bottom) + 78px);font-size:10px;
+    color:#44566b;background:rgba(255,255,255,.75);padding:1px 5px;border-radius:4px}
+  /* Controls yield while sheet is up (picture frame 2); search stays */
+  #view-map:has(.map-listcol[data-snap="half"]) .leaflet-top.leaflet-right,
+  #view-map:has(.map-listcol[data-snap="full"]) .leaflet-top.leaflet-right,
+  #view-map:has(.map-listcol[data-snap="half"]) .leaflet-bottom.leaflet-left,
+  #view-map:has(.map-listcol[data-snap="full"]) .leaflet-bottom.leaflet-left,
+  #view-map:has(.map-listcol[data-snap="half"]) .leaflet-bottom.leaflet-right,
+  #view-map:has(.map-listcol[data-snap="full"]) .leaflet-bottom.leaflet-right{display:none}
+  /* Filters open: controls step below the chips */
+  #view-map:has(.toolbar.filters-open) .leaflet-top.leaflet-right{top:196px}
+  #view-map:has(.toolbar.filters-open) .leaflet-bottom.leaflet-left{top:250px}
+  #view-map:has(.toolbar.filters-open) .leaflet-bottom.leaflet-right{top:358px}
+  /* Sheet: white, radius 22, grip as pictured */
+  #view-map .map-listcol{background:#fff;border-top:0;border-radius:22px 22px 0 0;
+    box-shadow:0 -8px 30px rgba(10,35,66,.3)}
+  #view-map .sheet-handle{min-height:24px;padding:10px 0 0}
+  #view-map .sheet-grip{width:44px;height:5px;border-radius:3px;background:#c8d2df}
+  #view-map #sheetHead{display:block;padding:6px 18px 10px;background:transparent}
+  #view-map #sheetHead h3{font-family:Georgia,"Times New Roman",serif;
+    color:#0a2342;font-size:20px;margin:0 0 4px}
+  #view-map #sheetHead .sheet-sub{display:block;color:#5b6b7f;font-size:13.5px;text-align:left}
+  #view-map #sheetHead .sheet-count{display:inline;font-weight:400}
+  #view-map #sheetHead .peek-hint,#view-map #sheetHead .peek-chev{display:none}
+  /* Peek: slim floating bar, inset, count + hint + gold chevron only */
+  #view-map .map-listcol[data-snap="peek"]{left:14px;right:14px;height:54px;
+    bottom:calc(58px + env(safe-area-inset-bottom) + 16px);border-radius:999px;
+    box-shadow:0 6px 20px rgba(10,35,66,.3);overflow:hidden}
+  #view-map .map-listcol[data-snap="peek"] .sheet-handle{position:absolute;inset:0;
+    min-height:0;padding:0;z-index:2}
+  #view-map .map-listcol[data-snap="peek"] .sheet-grip{display:none}
+  #view-map .map-listcol[data-snap="peek"] .sheet-scroll{overflow:hidden}
+  #view-map .map-listcol[data-snap="peek"] #sheetHead{display:flex;align-items:center;
+    gap:10px;height:54px;padding:0 20px}
+  #view-map .map-listcol[data-snap="peek"] #sheetHead h3{display:none}
+  #view-map .map-listcol[data-snap="peek"] #sheetHead .sheet-sub{display:block;font-size:0;flex:0 0 auto}
+  #view-map .map-listcol[data-snap="peek"] #sheetHead .sheet-count{
+    font-weight:700;color:#0a2342;font-size:16px}
+  #view-map .map-listcol[data-snap="peek"] #sheetHead .peek-hint{display:block;
+    color:#5b6b7f;font-size:14px;flex:1;text-align:left;white-space:nowrap}
+  #view-map .map-listcol[data-snap="peek"] #sheetHead .peek-chev{display:block;flex:none}
+  #view-map .map-listcol[data-snap="peek"] .sheet-count:after{content:none}
+  #view-map .map-listcol[data-snap="peek"] .cards,
+  #view-map .map-listcol[data-snap="peek"] .glance,
+  #view-map .map-listcol[data-snap="peek"] .rd-sugg{display:none}
+  /* Facility rows as pictured: ring dot, name, body-city, gold chevron */
+  #view-map .cards{padding:0 18px}
+  #view-map .card-cell{border-top:1px solid #eceff3}
+  #view-map .card{display:grid;grid-template-columns:14px 1fr auto;column-gap:12px;align-items:center;width:100%;text-align:left;
+    background:none;border:0;border-radius:0;box-shadow:none;padding:13px 2px;
+    min-height:56px;cursor:pointer;font-family:inherit}
+  #view-map .card .ic{width:14px;height:14px;border-radius:50%;flex:none;
+    background:#c9a227;border:3px solid #fff;box-shadow:0 0 0 1.5px #c9a227;padding:0}
+  #view-map .card.is-quiet .ic{background:#b9c4d2;box-shadow:0 0 0 1.5px #b9c4d2}
+  #view-map .card .ic svg{display:none}
+  #view-map .card-top{display:block;grid-column:2}
+  #view-map .card h4{font-family:var(--rd-sans);font-size:16px;font-weight:700;color:#0a2342;margin:0}
+  #view-map .card .badge,#view-map .card p,#view-map .card .money-amount,
+  #view-map .card .status-label,#view-map .card .card-src,#view-map .card .addr,
+  #view-map .report-link{display:none}
+  #view-map .card-sub{display:block;grid-column:2;color:#5b6b7f;font-size:13.5px;margin-top:1px}
+  #view-map .card::after{content:"›";grid-column:3;grid-row:1/3;color:#c9a227;font-size:18px}
+  /* Place panel in sheet: white, radius 22 */
+  #view-map .map-card{background:#fff;border-radius:22px 22px 0 0}
+}
+@media (min-width:1024px){
+  .filter-btn{display:none}
+  .card-sub{display:none}
+  #sheetHead .peek-hint,#sheetHead .peek-chev{display:none}
+}
+</style>
+</body>
 </html>
