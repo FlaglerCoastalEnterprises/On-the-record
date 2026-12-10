@@ -38,92 +38,92 @@
   }
  },
  "topicNextMeeting": {
-  "meetings": "Mon Dec 7, 9 a.m. — County Commission",
-  "money": "Mon Dec 7, 9:30 a.m. — fire-rescue assessment hearing",
-  "development": "Tue Dec 8, 9 a.m. — Palm Coast City Council workshop",
-  "safety": "Mon Dec 7, 9:30 a.m. — fire-rescue assessment hearing",
+  "meetings": "Thu Dec 10, 5:30 p.m. — Flagler Beach City Commission regular meeting",
+  "money": "Thu Dec 10, 5:30 p.m. — Flagler Beach City Commission regular meeting",
+  "development": "Thu Dec 10, 5:30 p.m. — Flagler Beach City Commission regular meeting",
+  "safety": "Thu Dec 10, 5:30 p.m. — Flagler Beach City Commission regular meeting",
   "schools": "Tue Jan 12, 2027, 3 p.m. — School Board agenda workshop",
   "community": "Library Board of Trustees — monthly, date not yet posted"
  },
  "keyDates": {
   "meetings": [
    {
-    "date": "Mon Dec 7",
-    "time": "9 a.m.",
+    "date": "Thu Dec 10",
+    "time": "5:30 p.m.",
+    "title": "Flagler Beach City Commission — regular meeting",
+    "follow": "Flagler Beach Commission Dec 10"
+   },
+   {
+    "date": "Mon Dec 14",
+    "time": "5 p.m.",
     "title": "County Commission — regular meeting",
-    "follow": "County Commission Dec 7"
+    "follow": "County Commission Dec 14"
    },
    {
-    "date": "Mon Dec 7",
-    "time": "9:30 a.m.",
-    "title": "County Commission — public hearing, fire-rescue assessments",
-    "follow": "Fire-rescue assessment hearing Dec 7"
-   },
-   {
-    "date": "Tue Dec 8",
-    "time": "9 a.m.",
-    "title": "Palm Coast City Council — workshop",
-    "follow": "Palm Coast City Council workshop Dec 8"
+    "date": "Mon Dec 14",
+    "time": "7 p.m.",
+    "title": "Bunnell City Commission — regular meeting",
+    "follow": "Bunnell City Commission Dec 14"
    }
   ],
   "money": [
    {
-    "date": "Mon Dec 7",
-    "time": "9:30 a.m.",
-    "title": "Public hearing — fire-rescue assessments",
-    "follow": "Fire-rescue assessment hearing Dec 7"
+    "date": "Thu Dec 10",
+    "time": "5:30 p.m.",
+    "title": "Flagler Beach City Commission — regular meeting",
+    "follow": "Flagler Beach Commission Dec 10"
    },
    {
-    "date": "Mon Dec 7",
-    "time": "9 a.m.",
+    "date": "Mon Dec 14",
+    "time": "5 p.m.",
     "title": "County Commission — regular meeting",
-    "follow": "County Commission Dec 7"
+    "follow": "County Commission Dec 14"
    },
    {
-    "date": "Tue Dec 8",
-    "time": "9 a.m.",
-    "title": "Palm Coast City Council — workshop",
-    "follow": "Palm Coast City Council workshop Dec 8"
+    "date": "Mon Dec 14",
+    "time": "7 p.m.",
+    "title": "Bunnell City Commission — regular meeting",
+    "follow": "Bunnell City Commission Dec 14"
    }
   ],
   "development": [
    {
-    "date": "Tue Dec 8",
-    "time": "9 a.m.",
-    "title": "Palm Coast City Council — workshop",
-    "follow": "Palm Coast City Council workshop Dec 8"
-   },
-   {
-    "date": "Tue Dec 8",
-    "time": "6 p.m.",
-    "title": "County Planning and Development Board — regular meeting",
-    "follow": "Planning and Development Board Dec 8"
-   },
-   {
     "date": "Thu Dec 10",
     "time": "5:30 p.m.",
     "title": "Flagler Beach City Commission — regular meeting",
     "follow": "Flagler Beach Commission Dec 10"
+   },
+   {
+    "date": "Mon Dec 14",
+    "time": "7 p.m.",
+    "title": "Bunnell City Commission — regular meeting",
+    "follow": "Bunnell City Commission Dec 14"
+   },
+   {
+    "date": "Tue Dec 15",
+    "time": "9 a.m.",
+    "title": "Palm Coast City Council — business meeting",
+    "follow": "Palm Coast City Council Dec 15"
    }
   ],
   "safety": [
    {
-    "date": "Mon Dec 7",
-    "time": "9:30 a.m.",
-    "title": "Public hearing — fire-rescue assessments",
-    "follow": "Fire-rescue assessment hearing Dec 7"
-   },
-   {
-    "date": "Mon Dec 7",
-    "time": "9 a.m.",
-    "title": "County Commission — regular meeting",
-    "follow": "County Commission Dec 7"
-   },
-   {
     "date": "Thu Dec 10",
     "time": "5:30 p.m.",
     "title": "Flagler Beach City Commission — regular meeting",
     "follow": "Flagler Beach Commission Dec 10"
+   },
+   {
+    "date": "Mon Dec 14",
+    "time": "5 p.m.",
+    "title": "County Commission — regular meeting",
+    "follow": "County Commission Dec 14"
+   },
+   {
+    "date": "Mon Dec 14",
+    "time": "7 p.m.",
+    "title": "Bunnell City Commission — regular meeting",
+    "follow": "Bunnell City Commission Dec 14"
    }
   ],
   "schools": [
@@ -132,6 +132,12 @@
     "time": "3 p.m.",
     "title": "School Board — agenda workshop",
     "follow": "School Board workshop Jan 12"
+   },
+   {
+    "date": "Tue Jan 26, 2027",
+    "time": "1 p.m.",
+    "title": "School Board — information workshop",
+    "follow": "School Board workshop Jan 26"
    },
    {
     "date": "Tue Jan 26, 2027",

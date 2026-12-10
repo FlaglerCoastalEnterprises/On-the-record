@@ -13,6 +13,27 @@
  "shareLine": "Flagler Beach City Commission meets Thu Dec. 10, 5:30 p.m. — the only December meeting. The Holiday at the Beach ran Dec. 4–5.",
  "meetings": [
   {
+   "date": "2027-02-11",
+   "time": "5:30 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "5:30 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "5:30 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglerbeach-fl.municodemeetings.com/"
+  },
+  {
    "date": "2026-12-10",
    "time": "5:30 p.m.",
    "title": "Regular meeting",

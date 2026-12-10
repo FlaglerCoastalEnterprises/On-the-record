@@ -13,6 +13,13 @@
  "shareLine": "The County Commission meets Mon Dec. 7, 9 a.m. — the adoption hearing for the Flagler 2050 plan leads the agenda, with a 9:30 a.m. hearing on fire-rescue assessments and an alcohol-hours ordinance also on the agenda.",
  "meetings": [
   {
+   "date": "2027-02-01",
+   "time": "9:00 a.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://flaglercofl.portal.civicclerk.com/"
+  },
+  {
    "date": "2027-01-25",
    "time": "3:00 p.m.",
    "title": "Workshop",
