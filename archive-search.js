@@ -45,19 +45,19 @@
   };
 
   var BUDGET_RECORDS = [
-    { type: "Budget", title: "Flagler County budget, 2026–27 — $333,288,593 adopted",
+    { type: "Budget", title: "Flagler County budget, 2026–27 — $333,288,593 adopted (all funds)",
       meta: "Flagler County Commission · Resolution 2026-53 · Adopted Sep. 14, 2026",
       text: "Adopted total $333,288,593 · Millage 8.0698 · Amendments and spending so far, with the gaps labeled, on the Follow the Money page.",
       href: "/budget" },
-    { type: "Budget", title: "Palm Coast budget, 2026–27 — $533,947,885 adopted",
+    { type: "Budget", title: "Palm Coast budget, 2026–27 — $533,947,885 adopted (all funds)",
       meta: "Palm Coast City Council · Resolution 2026-125 · Adopted Sep. 23, 2026",
       text: "Adopted total $533,947,885 · General Fund $88,006,917 · Millage 4.1387, at the rolled-back rate · Amendments and spending so far on the Follow the Money page.",
       href: "/budget" },
-    { type: "Budget", title: "Bunnell budget, 2026–27 — $43,209,475 adopted",
+    { type: "Budget", title: "Bunnell budget, 2026–27 — $43,209,475 adopted (all funds)",
       meta: "Bunnell City Commission · Resolution 2026-15 · Adopted Sep. 28, 2026",
       text: "Adopted total $43,209,475 · General Fund $9,471,027 · Millage 7.93 · Amendments and spending so far, with the gaps labeled, on the Follow the Money page.",
       href: "/budget" },
-    { type: "Budget", title: "Flagler Beach budget, 2026–27 — $44,493,404 adopted",
+    { type: "Budget", title: "Flagler Beach budget, 2026–27 — $44,493,404 adopted (all funds)",
       meta: "Flagler Beach City Commission · Resolution 2026-69 · Adopted Sep. 24, 2026",
       text: "Adopted total $44,493,404 · General Fund $16,197,955 · Millage 5.4500 · Amendments and spending so far, with the gaps labeled, on the Follow the Money page.",
       href: "/budget" }

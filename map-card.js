@@ -305,6 +305,7 @@
       html += section("Stories from the record", stories || "<p>No stories on the record for this place yet.</p>", false);
       if (card.meetsHtml) html += section("About this place", '<div class="mc-meets">' + card.meetsHtml + "</div>", false);
     }
+    html += '<div class="rd-sugg-slot" data-sugg data-context="place:' + esc(pin.slug) + '"><div class="rd-sugg-doors"><button type="button" class="rd-sugg-door" data-door="correction">Report a correction</button><button type="button" class="rd-sugg-door" data-door="tip">Send a tip</button><button type="button" class="rd-sugg-door" data-door="suggestion">Make a suggestion</button></div></div>';
     body.innerHTML = html;
     wireSections();
     fillRecordFooters();
