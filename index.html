@@ -433,23 +433,27 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
   <nav class="rd-tiles" aria-label="Sections">
   <a class="rd-tile rd-tile-news" href="#this-week">
     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="15" height="16" rx="2"/><path d="M18 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M6.5 8h8M6.5 12h8M6.5 16h5"/></svg>
-    <span>News</span>
+    <span>News</span><small class="rd-tile-desc">What changed this week</small>
   </a>
   <a class="rd-tile" href="#/archive">
     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8L19.5 8v13.5h-13.5z"/><path d="M13.5 2.5v6h6"/><circle cx="12.2" cy="14.6" r="2.7"/><path d="m10.6 16.9-1 3.4 2.6-1.5 2.6 1.5-1-3.4"/></svg>
-    <span>Public Records</span>
+    <span>Public Records</span><small class="rd-tile-desc">Documents, sourced</small>
   </a>
   <a class="rd-tile" href="#/map">
     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V10h8v11"/><path d="M2.5 21h19"/><path d="M8 10V4h12"/><path d="M8 4l5 6"/><path d="M17.5 4v5"/><path d="M15.8 9h3.4v3h-3.4z"/><path d="M6.8 13.5h.01M9.2 13.5h.01M6.8 16.5h.01M9.2 16.5h.01"/></svg>
-    <span>Development</span>
+    <span>Development</span><small class="rd-tile-desc">What’s being built</small>
   </a>
   <a class="rd-tile" href="#/partner">
     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7l1.2-3h13.6L20 7"/><path d="M4 7h16v3a2.7 2.7 0 0 1-5.3 0A2.7 2.7 0 0 1 9.4 10 2.7 2.7 0 0 1 4 10z"/><path d="M5.5 13.5V21h13v-7.5"/></svg>
-    <span>Local Business</span>
+    <span>Local Business</span><small class="rd-tile-desc">Openings &amp; permits</small>
   </a>
-  <a class="rd-tile" href="/links">
+  <a class="rd-tile rd-tile-community" href="/links">
     <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 15.2c2.3.3 4.2 1.9 4.8 4.8"/></svg>
     <span>Community</span>
+  </a>
+  <a class="rd-tile rd-tile-meetings" href="#/week">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+    <span>Meetings</span><small class="rd-tile-desc">Agendas &amp; outcomes</small>
   </a>
 </nav>
   <section class="rd-section" id="this-week">
@@ -594,7 +598,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
 <section class="glance" aria-label="This week at a glance">
   <div class="eyebrow">This week at a glance — Dec 7–13</div>
   <div class="glance-grid">
-    <div class="glance-card" id="glanceBoards"><div class="num" id="statBoards">5<small> meetings this week</small></div><h4>Meetings this week</h4><p>The County Commission met Mon Dec 7, Palm Coast City Council held a workshop Tue Dec 8, the School Board held an agenda workshop at 1 p.m. and a regular meeting at 6 p.m. Tue Dec 8, the Planning Board met Tue Dec 8, and Flagler Beach City Commission meets Thu Dec 10. Bunnell does not meet this week; its next meeting is Mon Dec 14.</p></div>
+    <div class="glance-card" id="glanceBoards"><div class="num" id="statBoards">6<small> meetings this week</small></div><h4>Meetings this week</h4><p>The County Commission met Mon Dec 7, Palm Coast City Council held a workshop Tue Dec 8, the School Board held an agenda workshop at 1 p.m. and a regular meeting at 6 p.m. Tue Dec 8, the Planning Board met Tue Dec 8, and Flagler Beach City Commission meets Thu Dec 10. Bunnell does not meet this week; its next meeting is Mon Dec 14.</p></div>
     <div class="glance-card" id="glanceFacilities"><div class="num" id="statFacilities">47</div><h4>Facilities mapped</h4><p>Every major public building in the county gets a living page — gold where news happened, gray where it was quiet.</p></div>
     <a class="glance-card" id="glanceReturned" href="#building=flagler-county-sheriffs-office"><div class="num" id="statReturned">$4<small>M</small></div><h4>Returned to the county</h4><p>The Sheriff's Office returned $4 million in unspent funds to the county — money left over from its federal ICE detention contracts.</p><span class="glance-src">Source: FlaglerLive, Nov. 23, 2026</span></a>
     <a class="glance-card" id="glanceAmendment" href="#building=government-services-building"><div class="num" id="statAmendment">About $60<small>M</small></div><h4>Amendment 3 cuts</h4><p>The county faces 'cataclysmic' cuts of about $60 million — plus layoffs and potential new fees and taxes. A special taxing district for policing is being explored.</p><span class="glance-src">Reported by Pierre Tristam, FlaglerLive, Nov. 10, 2026</span></a>
@@ -1301,18 +1305,20 @@ function moneyDisplayHTML(f){ return moneyFigureText(f)+' <small>· '+moneyLabel
 function renderGlance(){
   // Facilities mapped — the real facility count.
   setGlanceStat("glanceFacilities","statFacilities",FACILITIES.length>0?String(FACILITIES.length):null);
-  // Boards met — boards with a regular cadence in MEETS (one <strong>Meets:</strong>
-  // line per board) vs. boards whose timeline records a meeting held on a day of
-  // the loaded week (Dec 7–13).
-  var boardsTotal=0;
-  for(var mid in MEETS){ var mm=String(MEETS[mid]).match(/<strong>Meets:<\/strong>/g); if(mm) boardsTotal+=mm.length; }
-  var met=0;
-  FACILITIES.forEach(function(f){
-    var held=false;
-    (f.timeline||[]).forEach(function(t){ if(/Dec [7-9]|Dec 1[0-3]\b/.test(t.d)&&/\bmet\b/i.test(t.t)&&!/no .*meeting/i.test(t.t)) held=true; });
-    if(held) met++;
-  });
-  setGlanceStat("glanceBoards","statBoards",(met>0&&boardsTotal>0)?(met+'<small> of </small>'+boardsTotal+'<small> boards met this week</small>'):null);
+  // Meetings this week — counted from CAL_MEETINGS, the hand-verified
+  // meeting list, for the Monday–Sunday week containing today. (The old
+  // timeline scan looked for the word "met" in timeline text, which the
+  // entries never use — they say "meeting"/"workshop" — so it counted 0
+  // and hid the card.) If the list is unavailable, keep the static
+  // fallback rather than hiding the card.
+  if(typeof CAL_MEETINGS!=="undefined"&&CAL_MEETINGS.length){
+    var now=new Date(), dow=(now.getDay()+6)%7;
+    var mon=new Date(now.getFullYear(),now.getMonth(),now.getDate()-dow);
+    var sun=new Date(mon.getFullYear(),mon.getMonth(),mon.getDate()+7);
+    var wk=0;
+    CAL_MEETINGS.forEach(function(m){ var s=calStart(m); if(s>=mon&&s<sun) wk++; });
+    if(wk>0) setGlanceStat("glanceBoards","statBoards",wk+'<small> meetings this week</small>');
+  }
   // Returned to the county — the dollar figure as stated on the Sheriff's card.
   var ret=moneyFigure(facilityById(10),/returned\s+\$(\d+(?:\.\d+)?)\s*million/i);
   setGlanceStat("glanceReturned","statReturned",ret?("$"+ret+"<small>M</small>"):null);
@@ -4856,6 +4862,46 @@ a.btn-cal .cal-via{font-weight:600;font-size:12px;opacity:.75}
 @media (min-width:1024px){
   #view-map #sheetHead{background:var(--off);position:relative;z-index:6;
     padding:10px 4px;box-shadow:0 1px 0 var(--line)}
+}
+</style>
+
+<style id="fix-everything-2026-12-10">
+@media (max-width:1023px){
+  *,*::before,*::after{animation:none!important}
+  #view-home *,#view-archive *,#view-about *,#view-coverage *,
+  #view-newsletter *,#view-partner *,#view-sponsor *{box-shadow:none!important}
+  #view-home *:focus-visible,#view-archive *:focus-visible,
+  #view-about *:focus-visible,#view-coverage *:focus-visible,
+  #view-newsletter *:focus-visible,#view-partner *:focus-visible,
+  #view-sponsor *:focus-visible{box-shadow:0 0 0 2px var(--rd-gold)!important}
+  body.map-screen{height:100svh}
+  #view-map .map-listcol[data-snap="half"]{height:55svh}
+  #view-map .map-listcol[data-snap="full"]{height:92svh}
+  #view-map .map-card{max-height:55svh}
+  #view-map .search-results{max-height:46svh}
+  .chip,.topbar-link,.social-row a,.rt-btn,.tmm-about a,.btn-cal{min-height:48px}
+  .how-close{width:48px;height:48px;min-height:48px}
+  .article-item a,.story-card a,.news-item a{overflow-wrap:anywhere}
+  img{max-width:100%}
+  .rd-tagline{font-size:9.5px;letter-spacing:.02em}
+}
+</style>
+
+<style id="desktop-tiles-dressed">
+.rd-tile-desc{display:none}
+.rd-tile-meetings{display:none}
+@media (min-width:900px){
+  .rd-tiles{gap:14px;padding:22px 16px 8px}
+  .rd-tile{height:142px;min-height:142px;background:#0D2C52;
+    border:1px solid rgba(178,141,87,.65);border-radius:16px;
+    gap:8px;padding:18px 10px;justify-content:center}
+  .rd-tile:hover{border-color:var(--rd-gold);background:#103A66}
+  .rd-tile svg{height:34px;width:34px;color:var(--rd-gold)}
+  .rd-tile span{min-height:0;font-size:17px;font-weight:700}
+  .rd-tile-desc{display:block;color:var(--rd-ink-soft);
+    font-size:13.5px;line-height:1.25}
+  .rd-tile-community{display:none}
+  .rd-tile-meetings{display:flex}
 }
 </style>
 </body>
