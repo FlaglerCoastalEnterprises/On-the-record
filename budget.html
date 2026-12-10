@@ -117,24 +117,67 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 .gov .total{font-size:32px}
 .block-note,.howtrack p{max-width:65ch}
 </style>
+
+<style id="budget-chrome-2026-12-10">
+body{background:#faf9f6}
+.masthead{background:#0a2342;color:#fff;border-bottom:2px solid #c9a227;
+  padding:10px 16px;display:flex;align-items:center;gap:12px}
+.masthead .otr{font-family:var(--serif);font-weight:700;color:#c9a227;font-size:30px;line-height:1;text-decoration:none}
+.masthead .mname{font-family:var(--serif);font-weight:700;letter-spacing:.16em;font-size:16px;line-height:1.15}
+.masthead .mtag{font-size:8.5px;letter-spacing:.2em;color:#b9c9e2;font-weight:600}
+.masthead nav{margin-left:auto;display:flex;gap:18px}
+.masthead nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:600;min-height:48px;display:flex;align-items:center}
+.money-hero{background:#0a2342;color:#fff;padding:22px 16px 34px;position:relative}
+.money-hero .eyebrow{color:#c9a227;margin:0 0 8px}
+.money-hero h1{color:#fff;font-family:var(--serif);font-weight:700;font-size:30px;margin:0 0 8px}
+.money-hero .lede{color:#c7d3e6;font-size:16px;margin:0;max-width:620px}
+.money-hero .asof{color:#e8b84b}
+.money-hero .wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:22px;display:block}
+.gov-cards{display:grid;gap:14px;padding:18px 16px 4px;max-width:880px;margin:0 auto}
+.gov-card{background:#fff;border:1px solid #ece5d3;border-radius:16px;padding:18px;text-decoration:none;color:inherit;display:block}
+.gov-card .gc-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.gov-card .gc-name{font-weight:700;color:#0a2342;font-size:17px}
+.gov-card .gc-amt{font-family:var(--serif);font-weight:700;color:#0a2342;font-size:24px;white-space:nowrap}
+.gc-track{display:block;height:9px;background:#edf0f4;border-radius:5px;margin:12px 0 10px;overflow:hidden}
+.gc-fill{display:block;height:9px;border-radius:5px;background:linear-gradient(90deg,#0a2342,#c9a227)}
+.gov-card .gc-line{color:#5b6b7f;font-size:14px;line-height:1.45}
+.tabbar{display:none}
+@media(max-width:1023px){
+  .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:1150;background:#0a2342;display:flex;
+    padding-bottom:env(safe-area-inset-bottom);border-top:2px solid #c9a227}
+  .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;color:#b9c9e2;
+    text-decoration:none;font-size:12.5px;font-weight:600;padding:8px 0 7px;min-height:58px;
+    -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+  .tabbar a svg{width:24px;height:24px}
+  .tabbar a.active{color:#e8b84b}
+  .tabbar a.active svg{background:rgba(232,184,75,.16);border-radius:999px;padding:2px 14px;width:54px;height:30px}
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+  .masthead nav{display:none}
+}
+@media print{.tabbar,.gov-cards{display:none}}
+</style>
 </head>
 <body>
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="/">On The <em>Record</em></a>
-    <nav aria-label="Site"><a href="/">Home</a><a href="/#/about">About</a></nav>
-  </div>
+<header class="masthead">
+  <a class="otr" href="/" aria-label="On The Record home">OTR</a>
+  <div><div class="mname">ON THE RECORD</div><div class="mtag">FREE, NONPARTISAN, EVERY STORY SOURCED</div></div>
+  <nav aria-label="Site"><a href="/">Home</a><a href="/#/about">About</a></nav>
 </header>
-
+<div class="money-hero">
+  <p class="eyebrow">Follow the Money</p>
+  <h1>Where the money goes</h1>
+  <p class="lede">Every adopted budget in Flagler County, in plain dollars &mdash; sourced to the resolution that passed it.</p>
+  <p class="asof">Fiscal year 2026&ndash;27 &middot; As of November 29, 2026</p>
+  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C240,58 480,6 720,26 C960,46 1200,58 1440,28 L1440,60 L0,60 Z" fill="#faf9f6"/></svg>
+</div>
+<section class="gov-cards" aria-label="Adopted General Fund budgets">
+  <a class="gov-card" href="#g-county"><span class="gc-top"><span class="gc-name">Flagler County</span><span class="gc-amt">$216.4M</span></span><span class="gc-track"><span class="gc-fill" style="width:100%"></span></span><span class="gc-line">General Fund &middot; Resolution 2026-53 &middot; adopted Sept. 14</span></a>
+  <a class="gov-card" href="#g-palmcoast"><span class="gc-top"><span class="gc-name">Palm Coast</span><span class="gc-amt">$88.0M</span></span><span class="gc-track"><span class="gc-fill" style="width:41%"></span></span><span class="gc-line">General Fund &middot; Resolution 2026-125 &middot; adopted Sept. 23</span></a>
+  <a class="gov-card" href="#g-flaglerbeach"><span class="gc-top"><span class="gc-name">Flagler Beach</span><span class="gc-amt">$16.2M</span></span><span class="gc-track"><span class="gc-fill" style="width:7.5%"></span></span><span class="gc-line">General Fund &middot; Resolution 2026-69 &middot; adopted Sept. 24</span></a>
+  <a class="gov-card" href="#g-bunnell"><span class="gc-top"><span class="gc-name">Bunnell</span><span class="gc-amt">$9.5M</span></span><span class="gc-track"><span class="gc-fill" style="width:4.4%"></span></span><span class="gc-line">General Fund &middot; Resolution 2026-15 &middot; adopted Sept. 28</span></a>
+</section>
 <main class="wrap">
-  <div class="hero">
-    <p class="eyebrow">Follow the Money</p>
-    <h1>What Flagler&rsquo;s governments adopted, changed, and spent.</h1>
-    <p class="lede">Fiscal year 2026&ndash;27 &mdash; October 1, 2026 to September 30, 2027 &mdash; for Flagler County&rsquo;s four governments. Every number traced to the document it came from. Adopted, amended, and actual figures are never blended.</p>
-    <p class="asof">As of November 29, 2026</p>
-  </div>
-
-  <div class="record-tools" role="group" aria-label="Record tools">
+<div class="record-tools" role="group" aria-label="Record tools">
     <span class="rt-label">Take the record with you</span>
     <button type="button" class="rt-btn" id="rtPrint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print this page</button>
     <button type="button" class="rt-btn rt-btn-ghost" id="rtShare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4"/><path d="M15.4 6.5l-6.8 4"/></svg>Share</button>
@@ -346,5 +389,12 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 })();
 </script>
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c68d8265fc6d4f238d67c9b7cf71df1e"}'></script>
+<nav class="tabbar" aria-label="Quick navigation">
+  <a class="active" href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.2 12 3l9 8.2"/><path d="M5.2 9.8V21h13.6V9.8"/><path d="M9.5 21v-6h5v6"/></svg><span>Home</span></a>
+  <a href="/#/map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.2S5 15.6 5 10a7 7 0 1 1 14 0c0 5.6-7 11.2-7 11.2z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Map</span></a>
+  <a href="/#/week"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>This Week</span></a>
+  <a href="/#/archive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10.2A1.8 1.8 0 0 0 6.8 21h10.4a1.8 1.8 0 0 0 1.8-1.8V9M10 13.5h4"/></svg><span>Archive</span></a>
+  <a href="/#/about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span>More</span></a>
+</nav>
 </body>
 </html>

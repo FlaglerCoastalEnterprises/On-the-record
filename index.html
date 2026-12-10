@@ -362,7 +362,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
     <button class="orbit-pill op1" data-goto-filter="meetings">Meetings</button>
     <button class="orbit-pill op2" data-goto-filter="money">Money</button>
     <button class="orbit-pill op3" data-goto-filter="development">Development</button>
-    <button class="orbit-pill op4" data-goto-filter="safety">Public Safety</button>
+    <button class="orbit-pill op4" data-goto-filter="safety">Public safety</button>
     <button class="orbit-pill op5" data-goto-filter="schools">Schools</button>
   </div>
 
@@ -527,15 +527,17 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
     <p class="search-hint" id="searchHint">Search by place, board, or topic — tap a result and the map flies there and opens its card.</p>
   </div>
   <div class="toolbar-top">
+    <div class="fsheet-head"><span class="sheet-grip" aria-hidden="true"></span><h3>Show on the map</h3><p>Pick what to see &mdash; gold dots where news happened</p></div>
     <div class="chips" role="group" aria-label="Filter by layer">
-      <button class="chip" data-filter="all" aria-pressed="true">All places</button>
+      <button class="chip" data-filter="all" aria-pressed="true"><span class="dot"></span>All places</button>
       <button class="chip" data-filter="meetings" aria-pressed="false"><span class="dot"></span>Meetings</button>
-      <button class="chip" data-filter="money" aria-pressed="false"><span class="dot"></span>Money &amp; Contracts</button>
+      <button class="chip" data-filter="money" aria-pressed="false"><span class="dot"></span>Money &amp; contracts</button>
       <button class="chip" data-filter="development" aria-pressed="false"><span class="dot"></span>Development</button>
-      <button class="chip" data-filter="safety" aria-pressed="false"><span class="dot"></span>Public Safety</button>
+      <button class="chip" data-filter="safety" aria-pressed="false"><span class="dot"></span>Public safety</button>
       <button class="chip" data-filter="schools" aria-pressed="false"><span class="dot"></span>Schools</button>
       <button class="chip" data-filter="community" aria-pressed="false"><span class="dot"></span>Community</button>
     </div>
+    <button class="fsheet-show" id="filterShowBtn" type="button">Show 47 places</button>
     <div class="view-toggle" role="group" aria-label="Choose map view or list view">
       <button class="vt-btn" id="viewMapBtn" type="button" aria-pressed="true">Map</button>
       <button class="vt-btn" id="viewListBtn" type="button" aria-pressed="false">List</button>
@@ -4704,5 +4706,86 @@ a.btn-cal .cal-via{font-weight:600;font-size:12px;opacity:.75}
   #sheetHead .peek-hint,#sheetHead .peek-chev{display:none}
 }
 </style>
+
+<style id="walkthrough-2026-12-10">
+/* 1: sheet header opaque over scrolling rows */
+@media (max-width:1023px){
+  #view-map .map-listcol .list-head,#view-map #sheetHead{background:#fff;z-index:5;
+    box-shadow:0 1px 0 #eceff3}
+  #view-map .map-listcol[data-snap="peek"] #sheetHead{box-shadow:none}
+  /* 2: filter sheet as pictured */
+  .fsheet-head{display:none}
+  #view-map .toolbar.filters-open .toolbar-top{display:block;position:fixed;left:0;right:0;
+    bottom:calc(58px + env(safe-area-inset-bottom));z-index:960;background:#fff;
+    border-radius:22px 22px 0 0;box-shadow:0 -8px 30px rgba(10,35,66,.3);
+    padding:10px 18px 18px;margin:0}
+  #view-map .toolbar.filters-open .fsheet-head{display:block;text-align:left}
+  #view-map .fsheet-head .sheet-grip{display:block;width:44px;height:5px;border-radius:3px;
+    background:#c8d2df;margin:0 auto 12px}
+  #view-map .fsheet-head h3{font-family:Georgia,"Times New Roman",serif;color:#0a2342;
+    font-size:20px;margin:0 0 3px}
+  #view-map .fsheet-head p{color:#5b6b7f;font-size:13.5px;margin:0 0 14px}
+  #view-map .toolbar.filters-open .chips{flex-wrap:wrap;overflow:visible;gap:9px;padding:0}
+  #view-map .toolbar.filters-open .chip{min-height:44px;padding:9px 16px;font-size:14.5px;
+    border-radius:999px;background:#fff;color:#0a2342;border:1px solid #d7dee8;box-shadow:none}
+  #view-map .toolbar.filters-open .chip[aria-pressed="true"]{background:#0a2342;color:#fff;
+    border-color:#0a2342}
+  #view-map .toolbar.filters-open .chip .dot{display:none;width:8px;height:8px;border-radius:50%;
+    background:#c9a227;margin-right:8px}
+  #view-map .toolbar.filters-open .chip[aria-pressed="true"] .dot{display:inline-block}
+  .fsheet-show{display:none}
+  #view-map .toolbar.filters-open .fsheet-show{display:block;width:100%;margin-top:18px;
+    min-height:54px;border:0;border-radius:999px;background:#c9a227;color:#0a2342;
+    font-family:inherit;font-size:16.5px;font-weight:700;cursor:pointer}
+  #view-map .toolbar.filters-open .view-toggle,#view-map .toolbar.filters-open .legend{display:none}
+  #view-map .toolbar.filters-open .filter-btn{background:#c9a227}
+  #view-map .toolbar.filters-open .filter-btn svg{stroke:#0a2342}
+  /* full-screen mode: same compact chips, tucked */
+  body.map-fullscreen #view-map .chip{min-height:40px;padding:7px 13px;font-size:13.5px;box-shadow:none}
+  /* 3: no iOS text selection / callout on map controls */
+  #view-map .leaflet-control,#view-map .leaflet-control a,#view-map .filter-btn,
+  #view-map .chip,#view-map .sheet-handle,#view-map #sheetHead,#view-map .fsheet-show,
+  #view-map .otr-basemap-toggle button,#view-map .otr-fullscreen-toggle button,
+  #view-map .otr-map-nav button,#view-map .view-toggle button{
+    -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
+  /* 4: tile row rests first tile whole, peek right only */
+  .rd-tiles{scroll-snap-type:x proximity;padding-left:16px;overscroll-behavior-x:contain}
+  .rd-tile:first-child{scroll-margin-left:0}
+  /* 7: calendar pill slot reserved + full-width row on phone */
+  .cal-row [data-cal-i]{flex:1 1 100%;min-height:44px;display:block}
+  .cal-row .btn-cal{width:100%;min-height:48px}
+  /* 8: ghosting demotion, week/topic/home scroll surfaces */
+  #view-week *,#view-topic *{box-shadow:none!important;animation:none!important}
+  .rd-plate{background:#0a2342;box-shadow:none}
+  .rd-scene{box-shadow:none}
+  #view-week .cal-box,#view-week .article-item,#view-topic .article-item{background:#fffdf6}
+}
+@media (min-width:1024px){.fsheet-head,.fsheet-show{display:none}}
+/* 5: tags navy/gold/cream as pictured */
+.rd-tag{border-radius:999px;padding:6px 12px;letter-spacing:.09em}
+.rd-tag-blue{background:#0a2342;color:#e8b84b}
+.rd-tag-gold{background:#0a2342;color:#e8b84b}
+.article-item .ai-tag{border-radius:999px;padding:6px 12px;text-transform:uppercase;
+  letter-spacing:.09em;background:#f6ecd4;color:#8a6d1f;border:1px solid #e3d5b8}
+.status-label,.badge-quiet,.tag-quiet{border-radius:999px;background:#faf6ec;color:#5b6b7f;
+  border:1px solid #e8e0cc;text-transform:uppercase;letter-spacing:.09em;padding:6px 12px}
+.badge-news{border-radius:999px;background:#f6ecd4;color:#8a6d1f;border:1px solid #e3d5b8;
+  text-transform:uppercase;letter-spacing:.09em;padding:6px 12px}
+</style>
+
+<script>
+(function(){
+  function updShow(){var b=document.getElementById("filterShowBtn"),c=document.getElementById("sheetCount");
+    if(b&&c)b.textContent="Show "+c.textContent.replace(/\s+/g," ").trim();}
+  document.addEventListener("click",function(e){
+    if(e.target.closest&&e.target.closest(".chip[data-filter]"))setTimeout(updShow,60);
+    if(e.target.id==="filterShowBtn"){var tb=document.querySelector("#view-map .toolbar");
+      if(tb)tb.classList.remove("filters-open");
+      var fb=document.getElementById("filterBtn");if(fb)fb.setAttribute("aria-expanded","false");}
+  });
+  updShow();
+  if(typeof calLoadPD==="function")calLoadPD();
+})();
+</script>
 </body>
 </html>
