@@ -8,6 +8,7 @@
   var pinsPromise = null;
   var pinsBySlug = {};
   var currentSlug = null;
+  var savedView = null; /* framing + list scroll from before the card opened */
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -178,9 +179,23 @@
   }
 
   function closeCard() {
-    if (!sheet) return;
+    if (!sheet || sheet.hidden) return;
     sheet.hidden = true;
     currentSlug = null;
+    /* Back to the map exactly as left: restore center/zoom and the
+       facility list's scroll position; no recenter jump. */
+    if (savedView) {
+      var sv = savedView; savedView = null;
+      try {
+        var m = window.__otrMap;
+        if (m && sv.center && isFinite(sv.zoom)) m.flyTo(sv.center, sv.zoom, { duration: 0.6 });
+      } catch (e) {}
+      var ss = document.getElementById("sheetScroll");
+      if (ss && isFinite(sv.sheetScroll)) ss.scrollTop = sv.sheetScroll;
+      var lc = document.getElementById("mapListCol");
+      if (lc && isFinite(sv.listScroll) && window.innerWidth < 1024) lc.scrollTop = sv.listScroll;
+    }
+    window.__preCardView = null;
     var mapEl = document.getElementById("map");
     if (mapEl) { try { mapEl.focus({ preventScroll: true }); } catch (e) {} }
   }
@@ -317,6 +332,25 @@
     ensureSheet();
     try {
       var m = window.__otrMap;
+      /* First open saves where the reader was (a list/search tap may
+         have stashed it before its own fly); switching places with the
+         card open keeps the original framing for the close. */
+      if (sheet.hidden && !savedView) {
+        if (window.__preCardView) { savedView = window.__preCardView; window.__preCardView = null; }
+        else if (m) {
+          var ss0 = document.getElementById("sheetScroll");
+          var lc0 = document.getElementById("mapListCol");
+          savedView = { center: m.getCenter(), zoom: m.getZoom(),
+            sheetScroll: ss0 ? ss0.scrollTop : 0,
+            listScroll: lc0 ? lc0.scrollTop : 0 };
+        }
+      }
+      /* Tap-outside closes: Leaflet fires map click for a tap, not a
+         pan, and marker taps don't bubble to the map. */
+      if (m && !m.__cardTapWired) {
+        m.__cardTapWired = true;
+        m.on("click", function () { if (sheet && !sheet.hidden) closeCard(); });
+      }
       if (m && isFinite(pin.lat) && isFinite(pin.lng)) m.flyTo([pin.lat, pin.lng], Math.max(m.getZoom(), 14), { duration: 0.6 });
     } catch (e) { /* the card still opens if the map cannot fly */ }
     currentSlug = pin.slug;
