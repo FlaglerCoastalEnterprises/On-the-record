@@ -13,6 +13,13 @@
  "shareLine": "",
  "meetings": [
   {
+   "date": "2027-02-22",
+   "time": "7:00 p.m.",
+   "title": "Regular meeting",
+   "status": "Confirmed",
+   "officialSource": "https://www.bunnellcity.us/1479/Agendas-Minutes"
+  },
+  {
    "date": "2027-02-08",
    "time": "7:00 p.m.",
    "title": "Regular meeting",

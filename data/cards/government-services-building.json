@@ -85,6 +85,12 @@
  ],
  "documents": [
   {
+   "date": "2026-12-14",
+   "title": "County Commission agenda, Dec. 14, 2026",
+   "url": "https://flaglercofl.portal.civicclerk.com/event/1016/files/agenda/3129",
+   "summary": "Agenda for the 5 p.m. regular meeting in Bunnell, posted Dec. 10. General business: the 2027 legislative priorities (including a School District request for a letter supporting a Matanzas High youth and teen enrichment center) and Amendment 3 implementation (a resolution creating a citizens committee, a three-tier ranking of county operations, and a pro rata share for the commission and constitutional officers). Consent items include the FY 2027-28 budget calendar, extending the local state of emergency for coastal erosion, two rescue vehicles (up to $860,000), a lowboy tractor ($181,305.58) and a dump truck ($135,879). Public comment at the start and end of the meeting."
+  },
+  {
    "date": "2026-12-07",
    "title": "Flagler 2050 Comprehensive Plan: adoption hearing Dec. 7",
    "url": "https://flaglercofl.portal.civicclerk.com/event/1015/files/agenda/3123",
@@ -129,18 +135,6 @@
  ],
  "stories": [
   {
-   "headline": "County faces about $60 million in Amendment 3 cuts, layoffs and possible new fees",
-   "badge": "",
-   "storyDate": "Nov. 9, 2026 workshop",
-   "bullets": [],
-   "why": "At the Nov. 9 workshop, Interim County Administrator Adam Mengel put the Amendment 3 revenue loss at $27.5M in year one and $45.6M in year two by the county's conservative estimates — $33.1M and $59.3M by the state Revenue Estimating Conference — against about $140M a year in property taxes. 'About $60 million' is the rounded year-two figure; Mengel called the impact 'cataclysmic.' A reduction-in-force plan is in development and departments are preparing 10% reduction plans.",
-   "cardNext": "Watch the department reduction plans coming back to the board, and whether the Sheriff's proposed special taxing district for countywide policing reaches a formal agenda.",
-   "sourceName": "Flagler County — Nov. 9, 2026 Commission Workshop recording",
-   "sourceUrl": "https://flaglercofl.portal.civicclerk.com/event/1024/media",
-   "week": "2026-11-23",
-   "id": ""
-  },
-  {
    "headline": "County Commission rejects fire-services assessment 5–0 and adopts the Flagler 2050 plan.",
    "badge": "NEWS THIS WEEK",
    "storyDate": "Mon, Dec. 7, 2026",
@@ -165,7 +159,7 @@
     "Week 1 at this building (Nov 16–17): the BOCC approved the 1-year, $350,000 Humane Society animal-control contract 5–0, and the County Commission unanimously selected Kim Carney as chair and Pam Richardson as vice chair — full record in the timeline below."
    ],
    "why": "The Flagler 2050 plan sets the county’s land-use policy for the next 25 years, and the fire-rescue hearing decides how assessments are collected.",
-   "cardNext": "County Commission meets Mon, Dec. 14, 5:00 p.m. on the Amendment 3 citizens committee and service rankings (1 p.m. workshop canceled); joint animal-control workshop with Palm Coast Fri, Dec. 18, 4:00 p.m.",
+   "cardNext": "County Commission meets Mon, Dec. 14, 5:00 p.m. (1 p.m. workshop canceled). The Dec. 7 meeting record will show the Flagler 2050 vote.",
    "sourceName": "Flagler County — Planning and Zoning (Flagler 2050)",
    "sourceUrl": "https://www.flaglercounty.gov/Growth-Building/Planning-and-Zoning",
    "week": "2026-12-07",
@@ -193,6 +187,18 @@
    "sourceName": "Official record",
    "sourceUrl": "",
    "week": "2026-11-16",
+   "id": ""
+  },
+  {
+   "headline": "County faces about $60 million in Amendment 3 cuts, layoffs and possible new fees",
+   "badge": "",
+   "storyDate": "",
+   "bullets": [],
+   "why": "",
+   "cardNext": "",
+   "sourceName": "FlaglerLive reporting",
+   "sourceUrl": "",
+   "week": "2026-11-23",
    "id": ""
   },
   {
