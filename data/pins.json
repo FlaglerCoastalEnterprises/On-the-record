@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T15:05:24.965Z",
+ "generated": "2026-12-12T14:57:42.369Z",
  "count": 54,
  "pins": [
   {
@@ -63,7 +63,7 @@
    "news": true,
    "counts": {
     "meetings": 10,
-    "documents": 5,
+    "documents": 6,
     "stories": 8
    }
   },

@@ -43,5 +43,14 @@
     "opened": "2026-12-08",
     "publicdocket_says": "Regular meeting Mon Dec 14, 6 p.m., Confirmed",
     "status": "resolved"
+  },
+  {
+    "opened": "2026-12-11",
+    "body_key": "pc",
+    "meeting_date": "2026-12-18",
+    "publicdocket_says": "No row for the Dec 18 joint workshop in meetings.json (generated 2026-12-04; checked Dec 11, 2026)",
+    "official_says": "Joint workshop Fri Dec 18, 2026, 4:00 p.m., Flagler County BOCC + Palm Coast City Council, Government Services Complex, 1769 E. Moody Blvd., Bunnell \u2014 animal control and other topics, per official joint workshop notice",
+    "official_url": "https://agendas.palmcoastgov.com/meetings/2026/12/123_A_City_Council_26-12-18.pdf",
+    "status": "resolved"
   }
 ]
