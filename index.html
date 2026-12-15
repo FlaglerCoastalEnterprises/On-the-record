@@ -3308,7 +3308,25 @@ function archiveItemHTML(it,weekLabel){
   var link=f?'<a class="ai-link" href="#building='+f.slug+'">Open on the map →</a>':"";
   var rec=(window.OTRRecords&&weekLabel)?OTRRecords.lookupByLabel(weekLabel,it.facilityId):null;
   var recHtml=rec?OTRRecords.footerHTML(rec):"";
-  return '<article class="article-item"><span class="ai-place">'+it.board+'</span><h3>'+it.headline+'</h3><p>'+it.summary+'</p><span class="ai-src">Source: '+it.sourceName+' · <a href="'+it.portal.url+'" target="_blank" rel="noopener">Official record ↗</a></span>'+recHtml+link+'</article>';
+  var portalUrl=(it.portal&&it.portal.url)||it.sourceUrl||"";
+  var src=portalUrl?'<span class="ai-src">Source: '+(it.sourceName||"Official record")+' · <a href="'+portalUrl+'" target="_blank" rel="noopener">Official record ↗</a></span>':"";
+  return '<article class="article-item"><span class="ai-place">'+(it.board||(f&&f.name)||"")+'</span><h3>'+it.headline+'</h3><p>'+(it.summary||"")+'</p>'+src+recHtml+link+'</article>';
+}
+/* Weeks from Dec. 2026 on ship in facility shape (active/bullets/sourceUrl,
+   no topics/summary/portal); older weeks are curated archive shape.
+   Normalize facility-shape items so a rolled-over week renders in the
+   archive instead of throwing on it.topics. Active items only, matching
+   the curated weeks. */
+function normalizeArchiveItems(items){
+  return (items||[]).filter(function(it){ return it&&(it.topics||it.active); }).map(function(it){
+    if(it.topics) return it;
+    var f=it.facilityId?facilityById(it.facilityId):null;
+    var cats=((f&&f.cats)||[]).filter(function(c){ return TOPIC_ORDER.indexOf(c)>-1; });
+    return {facilityId:it.facilityId,board:it.board||(f&&f.name)||"",headline:it.headline,
+      summary:clampText(cleanText((it.bullets||[])[0]||it.why||it.headline||""),320),
+      topics:cats.length?cats:["meetings"],sourceName:it.sourceName||"",
+      portal:{url:it.sourceUrl||""},sourceUrl:it.sourceUrl||""};
+  });
 }
 var __archivePromise=null;
 function ensureArchive(){
@@ -3316,10 +3334,11 @@ function ensureArchive(){
   if(__archivePromise) return __archivePromise;
   var idx=window.__weekIndex;
   var load=function(index){
-    var past=(index||[]).filter(function(w){ return w&&!w.current&&w.file; });
+    var past=(index||[]).filter(function(w){ return w&&!w.current&&w.file; })
+      .sort(function(a,b){ return String(b.id||b.file).localeCompare(String(a.id||a.file)); });
     return Promise.all(past.map(function(w){
       return fetch("data/weeks/"+w.file).then(function(r){ if(!r.ok) throw new Error("http "+r.status); return r.json(); })
-        .then(function(d){ return {label:(d&&d.label)||w.label,range:(d&&d.range)||w.range,items:(d&&d.items)||[]}; })
+        .then(function(d){ return {label:(d&&d.label)||w.label,range:(d&&d.range)||w.range,items:normalizeArchiveItems(d&&d.items)}; })
         .catch(function(){ return null; });
     })).then(function(weeks){
       var arch=weeks.filter(function(w){ return w&&w.items.length; });
@@ -3335,13 +3354,13 @@ function renderArchive(){
   if(!ARCHIVE.length) ensureArchive().then(function(){ if(currentView==="archive") renderArchive(); });
   var wrap=document.getElementById("archiveList"); if(!wrap) return;
   document.querySelectorAll("[data-atopic]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-atopic")===archiveTopic?"true":"false"); });
-  var html='<div class="archive-current"><div><h2>Week of Dec 7\u201313, 2026 \u2014 current week</h2><p>The week now on the map: the Flagler 2050 adoption hearing, Palm Coast\u2019s council workshop, and the School Board\u2019s Dec. 8 meetings.</p></div><a href="#/week">Read This Week →</a></div>';
+  var html='<div class="archive-current"><div><h2>'+WEEK_META.label+' \u2014 current week</h2><p>'+clampText(cleanText(WEEK_META.lede||""),220)+'</p></div><a href="#/week">Read This Week →</a></div>';
   ARCHIVE.forEach(function(w){
-    var items=w.items.filter(function(it){ return archiveTopic==="all"||it.topics.indexOf(archiveTopic)>-1; });
+    var items=w.items.filter(function(it){ return archiveTopic==="all"||(it.topics||[]).indexOf(archiveTopic)>-1; });
     if(!items.length) return;
     html+='<section class="archive-week"><h2>'+w.label+'</h2><div class="aw-meta">'+items.length+(items.length===1?" item":" items")+(archiveTopic==="all"?"":" in "+TOPIC_SHORT[archiveTopic])+' · Sources: official records and FlaglerLive reporting</div>';
     TOPIC_ORDER.forEach(function(t){
-      var group=items.filter(function(it){ return it.topics.indexOf(t)>-1; });
+      var group=items.filter(function(it){ return (it.topics||[]).indexOf(t)>-1; });
       if(!group.length) return;
       html+='<h3 class="article-topic" style="font-size:19px;margin-top:20px">'+TOPIC_SHORT[t]+'</h3>'+group.map(function(it){ return archiveItemHTML(it,w.label); }).join("");
     });
