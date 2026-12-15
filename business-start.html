@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Business-Start — On The Record</title><link rel="canonical" href="https://on-the-record.coastalenterprises386.workers.dev/business-start"><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Inter,Helvetica,Arial,sans-serif;background:#FAF7F0;color:#0A2342;max-width:720px;margin:0 auto;padding-bottom:64px}
+.mast{background:#0A2342;color:#fff;padding:16px 18px;border-bottom:3px solid #B28D57}.mast .brand{font-family:Georgia,serif;font-size:22px}.mast .sub{font-size:11px;letter-spacing:2px;color:#c9d4e4;margin-top:2px}
+.lang{display:flex;margin:14px 18px 0;border:1px solid #0A2342}.lang button{flex:1;text-align:center;padding:13px 0;font-size:15px;min-height:48px;background:#fff;border:0;color:#0A2342;cursor:pointer;font-family:inherit}.lang button.on{background:#0A2342;color:#fff;font-weight:600}
+h1{font-family:Georgia,serif;font-size:27px;line-height:1.15;margin:16px 18px 6px}.lede{font-size:17px;line-height:1.45;margin:0 18px 12px;color:#24344d}
+.disc{margin:0 18px 14px;padding:10px 12px;border-left:3px solid #B28D57;background:#fff;font-size:14px;line-height:1.4}
+.item{background:#fff;border:1px solid #E4E0D2;margin:0 18px 10px;padding:13px 14px}.item h2{font-size:18px;font-family:Georgia,serif;margin-bottom:4px}.item p{font-size:16px;line-height:1.42;color:#24344d}
+.tag{display:inline-block;font-size:11px;letter-spacing:1.2px;font-weight:700;padding:3px 7px;border:1px solid;margin-bottom:7px}.free{color:#1d6b3c;border-color:#1d6b3c}.req{color:#0A2342;border-color:#0A2342;background:#eef1f6}.watch{color:#9a4a12;border-color:#9a4a12}
+.partner{margin:14px 18px;border:1px dashed #B28D57;background:#fff;padding:14px}.partner .plab{font-size:11px;letter-spacing:2px;color:#B28D57;font-weight:700}.partner p{font-size:15px;line-height:1.4;margin-top:5px}
+.foot{margin:0 18px 22px;font-size:13px;color:#5A6B80;line-height:1.45}.crumb{margin:12px 18px 0;font-size:13px;color:#5A6B80;letter-spacing:.5px}
+.nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#0A2342}.nav a{flex:1;text-align:center;padding:14px 0 12px;font-size:11px;letter-spacing:1px;min-height:48px;color:#c9d4e4;text-decoration:none}.nav a.on{color:#E8B84B;border-top:3px solid #E8B84B}
+</style></head><body>
+<div class="mast"><div class="brand">On The Record</div><div class="sub">FLAGLER COUNTY · FLORIDA</div></div>
+<p class="crumb" data-i="crumb"></p>
+<div class="lang"><button id="btnEn" class="on">English</button><button id="btnEs">Español</button></div>
+<h1 data-i="h1"></h1><p class="lede" data-i="lede"></p><div class="disc" data-i="disc"></div>
+<div id="items"></div>
+<div class="partner"><div class="plab" data-i="plab"></div><p data-i="partner"></p></div>
+<p class="foot" data-i="foot"></p>
+<nav class="nav"><a href="/">HOME</a><a href="/#/map">MAP</a><a href="/#/week">THIS WEEK</a><a href="/ledger">LEDGER</a><a class="on" href="/#/more">MORE</a></nav>
+<script>
+var T={
+en:{crumb:"MORE > EXPLORE > BUSINESS-START",h1:"Starting a business, in plain steps.",lede:"The free checklist nobody should charge you to read. What is required, what is free, and where the sales pitch hides.",disc:"General information for Flagler County and Florida — not legal or tax advice. Rules change; confirm each step with the official source.",plab:"PARTNER",partner:"Local partner space — labeled, never disguised as advice. No partner is listed until one is real and signed.",foot:"Partners never influence this checklist. Items are ordered by the steps themselves, not by who pays.",items:[
+["req","REQUIRED","1. Register the business with Florida","Most owners form an LLC through the state Division of Corporations (Sunbiz). State fee applies — check the official source before you pay anyone."],
+["free","FREE","2. Get an EIN from the IRS","The federal tax ID is free directly from IRS.gov. Any site charging for it is selling you a form you can file yourself."],
+["req","REQUIRED","3. Local business tax receipt (BTR)","Flagler County and your city each issue a BTR for most businesses. County/city fee applies — confirm at the official office."],
+["watch","WATCH THE SALES PITCH","4. Open a business bank account","Keep business money separate from personal money. Compare monthly fees and minimums — the first offer is rarely the cheapest."],
+["watch","WATCH THE SALES PITCH","5. Insurance","What you need depends on the work. Get quotes, read exclusions, and do not buy a bundle just because it was pitched as required."],
+["free","FREE","6. Know your tax calendar","Sales tax, payroll, and annual report dates are public. Free state and IRS calendars beat a paid reminder service."]]},
+es:{crumb:"MÁS > EXPLORAR > BUSINESS-START",h1:"Empezar un negocio, en pasos claros.",lede:"La lista gratuita que nadie debería cobrarte por leer. Qué es obligatorio, qué es gratis y dónde se esconde la venta.",disc:"Información general para el condado de Flagler y Florida — no es asesoría legal ni fiscal. Las reglas cambian; confirma cada paso con la fuente oficial.",plab:"SOCIO",partner:"Espacio para socios locales — etiquetado, nunca disfrazado de consejo. Ningún socio aparece hasta que uno sea real y esté firmado.",foot:"Los socios nunca influyen en esta lista. Los pasos están ordenados por los pasos mismos, no por quién paga.",items:[
+["req","OBLIGATORIO","1. Registra el negocio en Florida","La mayoría forma una LLC a través de la División de Corporaciones del estado (Sunbiz). Aplica una tarifa estatal — verifica la fuente oficial antes de pagarle a alguien."],
+["free","GRATIS","2. Obtén un EIN del IRS","El número federal de impuestos es gratis directamente en IRS.gov. Cualquier sitio que cobre por él te vende un formulario que puedes presentar tú mismo."],
+["req","OBLIGATORIO","3. Recibo local de impuestos comerciales (BTR)","El condado de Flagler y tu ciudad emiten un BTR para la mayoría de los negocios. Aplica una tarifa del condado/ciudad — confirma en la oficina oficial."],
+["watch","CUIDADO CON LA VENTA","4. Abre una cuenta bancaria comercial","Mantén el dinero del negocio separado del personal. Compara tarifas mensuales y mínimos — la primera oferta rara vez es la más barata."],
+["watch","CUIDADO CON LA VENTA","5. Seguro","Lo que necesitas depende del trabajo. Pide cotizaciones, lee las exclusiones y no compres un paquete solo porque te lo vendieron como obligatorio."],
+["free","GRATIS","6. Conoce tu calendario fiscal","Las fechas de impuesto de ventas, nómina e informe anual son públicas. Los calendarios gratuitos del estado y del IRS superan un servicio pagado de recordatorios."]]}
+};
+function setLang(l){var t=T[l];document.documentElement.lang=l;document.querySelectorAll('[data-i]').forEach(function(e){e.textContent=t[e.dataset.i]});
+document.getElementById('items').innerHTML=t.items.map(function(i){return '<div class="item"><span class="tag '+i[0]+'">'+i[1]+'</span><h2>'+i[2]+'</h2><p>'+i[3]+'</p></div>'}).join('');
+document.getElementById('btnEn').classList.toggle('on',l==='en');document.getElementById('btnEs').classList.toggle('on',l==='es');}
+document.getElementById('btnEn').onclick=function(){setLang('en')};
+document.getElementById('btnEs').onclick=function(){setLang('es')};
+setLang('en');
+</script></body></html>
