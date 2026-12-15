@@ -1,0 +1,10 @@
+# Files in the repo that are not part of the public site (HQ Order 0046).
+.git
+.github
+.gitignore
+.assetsignore
+wrangler.jsonc
+README.md
+scripts
+data/leads
+node_modules

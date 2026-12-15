@@ -1,0 +1,59 @@
+# One path to live for On The Record (HQ Order 0046; Claude owns this file).
+# Every push to main runs the checks. If they pass AND the Cloudflare key is set
+# in GitHub (Settings > Secrets and variables > Actions), main is published.
+# A failed check publishes nothing; the live site stays as it was.
+name: Check and publish
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          lfs: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Pre-publish checks
+        env:
+          PRIVATE_PHONE: ${{ secrets.PRIVATE_PHONE }}
+        run: node scripts/checks.mjs
+
+  publish:
+    needs: checks
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    env:
+      HAS_KEY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+    steps:
+      - name: Deploy key not set yet
+        if: env.HAS_KEY != 'true'
+        run: echo "Checks passed. Publishing waits until the Cloudflare key is added to GitHub (Order 0046)."
+      - uses: actions/checkout@v4
+        if: env.HAS_KEY == 'true'
+        with:
+          lfs: false
+      - name: Publish to Cloudflare
+        if: env.HAS_KEY == 'true'
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
+      - name: Read back the live homepage
+        if: env.HAS_KEY == 'true'
+        run: |
+          sleep 10
+          curl -fsS "https://on-the-record.coastalenterprises386.workers.dev/?cb=${GITHUB_SHA}" -o live.html
+          if cmp -s live.html index.html; then echo "Live homepage matches this commit."; else echo "::error::Live homepage does not match this commit."; exit 1; fi

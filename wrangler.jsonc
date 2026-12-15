@@ -1,0 +1,7 @@
+// On The Record: static site on Cloudflare Workers (assets only, no server code).
+// Deployed by GitHub Actions after scripts/checks.mjs passes (HQ Order 0046). Claude owns this file.
+{
+  "name": "on-the-record",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./" }
+}
