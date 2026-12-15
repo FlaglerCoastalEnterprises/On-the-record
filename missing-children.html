@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missing Children — Flagler County — On The Record</title>
+<meta name="description" content="Children currently listed as missing from Flagler County in the FDLE clearinghouse (MEPIC), mirrored exactly as FDLE publishes them. Tips: FDLE 1-888-FL-MISSING (1-888-356-4774).">
+<style>
+:root{--navy:#0A2342;--navy2:#103A66;--gold:#C9A227;--gold2:#E3C565;--paper:#FAF9F6;--ink:#1B2735;--muted:#5B6577;--line:#E3DED2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55}
+.masthead{background:var(--navy);color:#fff;padding:18px 20px;border-bottom:3px solid var(--gold)}
+.masthead a{color:#fff;text-decoration:none}
+.masthead .brand{font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:.14em;font-size:20px}
+.masthead .tag{font-size:11px;letter-spacing:.18em;color:#C7D5E8;margin-top:2px}
+.wrap{max-width:880px;margin:0 auto;padding:28px 20px 64px}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:38px;line-height:1.12;color:var(--navy);margin:0 0 10px}
+.lede{font-size:18px;color:var(--ink);margin:0 0 14px}
+.tip-line{background:var(--navy);color:#fff;border-radius:16px;padding:16px 24px;margin:20px 0 8px;font-size:17px}
+.tip-line a{display:block;min-height:48px;padding:10px 0 2px;color:var(--gold2);font-size:19px;font-weight:700;text-decoration:none}
+.tip-num{white-space:nowrap}
+.checked{font-size:13.5px;color:var(--muted);margin:8px 0 0}
+h2{font-family:"Source Serif 4",Georgia,serif;font-size:26px;color:var(--navy);margin:40px 0 6px}
+.section-note{color:var(--muted);margin:0 0 16px}
+.empty{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 24px;text-align:center}
+.empty .big{font-family:"Source Serif 4",Georgia,serif;font-size:23px;color:var(--navy);margin:0 0 8px}
+.empty p{margin:0;color:var(--muted)}
+.stale{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.stale a{color:var(--navy2);font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#EDE9DF;display:block}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .cat{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8A6D1F}
+.card .name{font-family:"Source Serif 4",Georgia,serif;font-size:24px;line-height:1.15;color:var(--navy);margin:0}
+.card .facts{margin:2px 0 0;padding:0;list-style:none;color:var(--ink)}
+.card .facts li{margin:2px 0}
+.card .facts b{color:var(--muted);font-weight:600}
+.card .tip{margin-top:auto;padding-top:12px;font-size:15px}
+.card .tip a{color:var(--navy2);font-weight:700;text-decoration:none}
+.card .flyer{display:inline-flex;align-items:center;min-height:48px;margin-top:10px;padding:0 18px;border:2px solid var(--navy);border-radius:999px;color:var(--navy);font-weight:700;text-decoration:none;align-self:flex-start}
+details.neighbors{margin-top:40px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px 22px 18px}
+details.neighbors summary{cursor:pointer;font-family:"Source Serif 4",Georgia,serif;font-size:22px;color:var(--navy);padding:16px 0 6px;min-height:48px}
+.alerts-optin{margin-top:44px;background:var(--navy);color:#fff;border-radius:16px;padding:24px}
+.alerts-optin h2{color:#fff;margin:0 0 8px}
+.alerts-optin p{margin:0 0 16px;color:#DCE5F2}
+.alerts-optin button{min-height:54px;padding:0 24px;border:0;border-radius:999px;background:var(--gold);color:var(--navy);font-size:17px;font-weight:700;cursor:pointer}
+.foot{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+.foot a{color:var(--navy2)}
+@media (max-width:560px){h1{font-size:32px}.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="masthead">
+  <a href="/"><span class="brand">ON THE RECORD</span><div class="tag">FREE, NONPARTISAN, EVERY STORY SOURCED</div></a>
+</header>
+<main class="wrap">
+  <h1>Missing children — Flagler County</h1>
+  <p class="lede">Every child currently listed as missing from Flagler County in the Florida Department of Law Enforcement clearinghouse, shown exactly as FDLE publishes the official poster. Nothing here comes from social media or anywhere else.</p>
+  <div class="tip-line">If you have information about a missing child, call FDLE — any time, day or night.<a href="tel:+18883564774"><span class="tip-num">1&#8209;888&#8209;FL&#8209;MISSING</span> <span class="tip-num">(1&#8209;888&#8209;356&#8209;4774)</span></a></div>
+  <p class="checked" id="checkedLine">Checked against FDLE MEPIC — loading…</p>
+
+  <section aria-labelledby="alertsH">
+    <h2 id="alertsH">Active alerts</h2>
+    <p class="section-note">AMBER Alerts and Missing Child Alerts issued for Flagler County right now.</p>
+    <div id="alertsSlot"><div class="empty"><p>Loading…</p></div></div>
+    <p class="checked" id="alertsChecked"></p>
+  </section>
+
+  <section aria-labelledby="rosterH">
+    <h2 id="rosterH">Still missing from Flagler County</h2>
+    <p class="section-note">Every child on FDLE's Flagler County roster, including long-term cases. A name leaves this page only when FDLE removes it.</p>
+    <div id="rosterSlot"><div class="empty"><p>Loading…</p></div></div>
+    <p class="checked" id="rosterChecked"></p>
+  </section>
+
+  <details class="neighbors">
+    <summary>Nearby counties</summary>
+    <p class="section-note">Children listed as missing from Volusia, St. Johns, and Putnam counties.</p>
+    <div id="neighborsSlot"><div class="empty"><p>Loading…</p></div></div>
+  </details>
+
+  <section class="alerts-optin" aria-labelledby="optinH">
+    <h2 id="optinH">County alerts</h2>
+    <p>Get a browser alert only when FDLE issues a new AMBER or Missing Child Alert for Flagler County. Nothing else, ever.</p>
+    <button type="button" data-alert-toggle="county-alerts" aria-pressed="false">Turn on County alerts</button>
+  </section>
+
+  <footer class="foot">
+    <p>Source: FDLE MEPIC, the Florida Missing Endangered Persons Information Clearinghouse — <a href="https://mepic.fdle.state.fl.us/AllCurrentAlerts.asp">official current alerts</a>. Tips go to FDLE, never to us: <a href="tel:+18883564774"><span class="tip-num">1&#8209;888&#8209;FL&#8209;MISSING</span> <span class="tip-num">(1&#8209;888&#8209;356&#8209;4774)</span></a>.</p>
+  </footer>
+</main>
+<script>
+(function(){
+  "use strict";
+  var TIP_TEL = "tel:+18883564774";
+  var TIP_TEXT = '<span class="tip-num">1\u2011888\u2011FL\u2011MISSING</span> <span class="tip-num">(1\u2011888\u2011356\u20114774)</span>';
+  var FDLE_URL = "https://mepic.fdle.state.fl.us/AllCurrentAlerts.asp";
+  function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  function fmtStamp(iso){
+    if(!iso) return null;
+    var d = new Date(iso);
+    if(isNaN(d)) return null;
+    return d.toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"}) + " ET";
+  }
+  function isStale(iso){
+    if(!iso) return true;
+    var t = Date.parse(iso);
+    return isNaN(t) || (Date.now() - t) > 24*60*60*1000;
+  }
+  function card(c){
+    var facts = "";
+    if(c.missingSince) facts += "<li><b>Missing since</b> " + esc(c.missingSince) + "</li>";
+    if(c.missingFrom) facts += "<li><b>Missing from</b> " + esc(c.missingFrom) + "</li>";
+    var ages = [];
+    if(c.ageMissing!=null && c.ageMissing!=="") ages.push("age " + esc(c.ageMissing) + " when missing");
+    if(c.ageToday!=null && c.ageToday!=="") ages.push("age " + esc(c.ageToday) + " today");
+    if(ages.length) facts += "<li><b>Age</b> " + ages.join(" · ") + "</li>";
+    var img = c.photo ? '<img src="' + esc(c.photo) + '" alt="Official FDLE poster photo of ' + esc(c.name) + '" loading="lazy">' : "";
+    var flyer = c.flyer ? '<a class="flyer" href="' + esc(c.flyer) + '">See the official flyer</a>' : "";
+    var agency = c.agency ? '<div>Investigating agency: ' + esc(c.agency) + "</div>" : "";
+    return '<article class="card">' + img + '<div class="body">'
+      + (c.category ? '<div class="cat">' + esc(c.category) + "</div>" : "")
+      + '<h3 class="name">' + esc(c.name) + "</h3>"
+      + '<ul class="facts">' + facts + "</ul>"
+      + '<div class="tip">Information? Call <a href="' + TIP_TEL + '">FDLE ' + TIP_TEXT + "</a>" + agency + "</div>"
+      + flyer + "</div></article>";
+  }
+  function staleBox(){
+    return '<div class="stale"><p>We couldn&rsquo;t refresh this list within the last day, so we won&rsquo;t show you old information. '
+      + 'Check the official list at FDLE: <a href="' + FDLE_URL + '">FDLE MEPIC current alerts</a>. '
+      + 'Tips: <a href="' + TIP_TEL + '">' + TIP_TEXT + "</a>.</p></div>";
+  }
+  function emptyBox(text){
+    return '<div class="empty"><p class="big">' + text + "</p></div>";
+  }
+  function renderList(slot, list, emptyText, stamp){
+    if(!list || !list.length){ slot.innerHTML = emptyBox(emptyText, stamp); return; }
+    slot.innerHTML = '<div class="cards">' + list.map(card).join("") + "</div>";
+  }
+  fetch("data/missing-children.json", {cache:"no-store"})
+    .then(function(r){ if(!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(function(d){
+      var alertsStamp = fmtStamp(d.alertsCheckedAt);
+      var rosterStamp = fmtStamp(d.rosterCheckedAt);
+      document.getElementById("checkedLine").textContent =
+        "Checked against FDLE MEPIC — " + (alertsStamp || rosterStamp || "not yet checked") + ".";
+      var alertsSlot = document.getElementById("alertsSlot");
+      if(isStale(d.alertsCheckedAt)){ alertsSlot.innerHTML = staleBox(); }
+      else renderList(alertsSlot, d.alerts,
+        "No active AMBER or Missing Child Alerts for Flagler County.", alertsStamp);
+      document.getElementById("alertsChecked").textContent =
+        alertsStamp ? "Alerts checked against FDLE MEPIC — " + alertsStamp + "." : "";
+      var rosterSlot = document.getElementById("rosterSlot");
+      if(isStale(d.rosterCheckedAt)){ rosterSlot.innerHTML = staleBox(); }
+      else renderList(rosterSlot, d.roster,
+        "No children are currently listed as missing from Flagler County in the FDLE clearinghouse.", rosterStamp);
+      document.getElementById("rosterChecked").textContent =
+        rosterStamp ? "Roster checked against FDLE MEPIC — " + rosterStamp + "." : "";
+      var nSlot = document.getElementById("neighborsSlot");
+      if(isStale(d.neighborsCheckedAt)){ nSlot.innerHTML = staleBox(); }
+      else {
+        var html = "";
+        ["Volusia","St. Johns","Putnam"].forEach(function(n){
+          var list = (d.neighbors && d.neighbors[n]) || [];
+          html += "<h3>" + esc(n) + " County</h3>";
+          html += list.length
+            ? '<div class="cards">' + list.map(card).join("") + "</div>"
+            : emptyBox("No children are currently listed as missing from " + n + " County in the FDLE clearinghouse.", rosterStamp);
+        });
+        nSlot.innerHTML = html;
+      }
+    })
+    .catch(function(){
+      document.getElementById("checkedLine").textContent = "Checked against FDLE MEPIC — unavailable right now.";
+      ["alertsSlot","rosterSlot","neighborsSlot"].forEach(function(id){
+        document.getElementById(id).innerHTML = staleBox();
+      });
+    });
+})();
+</script>
+</body>
+</html>

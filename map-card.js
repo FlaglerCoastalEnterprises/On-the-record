@@ -256,7 +256,7 @@
 
   function renderCard(pin, card) {
     titleEl.textContent = card.name || pin.name;
-    metaEl.textContent = [card.type || card.short || pin.short, card.address || pin.address].filter(Boolean).join(" · ");
+    metaEl.textContent = [card.type || card.short || pin.short, card.address || pin.address].filter(Boolean).join(" \u00b7 ");
     if (toggleBtn) {
       if (pin.kind === "facility") {
         toggleBtn.setAttribute("data-alert-toggle", pin.slug);
@@ -266,60 +266,69 @@
         toggleBtn.hidden = true;
       }
     }
-    var html = "";
-    /* Key facts lead the card (Order 0006, Part 2 fix 4): what the
-       place is, its next meeting, its money line — before detail. */
-    if (card.kind !== "project") {
-      var kf = [];
-      var what = card.type || card.short || pin.short;
-      if (what) kf.push("<div><b>What:</b> " + esc(what) + "</div>");
-      var meetingsList = card.meetings || [];
-      var todayIso = new Date().toISOString().slice(0, 10);
-      var next = null;
-      for (var i = 0; i < meetingsList.length; i++) { if (meetingsList[i].date && meetingsList[i].date >= todayIso) { next = meetingsList[i]; break; } }
-      if (!next && meetingsList.length) next = meetingsList[0];
-      if (next) kf.push("<div><b>Next meeting:</b> " + esc(fmtDate(next.date)) + (next.time ? " · " + esc(next.time) : "") + (next.title ? " — " + esc(next.title) : "") + "</div>");
-      if (card.moneyAmount) kf.push("<div><b>Money:</b> " + esc(card.moneyLabel || "Amount") + " — " + esc(card.moneyAmount) + "</div>");
-      if (kf.length) html += '<div class="mc-keyfacts">' + kf.join("") + "</div>";
-      var govKey = GOV_CHARTS[pin.slug];
-      if (govKey) html += '<p class="mc-chart-kicker">Money at a glance</p><div class="mc-chart-slot" data-gov-chart="' + govKey + '"><p class="mc-status-line" role="status">Loading the money chart…</p></div>';
+    /* Detail sheet/panel as pictured (Dec. 11): Decided / Money / Next /
+       Documents / History — same card data, one thumb on mobile,
+       side panel on desktop (CSS in index.html). */
+    var html = '<p class="mc-legend-line"><strong>Gold pin</strong> = decision this week \u00b7 <strong>gray pin</strong> = quiet</p>';
+    var stories = card.stories || [];
+    function storyHTML(st) {
+      var bullets = (st.bullets || []).map(function (b) { return "<li>" + b + "</li>"; }).join("");
+      return '<article class="mc-story"><h4>' + esc(st.headline) + '</h4>'
+        + (st.storyDate ? '<p class="mc-date">' + esc(st.storyDate) + "</p>" : "")
+        + (bullets ? '<ul class="mc-list">' + bullets + "</ul>" : "")
+        + (st.sourceName ? '<p class="mc-src">Source: ' + (st.sourceUrl ? '<a href="' + esc(st.sourceUrl) + '" target="_blank" rel="noopener">' + esc(st.sourceName) + "</a>" : esc(st.sourceName)) + "</p>" : "")
+        + (st.cardNext ? '<p class="mc-next">Next: ' + esc(st.cardNext) + "</p>" : "")
+        + recordBlock(st) + "</article>";
     }
-    if (card.kind === "project") {
+    /* Decided: latest story on the record (project status when no story) */
+    var decided = "";
+    var decidedIdx = 0;
+    for (var si = 0; si < stories.length; si++) { if (/NEWS THIS WEEK/i.test(stories[si].badge || "")) { decidedIdx = si; break; } }
+    if (stories.length) decided = storyHTML(stories[decidedIdx]);
+    else if (card.kind === "project") {
       var facts = [];
+      if (card.status) facts.push("<p><strong>Status:</strong> " + esc(card.status) + "</p>");
       if (card.location) facts.push("<p><strong>Location:</strong> " + esc(card.location) + "</p>");
       if (card.developer) facts.push("<p><strong>Developer:</strong> " + esc(card.developer) + "</p>");
       if (card.size) facts.push("<p><strong>Size:</strong> " + esc(card.size) + "</p>");
-      if (card.status) facts.push("<p><strong>Status:</strong> " + esc(card.status) + "</p>");
-      html += section("About this project", facts.join("") || "<p>No details on file yet.</p>", true);
-      var srcs = (card.sources || []).map(function (s) {
-        return '<li><a href="' + esc(s.url || s) + '" target="_blank" rel="noopener">' + esc(s.name || s.title || s.url || s) + "</a></li>";
-      }).join("");
-      if (srcs) html += section("Sources", '<ul class="mc-list">' + srcs + "</ul>", false);
-    } else {
-      var meets = (card.meetings || []).map(function (mt) {
-        return '<li><span class="mc-date">' + esc(fmtDate(mt.date)) + (mt.time ? " · " + esc(mt.time) : "") + '</span> <a href="' + esc(mt.officialSource) + '" target="_blank" rel="noopener">' + esc(mt.title || "Meeting") + "</a>" + (mt.status && mt.status !== "Confirmed" ? ' <span class="mc-status">' + esc(mt.status) + "</span>" : "") + "</li>";
-      }).join("");
-      html += section("Meetings", meets ? '<ul class="mc-list">' + meets + "</ul>" : "<p>No upcoming meetings on the calendar for this body.</p>", true);
-      var docs = (card.documents || []).map(function (d) {
-        return '<li><span class="mc-date">' + esc(fmtDate(d.date)) + '</span> <a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.title) + "</a></li>";
-      }).join("");
-      if (docs) html += section("Documents", '<ul class="mc-list">' + docs + "</ul>", false);
-      var stories = (card.stories || []).map(function (s) {
-        /* Bullets are authored HTML (source links included) and the week
-           view renders them as HTML; the card must match, not escape them
-           into visible <a href> text. Same authored store, same rendering. */
-        var bullets = (s.bullets || []).map(function (b) { return "<li>" + b + "</li>"; }).join("");
-        var html = '<article class="mc-story"><h4>' + esc(s.headline) + '</h4><p class="mc-date">' + esc(fmtDate(s.storyDate)) + "</p>"
-          + (bullets ? '<ul class="mc-list">' + bullets + "</ul>" : "")
-          + (s.sourceName ? '<p class="mc-src">Source: ' + (s.sourceUrl ? '<a href="' + esc(s.sourceUrl) + '" target="_blank" rel="noopener">' + esc(s.sourceName) + "</a>" : esc(s.sourceName)) + "</p>" : "")
-          + (s.cardNext ? '<p class="mc-next">Next: ' + esc(s.cardNext) + "</p>" : "")
-          + recordBlock(s)
-          + "</article>";
-        return html;
-      }).join("");
-      html += section("Stories from the record", stories || "<p>No stories on the record for this place yet.</p>", false);
-      if (card.meetsHtml) html += section("About this place", '<div class="mc-meets">' + card.meetsHtml + "</div>", false);
-    }
+      decided = facts.join("") || "<p>No details on file yet.</p>";
+    } else decided = "<p>Quiet this week \u2014 no new decision on the record for this place.</p>";
+    html += section("Decided", decided, true);
+    /* Money: labeled amount + government chart where one exists */
+    var money = "";
+    if (card.moneyAmount) money += '<div class="mc-money"><span class="mc-money-label">' + esc(card.moneyLabel || "Amount") + '</span><span class="mc-money-amt">' + esc(card.moneyAmount) + "</span></div>";
+    if (card.kind !== "project" && GOV_CHARTS[pin.slug]) money += '<p class="mc-chart-kicker">Money at a glance \u2014 FY2026-27 adopted General Fund</p><div class="mc-chart-slot" data-gov-chart="' + GOV_CHARTS[pin.slug] + '"><p class="mc-status-line" role="status">Loading the money chart\u2026</p></div>';
+    if (money) html += section("Money", money, true);
+    /* Next: next meeting first, then the meeting list */
+    var meetingsList = card.meetings || [];
+    var todayIso = new Date().toISOString().slice(0, 10);
+    var next = null;
+    for (var i = 0; i < meetingsList.length; i++) { if (meetingsList[i].date && meetingsList[i].date >= todayIso) { next = meetingsList[i]; break; } }
+    if (!next && meetingsList.length) next = meetingsList[0];
+    var nextHtml = "";
+    if (next) nextHtml += '<p class="mc-next-meeting"><strong>Next meeting:</strong> ' + esc(fmtDate(next.date)) + (next.time ? " \u00b7 " + esc(next.time) : "") + (next.title ? " \u2014 " + esc(next.title) : "") + "</p>";
+    var meets = meetingsList.map(function (mt) {
+      return '<li><span class="mc-date">' + esc(fmtDate(mt.date)) + (mt.time ? " \u00b7 " + esc(mt.time) : "") + '</span> <a href="' + esc(mt.officialSource) + '" target="_blank" rel="noopener">' + esc(mt.title || "Meeting") + "</a>" + (mt.status && mt.status !== "Confirmed" ? ' <span class="mc-status">' + esc(mt.status) + "</span>" : "") + "</li>";
+    }).join("");
+    nextHtml += meets ? '<ul class="mc-list">' + meets + "</ul>" : "<p>No upcoming meetings on the calendar for this body.</p>";
+    if (card.meetsHtml) nextHtml += '<div class="mc-meets">' + card.meetsHtml + "</div>";
+    html += section("Next", nextHtml, true);
+    /* Documents: official documents (project sources fold in here) */
+    var docs = (card.documents || []).map(function (d) {
+      return '<li><span class="mc-date">' + esc(fmtDate(d.date)) + '</span> <a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.title) + "</a></li>";
+    }).join("");
+    var srcs = (card.sources || []).map(function (src) {
+      return '<li><a href="' + esc(src.url || src) + '" target="_blank" rel="noopener">' + esc(src.label || src.name || src.title || src.url || src) + "</a></li>";
+    }).join("");
+    if (docs || srcs) html += section("Documents", '<ul class="mc-list">' + docs + srcs + "</ul>", false);
+    /* History: earlier stories from the record */
+    var hist = stories.filter(function (_, hi) { return hi !== decidedIdx; }).map(storyHTML).join("");
+    /* Corrections on this card (reader-visible, Dec. 15, 2026) */
+    var corrs = (card.corrections || []).map(function (c) {
+      return '<li><span class="mc-date">' + esc(fmtDate(c.date)) + '</span> ' + esc(c.change || "") + "</li>";
+    }).join("");
+    if (corrs) html += section("Corrections", '<ul class="mc-list">' + corrs + "</ul>", true);
+    html += section("History", hist || "<p>No earlier stories on the record for this place yet.</p>", false);
     html += '<div class="rd-sugg-slot" data-sugg data-context="place:' + esc(pin.slug) + '"><div class="rd-sugg-doors"><button type="button" class="rd-sugg-door" data-door="correction">Report a correction</button><button type="button" class="rd-sugg-door" data-door="tip">Send a tip</button><button type="button" class="rd-sugg-door" data-door="suggestion">Make a suggestion</button></div></div>';
     body.innerHTML = html;
     wireSections();
