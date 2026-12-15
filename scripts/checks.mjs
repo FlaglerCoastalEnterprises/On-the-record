@@ -115,7 +115,7 @@ if (/plain English\.?<\/(h1|h2|p)>/i.test(home)) fail('"plain English" is back a
 
 // 7. Privacy and wording across every served text file.
 // The private number is never written in this public repo: it comes from the
-// PRIVATE_PHONE secret in GitHub's settings. Without it, this one check is skipped.
+// PRIVATE_PHONE_NUMBER secret in GitHub's settings. Without it, this one check is skipped.
 const PRIVATE_PHONE = (process.env.PRIVATE_PHONE || '').replace(/\D/g, '');
 if (!PRIVATE_PHONE) warn('PRIVATE_PHONE secret not set: private-number check skipped');
 const textFiles = [...pages, ...readdirSync(root).filter((f) => /\.(js|json|txt|xml|webmanifest)$/.test(f)), ...jsonFiles];

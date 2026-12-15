@@ -27,7 +27,7 @@ jobs:
           node-version: 20
       - name: Pre-publish checks
         env:
-          PRIVATE_PHONE: ${{ secrets.PRIVATE_PHONE }}
+          PRIVATE_PHONE: ${{ secrets.PRIVATE_PHONE_NUMBER }}
         run: node scripts/checks.mjs
 
   publish:
