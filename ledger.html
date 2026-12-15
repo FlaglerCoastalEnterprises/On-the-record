@@ -1,292 +1,62 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" type="image/png" href="/favicon-64.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>The Public Ledger — Where the money is — On The Record</title>
-<meta name="description" content="The combined general funds of Flagler County's six governments, FY2026–27 adopted — every figure sourced; one instrument pending.">
-<meta name="theme-color" content="#061A33">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Public Ledger — progressive-depth template preview (internal)</title>
 <style>
-:root{--navy950:#04101F;--navy900:#061A33;--navy800:#0A2342;--navy700:#103A66;--gold:#E8B84B;--gold-deep:#715628;--gold-soft:#B28D57;--cream:#FAF7F0;--ink:#16283C;--muted:#5B6577;--line:#ECE5D3;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,-apple-system,sans-serif}
-*{box-sizing:border-box;margin:0}
-body{font-family:var(--sans);background:var(--cream);color:var(--ink);font-size:17px;line-height:1.45;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
-a{color:var(--navy700)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-/* Masthead: desktop frame only (mobile frame 3 opens on the kicker) */
-.masthead{display:none;background:var(--navy800);color:#fff;align-items:center;gap:14px;padding:14px 32px;border-bottom:3px solid var(--gold)}
-.masthead .mono{flex:none;width:44px;height:44px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:var(--gold);font-size:15px;text-decoration:none}
-.masthead .brand{color:#fff;text-decoration:none;line-height:1.15;min-height:48px;display:flex;flex-direction:column;justify-content:center}
-.masthead .brand b{font-family:var(--serif);font-size:20px}
-.masthead .brand span{font-size:11px;font-weight:700;letter-spacing:.18em;color:#C7D5E8}
-.desk-nav{margin-left:auto;display:flex;gap:6px;align-items:center}
-.desk-nav a,.desk-nav button{color:#fff;text-decoration:none;font:600 16px var(--sans);background:none;border:0;cursor:pointer;min-height:48px;display:inline-flex;align-items:center;padding:10px 14px;border-radius:8px}
-.desk-nav a[aria-current="page"]{color:#C9A227}
-.desk-nav a:hover,.desk-nav button:hover{color:var(--gold)}
-/* Hero — frame 3 */
-.hero{background:var(--navy800);color:#fff;padding:22px 16px 20px}
-.hero-in{max-width:1180px;margin:0 auto}
-.hero .kicker{color:var(--gold);font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
-.hero h1{font-family:var(--serif);font-size:clamp(34px,9vw,44px);line-height:1.05;margin:8px 0 10px;font-weight:700}
-.hero p{color:#C7D5E8;font-size:17px;max-width:36em}
-main{max-width:1180px;margin:0 auto;padding:16px 16px 10px}
-/* Ledger sub-views (kept from the prior page) */
-.viewtabs{display:flex;gap:6px;max-width:640px;overflow-x:auto;padding:3px 38px 14px 3px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
-.viewtabs::-webkit-scrollbar{display:none}
-.viewtabs button{flex:0 0 auto;min-height:48px;padding:10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--navy800);font:700 14px var(--sans);cursor:pointer;white-space:nowrap}
-.viewtabs button[aria-current="page"]{background:var(--navy800);border-color:var(--navy800);color:#C9A227}
-.view{display:none}.view.on{display:block}
-h2.sec{color:var(--gold-deep);font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:14px 4px 12px}
-h2.sec:first-child{margin-top:2px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 2px 10px rgba(10,35,66,.05)}
-.combined .fig{font-family:var(--serif);font-weight:600;font-size:clamp(36px,10vw,44px);color:var(--navy800);line-height:1.05}
-.row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
-.name{font-family:var(--serif);font-weight:700;font-size:20px;color:var(--navy800)}
-.fig{font-weight:800;font-size:17px;color:var(--navy800);white-space:nowrap}
-.gloss{color:var(--muted);font-size:15.5px;margin-top:2px}
-.bar{height:9px;border-radius:99px;background:#EFE7D2;margin:12px 0 9px;overflow:hidden}
-.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--navy800),var(--gold-soft) 70%,var(--gold))}
-.sub{color:#8494A6;font-size:14.5px}
-.pending{display:inline-block;margin-top:8px;background:#F3EAD2;color:var(--gold-deep);font-size:13.5px;font-weight:800;border-radius:999px;padding:5px 12px}
-.bev p{color:var(--muted);font-size:16.5px}
-.bev b{color:var(--navy800)}
-.note{color:var(--muted);font-size:16px;margin:14px 4px}
-.note a{display:inline-flex;align-items:center;min-height:48px;font-weight:700}
-.sharebar{display:flex;height:16px;border-radius:99px;overflow:hidden;margin:4px 0 12px}
-.sharebar i{display:block;height:100%}
-.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:600}
-.legend span{display:inline-flex;align-items:center;gap:7px}
-.dot{width:11px;height:11px;border-radius:3px;display:inline-block}
-.ladder-card{display:flex;align-items:center;gap:14px}.ladder-card>div{min-width:0}.ladder-card .name{font-size:19px}.ladder-card .fig{align-self:flex-start;padding-top:3px}
-.num{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:19px;background:var(--navy800);color:var(--gold)}
-.num.next{background:#FBF6E4;color:var(--gold-deep);border:1.5px dashed var(--gold-soft)}
-.num.unlit{background:#EEF0F3;color:#9AA7B5}
-.badge{font-size:11px;font-weight:800;letter-spacing:.08em;border-radius:999px;padding:3px 9px;vertical-align:3px;margin-left:7px}
-.badge.live{background:var(--navy800);color:#fff}
-.badge.nextb{background:#F3EAD2;color:var(--gold-deep)}
-.unlit-t{color:#8494A6}
-.place-row{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:64px;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:14px;box-shadow:0 2px 10px rgba(10,35,66,.05);font:600 17px var(--sans);color:var(--ink);cursor:pointer}
-footer{display:none;background:var(--navy800);color:#C7D5E8;padding:18px 32px;font-size:15px;justify-content:space-between;gap:20px;margin-top:26px}
-/* Bottom nav — HOME | MAP | THIS WEEK | LEDGER | MORE */
-.bottomnav{position:fixed;left:0;right:0;bottom:0;background:var(--navy800);display:flex;border-top:1px solid rgba(232,184,75,.35);padding-bottom:env(safe-area-inset-bottom);z-index:30}
-.bottomnav a,.bottomnav button{flex:1;min-width:0;min-height:60px;background:none;border:0;color:#B9C9E2;text-decoration:none;font:800 11px var(--sans);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:8px 2px}
-.bottomnav svg{width:44px;height:26px;padding:2px 11px;border-radius:999px}
-.bottomnav [aria-current="page"]{color:#C9A227}
-.bottomnav [aria-current="page"] svg{background:rgba(201,162,39,.18)}
-/* More sheet (mirrors index.html) */
-.sheet-dim{position:fixed;inset:0;background:rgba(4,16,31,.55);z-index:40}
-.more-sheet{position:fixed;left:0;right:0;bottom:0;background:var(--cream);border-radius:20px 20px 0 0;z-index:41;max-height:86svh;overflow-y:auto;padding:10px 16px calc(18px + env(safe-area-inset-bottom))}
-.more-sheet .grip{width:44px;height:5px;border-radius:99px;background:#D8CFB4;margin:4px auto 8px}
-.more-sheet h2{font-family:var(--serif);color:var(--navy800);font-size:24px;margin:0 4px 6px}
-.more-sheet .grp{color:var(--gold-deep);font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:16px 4px 8px}
-.more-sheet a{display:flex;justify-content:space-between;align-items:center;min-height:56px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin-bottom:8px;color:var(--navy800);font-weight:700;text-decoration:none}
-.more-sheet a span{color:var(--gold-deep)}
-.sheet-close{position:absolute;top:12px;right:14px;width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:var(--navy800);font-size:20px;cursor:pointer}
-[hidden]{display:none!important}
-@media(min-width:900px){
-  body{font-size:18px;padding-bottom:0}
-  .masthead{display:flex}
-  .hero{padding:34px 32px 40px}
-  .hero h1{font-size:52px}
-  main{padding:24px 32px 8px}
-  .viewtabs button{font-size:15px}
-  .bottomnav{display:none}
-  footer{display:flex}
-  /* Desktop frame 3: two columns — combined/county/Palm left,
-     Flagler Beach/Beverly right, remaining governments below. */
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:start}
-  .c-combined{grid-column:1;grid-row:1}.c-county{grid-column:1;grid-row:2}.c-palm{grid-column:1;grid-row:3}.c-marineland{grid-column:1;grid-row:4}
-  .c-fb{grid-column:2;grid-row:1}.c-bev{grid-column:2;grid-row:2}.c-bunnell{grid-column:2;grid-row:3}.c-note{grid-column:2;grid-row:4}
-}
-</style>
-</head>
-<body>
-<header class="masthead">
-  <a class="mono" href="/#/home" aria-label="On The Record home">OTR</a>
-  <a class="brand" href="/#/home"><b>On The Record</b><span>FLAGLER COUNTY · FLORIDA</span></a>
-  <nav class="desk-nav" aria-label="On The Record">
-    <a href="/#/home">Home</a><a href="/#/map">Map</a><a href="/#/week">This Week</a>
-    <a href="/ledger" aria-current="page">Ledger</a>
-    <button type="button" data-more aria-haspopup="dialog">More</button>
-  </nav>
-</header>
-
-<section class="hero"><div class="hero-in">
-  <p class="kicker">The Public Ledger</p>
-  <h1>Where the money is.</h1>
-  <p>General Fund figures, FY2026–27 adopted. Adopted totals and general funds are never mixed — every number labeled.</p>
-</div></section>
-
-<main>
-  <nav class="viewtabs" id="viewtabs" aria-label="Public Ledger views"></nav>
-  <section class="view" id="view-ledger" aria-label="Ledger"></section>
-  <section class="view" id="view-ladder" aria-label="Ladder"></section>
-  <section class="view" id="view-places" aria-label="Places"></section>
-  <section class="view" id="view-compare" aria-label="Compare"></section>
-  <section class="view" id="view-sources" aria-label="Sources"></section>
-</main>
-
-<footer><span>On The Record · Flagler Coastal Enterprises LLC</span><span>Corrections stated openly</span></footer>
-
-<nav class="bottomnav" aria-label="On The Record">
-  <a href="/#/home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.2 12 3l9 8.2"/><path d="M5.2 9.8V21h13.6V9.8"/><path d="M9.5 21v-6h5v6"/></svg>Home</a>
-  <a href="/#/map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.2S5 15.6 5 10a7 7 0 1 1 14 0c0 5.6-7 11.2-7 11.2z"/><circle cx="12" cy="10" r="2.6"/></svg>Map</a>
-  <a href="/#/week"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>This Week</a>
-  <a href="/ledger" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M16.5 6.2c-.8-1-2.4-1.6-4.5-1.6-2.8 0-4.5 1.4-4.5 3.4 0 4.6 9.3 2.4 9.3 6.6 0 2.1-2 3.6-4.8 3.6-2.3 0-4-.8-4.9-2"/></svg>Ledger</a>
-  <button type="button" data-more aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</button>
-</nav>
-
-<div class="sheet-dim" id="sheetDim" hidden></div>
-<div class="more-sheet" id="moreSheet" role="dialog" aria-modal="true" aria-label="More" hidden>
-  <div class="grip" aria-hidden="true"></div>
-  <h2>More</h2>
-  <button class="sheet-close" id="sheetClose" type="button" aria-label="Close menu">✕</button>
-  <p class="grp">Stay informed</p>
-  <a href="/#/newsletter">Newsletter <span aria-hidden="true">›</span></a>
-  <a href="/#/archive">Archive <span aria-hidden="true">›</span></a>
-  <p class="grp">Explore</p>
-  <a href="/#/topics/meetings">Meetings <span aria-hidden="true">›</span></a>
-  <a href="/#/topics/money">Money <span aria-hidden="true">›</span></a>
-  <a href="/#/topics/development">Development <span aria-hidden="true">›</span></a>
-  <a href="/#/topics/safety">Public Safety <span aria-hidden="true">›</span></a>
-  <a href="/#/topics/schools">Schools <span aria-hidden="true">›</span></a>
-  <a href="/#/topics/community">Community <span aria-hidden="true">›</span></a>
-  <p class="grp">About</p>
-  <a href="/#/about">About Us <span aria-hidden="true">›</span></a>
-  <a href="/sources">Sources &amp; Methodology <span aria-hidden="true">›</span></a>
-</div>
-
+:root{--navy950:#04101F;--card:#0A2342;--gold:#E8B84B;--ink:#fff;--soft:#C7D5E8;--mute:#8FA6C4;--line:#1C3E68;--blue:#2E9BE6}
+*{box-sizing:border-box}body{margin:0;background:var(--navy950);color:var(--ink);font:18px/1.5 Inter,system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:24px 20px 64px}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.08em;font-size:14px;text-transform:uppercase}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:34px;line-height:1.15;margin:10px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+.total{font-size:38px;font-weight:800}.label{color:var(--soft)}
+.row{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:14px 16px;margin:10px 0;min-height:56px;font:inherit;cursor:pointer}
+.row b{float:right;color:var(--gold)}.bar{height:8px;border-radius:4px;background:var(--blue);margin-top:10px;clear:both}
+.btn{display:block;width:100%;min-height:56px;border-radius:14px;border:0;background:var(--gold);color:var(--navy950);font:700 18px Inter,system-ui,sans-serif;margin:12px 0;cursor:pointer}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.k{color:var(--mute);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:18px}
+.v{border-bottom:1px solid var(--line);padding-bottom:12px}
+.switcher button{min-height:52px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--soft);padding:10px 18px;margin:0 8px 8px 0;font:inherit;cursor:pointer}
+.switcher button[aria-current="true"]{background:var(--gold);color:var(--navy950);font-weight:700}
+</style></head><body><main id="app"></main>
+<script src="ledger-data.js"></script>
 <script>
-/* Every figure cross-checked against canonical-facts.md budget anchors
-   (FY2026-27 adopted, entered Dec. 7-8, 2026). Adopted figures only;
-   general funds never mixed with adopted totals. Combined re-adds:
-   216,446,194+88,006,917+16,197,955+9,471,027+1,486,447+224,520
-   = 331,833,060. */
-var GLOSS="General Fund — main operating budget";
-var PLACES=[{
-  id:"flagler",label:"Flagler County, FL",fy:"FY2026–27",
-  governments:[
-    {name:"Flagler County",cls:"c-county",gf:216446194,total:333288593,resolution:"Res. 2026-53",adopted:"adopted Sept. 14",color:"#0A2342"},
-    {name:"Palm Coast",cls:"c-palm",gf:88006917,total:533947885,resolution:"Res. 2026-125",adopted:"adopted Sept. 23",color:"#C9A227"},
-    {name:"Flagler Beach",cls:"c-fb",gf:16197955,total:44493404,resolution:"Res. 2026-69",adopted:"adopted Sept. 24",color:"#3E6491"},
-    {name:"Beverly Beach",cls:"c-bev",gf:1486447,total:1609840,resolution:null,adopted:null,pending:"Adoption instrument pending verification",color:"#B7A77E"},
-    {name:"Bunnell",cls:"c-bunnell",gf:9471027,total:43209475,resolution:"Res. 2026-15",adopted:"adopted Sept. 28",color:"#D9C58A"},
-    {name:"Marineland",cls:"c-marineland",gf:224520,total:224520,resolution:"Res. 2026-05",adopted:"adopted Sept. 28",color:"#CFC4A6"}
-  ]
-}];
-var LADDER=[
-  {n:1,name:"Flagler County",badge:"LIVE",cls:"live",sub:"6 governments · every figure sourced; one instrument pending",place:"flagler"},
-  {n:2,name:"Northeast Florida",badge:"NEXT",cls:"next",sub:"Volusia · St. Johns · Putnam · Clay · Duval"},
-  {n:3,name:"Florida",cls:"unlit",sub:"67 counties, one ledger"},
-  {n:4,name:"United States",cls:"unlit",sub:"Every general fund in America"}
-];
-var place=PLACES[0];
-function money(n){return "$"+n.toLocaleString("en-US");}
-function shortM(n){return n>=1e6?"$"+(n/1e6).toFixed(1)+"M":"$"+Math.round(n/1000)+"K";}
-function combined(p){return p.governments.reduce(function(s,g){return s+g.gf;},0);}
-function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;");}
-/* Main card, as pictured: name + short figure, relative bar (share of the
-   combined general funds), resolution/adopted line. Exact figure and the
-   plain gloss ride on every card. */
-function govCard(g,total){
-  if(g.pending){
-    return '<article class="card bev '+g.cls+'"><p><b>'+esc(g.name)+'</b> — adoption instrument pending verification. We label what we can&rsquo;t yet prove.</p>'
-      +'<p class="gloss">'+money(g.gf)+' · '+GLOSS+', '+place.fy+' published budget summary</p>'
-      +'<span class="pending">'+esc(g.pending)+'</span></article>';
-  }
-  return '<article class="card '+g.cls+'"><div class="row"><span class="name">'+esc(g.name)+'</span><span class="fig">'+shortM(g.gf)+'</span></div>'
-    +'<p class="gloss">'+GLOSS+' · '+money(g.gf)+' exact</p>'
-    +'<div class="bar" role="img" aria-label="'+esc(g.name)+' holds '+Math.round(g.gf/total*100)+'% of the combined general funds"><i style="width:'+Math.max(1.5,g.gf/total*100)+'%"></i></div>'
-    +'<p class="sub">'+esc(g.resolution)+' · '+esc(g.adopted)+'</p></article>';
-}
-function renderLedger(){
-  var total=combined(place),g=place.governments;
-  document.getElementById("view-ledger").innerHTML='<div class="cards">'
-    +'<article class="card combined c-combined"><p class="fig">'+money(total)+'</p>'
-    +'<p class="gloss">Combined general funds · six governments</p>'
-    +'<p class="gloss">General Funds — each government&rsquo;s main operating budget, '+place.fy+' adopted — every figure sourced; one instrument pending</p></article>'
-    +g.map(function(x){return govCard(x,total);}).join("")
-    +'<article class="card c-note"><p class="gloss">Bars show each government&rsquo;s share of the combined general funds. Adopted totals are never mixed in. <a href="/budget">Follow the Money</a> carries the full breakdown.</p></article>'
-    +'</div>';
-}
-function renderLadder(){
-  var total=combined(place),g=place.governments;
-  var cards=LADDER.map(function(l){
-    var fig=l.place?'<span class="fig">'+shortM(total)+'</span>':"";
-    var badge=l.badge?'<span class="badge '+(l.cls==="live"?"live":"nextb")+'">'+l.badge+'</span>':"";
-    return '<article class="card ladder-card"><span class="num '+l.cls+'">'+l.n+'</span><div style="flex:1"><span class="name'+(l.cls==="unlit"?" unlit-t":"")+'">'+l.name+'</span>'+badge+'<p class="gloss">'+l.sub+'</p>'
-      +(l.place?'<p class="gloss">General Funds — main operating budgets, '+place.fy+' adopted</p>':"")+'</div>'+fig+'</article>';
-  }).join("");
-  document.getElementById("view-ladder").innerHTML='<h2 class="sec">The ladder</h2>'+cards
-    +'<h2 class="sec">Inside Flagler County</h2>'
-    +g.map(function(x){return govCard(x,total);}).join("");
-}
-function renderPlaces(){
-  document.getElementById("view-places").innerHTML='<h2 class="sec">Places</h2>'
-    +PLACES.map(function(p){return '<button class="place-row" data-place="'+p.id+'"><span>'+esc(p.label)+'<br><span class="gloss">General Funds combined — main operating budgets, '+p.fy+' adopted</span></span><span class="fig">'+shortM(combined(p))+'</span></button>';}).join("")
-    +'<p class="note">Flagler County is the one live ledger — every figure sourced; one instrument pending. A place appears here only when every number on it is sourced to its adoption resolution — no placeholder places.</p>';
-  Array.prototype.forEach.call(document.querySelectorAll("[data-place]"),function(b){
-    b.addEventListener("click",function(){place=PLACES.filter(function(p){return p.id===b.dataset.place;})[0];renderAll();show("ledger");});
-  });
-}
-function renderCompare(){
-  var total=combined(place),g=place.governments;
-  var groups=[
-    {label:"County",value:g[0].gf,color:g[0].color},
-    {label:"Palm Coast",value:g[1].gf,color:g[1].color},
-    {label:"Flagler Beach",value:g[2].gf,color:g[2].color},
-    {label:"Bunnell + towns",value:g[4].gf+g[3].gf+g[5].gf,color:"#D9C58A"}
-  ];
-  var bar=groups.map(function(x){return '<i style="width:'+(x.value/total*100)+'%;background:'+x.color+'"></i>';}).join("");
-  var legend=groups.map(function(x){return '<span><i class="dot" style="background:'+x.color+'"></i>'+x.label+' '+Math.round(x.value/total*100)+'%</span>';}).join("");
-  document.getElementById("view-compare").innerHTML='<h2 class="sec">Who holds it · '+place.fy+'</h2>'
-    +'<div class="card"><div class="sharebar" role="img" aria-label="Share of combined general funds">'+bar+'</div><div class="legend">'+legend+'</div>'
-    +'<p class="gloss" style="margin-top:10px">'+money(total)+' combined · General Funds only — main operating budgets</p></div>'
-    +'<h2 class="sec">Six governments, side by side</h2>'
-    +g.map(function(x){return govCard(x,total);}).join("")
-    +'<p class="note">Bars are each government&rsquo;s share of the combined general funds. The denominator is the General Fund for every government — adopted totals are never mixed in.</p>';
-}
-function renderSources(){
-  var g=place.governments;
-  document.getElementById("view-sources").innerHTML='<h2 class="sec">Sources</h2>'
-    +g.map(function(x){
-      var line=x.resolution?x.resolution.replace("Res.","Resolution")+", "+x.adopted+" — "+GLOSS+": "+money(x.gf)+(x.total!==x.gf?". Adopted total budget (all funds, labeled separately): "+money(x.total):". Single-fund town: total = General Fund.")
-        :"Published FY2027 budget summary — "+GLOSS+": "+money(x.gf)+"; town total "+money(x.total)+". No resolution number or adoption date in the official record reached so far.";
-      return '<article class="card"><span class="name">'+esc(x.name)+'</span><p class="gloss">'+esc(line)+'</p>'
-        +(x.pending?'<span class="pending">'+esc(x.pending)+'</span>':"")+'</article>';
-    }).join("")
-    +'<p class="note">Adopted figures only — every figure sourced; one instrument pending. Past-year actuals are never blended into these numbers.</p>';
-}
-var TABS=[["ledger","Ledger"],["ladder","Ladder"],["places","Places"],["compare","Compare"],["sources","Sources"]];
-function show(view){
-  TABS.forEach(function(t){document.getElementById("view-"+t[0]).classList.toggle("on",t[0]===view);});
-  Array.prototype.forEach.call(document.querySelectorAll("#viewtabs button"),function(b){
-    if(b.dataset.view===view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");
-  });
-  window.scrollTo(0,0);
-  if(location.hash!=="#"+view)history.replaceState(null,"","#"+view);
-}
-function renderAll(){renderLedger();renderLadder();renderPlaces();renderCompare();renderSources();}
-document.getElementById("viewtabs").innerHTML=TABS.map(function(t){return '<button data-view="'+t[0]+'">'+t[1]+'</button>';}).join("");
-Array.prototype.forEach.call(document.querySelectorAll("#viewtabs button"),function(b){
-  b.addEventListener("click",function(){show(b.dataset.view);});
-});
-/* More sheet */
-var sheet=document.getElementById("moreSheet"),dim=document.getElementById("sheetDim");
-function setSheet(open){sheet.hidden=!open;dim.hidden=!open;if(open)document.getElementById("sheetClose").focus();}
-Array.prototype.forEach.call(document.querySelectorAll("[data-more]"),function(b){
-  b.addEventListener("click",function(){setSheet(true);});
-});
-document.getElementById("sheetClose").addEventListener("click",function(){setSheet(false);});
-dim.addEventListener("click",function(){setSheet(false);});
-document.addEventListener("keydown",function(e){if(e.key==="Escape")setSheet(false);});
-renderAll();
-var start=(location.hash||"").slice(1);
-show(TABS.some(function(t){return t[0]===start;})?start:"ledger");
-</script>
-</body>
-</html>
+const money=n=>"$"+n.toLocaleString("en-US");
+const short=n=>n>=1e6?"$"+(n/1e6).toFixed(1)+"M":"$"+(n/1e3).toFixed(0)+"K";
+const lit=c=>c.governments.length===c.roster&&c.governments.every(g=>g.recordStatus.startsWith("verified"));
+const app=document.getElementById("app");
+function switcher(cur){return `<nav class="switcher" aria-label="Counties">${COUNTIES.map(c=>
+ `<button aria-current="${c.id===cur}" onclick="location.hash='#/${c.id}'">${c.name}${lit(c)?"":" · gathering"}</button>`).join("")}</nav>`}
+function layer1(c){
+ if(!lit(c)){const done=c.governments.filter(g=>g.recordStatus.startsWith("verified")).length;
+  app.innerHTML=`<div class="eyebrow">The Public Ledger</div><h1>${c.name}</h1>${switcher(c.id)}
+  <div class="card"><div class="total">Gathering</div><p class="label">${done} of ${c.roster} governments sourced and verified so far. This county lights only when every number is sourced — no partial totals, ever.</p></div>
+`;return}
+ const total=c.governments.reduce((s,g)=>s+g.amount,0),max=Math.max(...c.governments.map(g=>g.amount));
+ app.innerHTML=`<div class="eyebrow">The Public Ledger</div><h1>Where ${c.name.replace(" County","")}'s public money sits</h1>${switcher(c.id)}
+ <div class="card"><div class="total">$${(total/1e6).toFixed(1)} million</div>
+ <p class="label">Adopted general funds, FY2026–27, ${c.roster} governments. Exact: ${money(total)}.</p>${c.governments.filter(g=>g.disclosure).map(g=>`<p class="label">One disclosure: ${g.name} (${money(g.amount)}, ${g.period} ${g.measure.toLowerCase()}) ${g.disclosure}.</p>`).join("")}</div>
+ <h2>Who holds it — tap one</h2>
+ ${c.governments.map((g,i)=>`<button class="row" onclick="location.hash='#/${c.id}/${i}'">${g.name}<b>${short(g.amount)}</b><div class="bar" style="width:${Math.max(2,g.amount/max*100)}%"></div></button>`).join("")}
+ <p class="label">Gathering next: ${GATHERING.map(g=>`${g.name} — ${g.verified} of ${g.roster} governments verified`).join(" · ")}. Counties light only when every number is sourced.</p>`}
+function layer2(c,g,i){
+ app.innerHTML=`<button class="btn alt" onclick="location.hash='#/${c.id}'">‹ All governments</button>
+ <div class="eyebrow">${g.name}</div><div class="total">${money(g.amount)}</div>
+ <p class="label">${g.measure}, ${g.period}. ${g.plain||""}</p>
+ ${g.worthKnowing?`<div class="card"><div class="eyebrow">Worth knowing</div><p>${g.worthKnowing}</p></div>`:""}
+ <button class="btn alt" onclick="location.hash='#/${c.id}/${i}/proof'">Show me the proof ›</button>
+`}
+function layer3(c,g,i,mode){
+ const rows=[["Measure",g.measure],["Fiscal period",g.period],["Status",g.status],["Instrument",g.instrument],
+  ...(g.notThis?[["Not this",g.notThis]]:[]),["Verified",g.verified||"—"]];
+ app.innerHTML=`<button class="btn alt" onclick="location.hash='#/${c.id}/${i}'">‹ ${g.name}</button>
+ <div class="eyebrow">The proof</div><h1>${g.name} — source record</h1>
+ ${rows.map(([k,v])=>`<div class="k">${k}</div><div class="v">${v}</div>`).join("")}
+`}
+function route(){const p=location.hash.replace("#/","").split("/").filter(Boolean);
+ const c=COUNTIES.find(x=>x.id===p[0])||COUNTIES[0];
+ if(p[1]===undefined)return layer1(c);
+ const g=c.governments[+p[1]]; if(!g||!lit(c))return layer1(c);
+ if(p[2])return layer3(c,g,+p[1],p[2]); return layer2(c,g,+p[1])}
+addEventListener("hashchange",route);route();
+</script></body></html>
