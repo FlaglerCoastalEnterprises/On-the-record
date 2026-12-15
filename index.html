@@ -843,7 +843,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
     <li><strong>Check us.</strong> Every item carries a source line, so you can go straight to the agenda, minutes, video or article it came from and read the original.</li>
   </ul>
   <p><strong>The official records we check:</strong> <a href="https://flaglercofl.portal.civicclerk.com/" target="_blank" rel="noopener">Flagler County CivicClerk</a> · <a href="https://go.boarddocs.com/fla/flcsd/Board.nsf/Public" target="_blank" rel="noopener">Flagler Schools BoardDocs</a> · <a href="https://www.palmcoast.gov/agendas" target="_blank" rel="noopener">Palm Coast agenda center</a> · <a href="https://www.bunnellcity.us/1479/Agendas-Minutes" target="_blank" rel="noopener">City of Bunnell agendas &amp; minutes</a> · <a href="https://flaglerbeach-fl.municodemeetings.com/" target="_blank" rel="noopener">Flagler Beach meetings hub</a></p>
-  <p style="font-size:13px;color:#64748B">Meeting calendar: <a href="https://publicdocket.coastalenterprises386.workers.dev/" target="_blank" rel="noopener">PublicDocket</a></p>
+  <p style="font-size:13px;color:#64748B">Meeting calendar: <a href="https://publicdocket.coastalenterprises386.workers.dev/" target="_blank" rel="noopener">our meeting calendar</a></p>
 </section>
 
 <section class="info-card" id="terms" aria-label="Terms of use and public records">
@@ -3156,7 +3156,7 @@ var CAL_DAYS=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 var CAL_MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function calWhen(m){ var s=calStart(m); var h=s.getHours(), ap=h>=12?"p.m.":"a.m."; var h12=h%12; if(h12===0) h12=12; var min=s.getMinutes(); return CAL_DAYS[s.getDay()]+" "+CAL_MONTHS[s.getMonth()]+" "+s.getDate()+" \u00b7 "+h12+(min?":"+("0"+min).slice(-2):"")+" "+ap; }
 var CAL_PD=null,CAL_PD_LOADING=false;
-function calPillHTML(sid,panel){ return '<a class="btn-cal'+(panel?' btn-cal-panel':'')+'" href="https://publicdocket.coastalenterprises386.workers.dev/?e='+sid+'">' + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Add to calendar<span class="cal-via">via PublicDocket</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg></a>'; }
+function calPillHTML(sid,panel){ return '<a class="btn-cal'+(panel?' btn-cal-panel':'')+'" href="https://publicdocket.coastalenterprises386.workers.dev/?e='+sid+'">' + '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Add to calendar<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M9 6h9v9"/></svg></a>'; }
 function calSidFor(m){ if(!m||!m.bk||!CAL_PD) return ""; return CAL_PD[m.bk+"|"+m.ymd+"|"+m.hm]||""; }
 function calFillSlots(){
   if(!CAL_PD||typeof document==="undefined") return;
@@ -3199,7 +3199,7 @@ function calPanelHTML(fid){
       var sid=calSidFor(m); if(sid) return '<div class="cal-panel">'+calPillHTML(sid,true)+'</div>'; } }
   if(!any||CAL_PD) return "";
   calLoadPD(); return '<div class="cal-panel"><span data-cal-fid="'+fid+'" data-cal-panel="1"></span></div>'; }
-function calWeekHTML(){ var rows=""; CAL_MEETINGS.forEach(function(m,i){ if(!calUpcoming(m)) return; rows+='<div class="cal-row"><span class="cal-when">'+calWhen(m)+'</span><span class="cal-what">'+m.title+'<span class="cal-loc">'+m.loc+'</span></span>'+calBtnHTML(i,false)+'</div>'; }); if(!rows) return ""; return '<div class="cal-box"><h2 class="cal-head">Upcoming meetings</h2><p class="cal-sub">Add any meeting to your own calendar \u2014 the calendar lives on PublicDocket, our meeting calendar. One tap there, no account.</p>'+rows+'</div>'; }
+function calWeekHTML(){ var rows=""; CAL_MEETINGS.forEach(function(m,i){ if(!calUpcoming(m)) return; rows+='<div class="cal-row"><span class="cal-when">'+calWhen(m)+'</span><span class="cal-what">'+m.title+'<span class="cal-loc">'+m.loc+'</span></span>'+calBtnHTML(i,false)+'</div>'; }); if(!rows) return ""; return '<div class="cal-box"><h2 class="cal-head">Upcoming meetings</h2><p class="cal-sub">Add any meeting to your own calendar \u2014 one tap, no account.</p>'+rows+'</div>'; }
 
 /* ---------- Home: top stories ----------
    The weekly load re-chooses these: WEEK_TOP_IDS names the current week's
