@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -60,7 +60,7 @@
    "tier_label": "Official record",
    "covers": "Board of County Commissioners meetings",
    "watch": "New agendas, minutes, votes",
-   "verified": "2026-12-11",
+   "verified": "2026-12-14",
    "meetings_url": "https://www.flaglercounty.gov/Government/Board-of-County-Commissioners/Meetings-Agendas-Summaries",
    "agenda_url": "https://flaglercofl.portal.civicclerk.com/",
    "platform": "CivicClerk",
@@ -160,10 +160,12 @@
    "tier_label": "Official record",
    "covers": "City Council and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-05",
+   "verified": "2026-12-14",
    "meetings_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2026",
    "bot_access": "open",
-   "publicdocket_body": "pc"
+   "publicdocket_body": "pc",
+   "agenda_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2026",
+   "platform": "City website; agenda and packet PDFs at agendas.palmcoastgov.com/meetings/<year>/<month>/"
   },
   {
    "name": "City of Palm Coast",
@@ -185,8 +187,12 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-05",
-   "publicdocket_body": "bun"
+   "verified": "2026-12-14",
+   "publicdocket_body": "bun",
+   "meetings_url": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
+   "agenda_url": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
+   "platform": "Granicus (agenda PDFs on granicus_production_attachments.s3.amazonaws.com; packets on cloudfront)",
+   "bot_access": "open"
   },
   {
    "name": "City of Flagler Beach",
@@ -197,11 +203,12 @@
    "tier_label": "Official record",
    "covers": "City news and services",
    "watch": "News, notices",
-   "verified": "2026-12-10",
+   "verified": "2026-12-13",
    "meetings_url": "https://www.cityofflaglerbeach.com/Calendar.aspx",
    "agenda_url": "https://www.cityofflaglerbeach.com/139/Agendas-Minutes",
    "platform": "CivicClerk",
-   "bot_access": "open"
+   "bot_access": "open",
+   "note": "Commission agendas and packets are on CivicClerk; the public API https://flaglerbeachfl.api.civicclerk.com/v1/Events lists meetings and files, and PDFs download from https://flaglerbeachfl.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=<id>,plainText=false) (both worked for an automated reader on 2026-12-13)."
   },
   {
    "name": "Flagler Beach meeting portal",
@@ -212,7 +219,7 @@
    "tier_label": "Official record",
    "covers": "City Commission and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-06",
+   "verified": "2026-12-14",
    "note": "As of Dec 2026 the city calendar links commission agendas to flaglerbeachfl.portal.civicclerk.com; this Municode portal may hold older meetings.",
    "bot_access": "blocked",
    "publicdocket_body": "fb"
@@ -293,7 +300,7 @@
    "tier_label": "Established newsroom",
    "covers": "Regional daily covering Flagler and Volusia",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-11-26",
+   "verified": "2026-12-13",
    "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
@@ -498,7 +505,7 @@
    "tier_label": "Established newsroom",
    "covers": "St. Johns County news",
    "watch": "Leads near the county line",
-   "verified": "2026-11-26",
+   "verified": "2026-12-13",
    "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
@@ -588,7 +595,7 @@
    "tier_label": "Established newsroom",
    "covers": "Jacksonville daily newspaper",
    "watch": "Regional leads",
-   "verified": "2026-11-26",
+   "verified": "2026-12-13",
    "note": "Automated fetch blocked by the site on 2026-12-07; the newsroom is real, so check it by hand or through search results."
   },
   {
@@ -611,7 +618,7 @@
    "tier_label": "Established newsroom",
    "covers": "Central Florida daily newspaper",
    "watch": "State and regional leads",
-   "verified": "2026-11-26",
+   "verified": "2026-12-13",
    "note": "Automated fetch blocked by the site on 2026-12-08; the newsroom is real, so check by hand."
   },
   {
@@ -679,7 +686,7 @@
    "tier_label": "Established newsroom",
    "covers": "Florida daily with statewide coverage",
    "watch": "State government leads",
-   "verified": "2026-11-26",
+   "verified": "2026-12-13",
    "note": "Automated fetch blocked by the site on 2026-12-08; the newsroom is real, so check by hand."
   },
   {
@@ -802,7 +809,8 @@
    "tier_label": "Official record",
    "covers": "Statewide crime data and investigations",
    "watch": "Crime reports",
-   "verified": "2026-11-26"
+   "verified": "2026-12-13",
+   "note": "Site is live but refuses automated readers (checked 2026-12-13); check by hand or through search results."
   },
   {
    "name": "Florida Supreme Court",
@@ -879,7 +887,8 @@
    "tier_label": "Official record",
    "covers": "Federal bills and votes",
    "watch": "Bills funding local projects",
-   "verified": "2026-11-26"
+   "verified": "2026-12-13",
+   "note": "Site is live but refuses automated readers (checked 2026-12-13); check by hand or through search results."
   },
   {
    "name": "USAspending.gov",
@@ -923,7 +932,8 @@
    "tier_label": "Official data and notices",
    "covers": "Jobs, wages, prices",
    "watch": "Metro and county data",
-   "verified": "2026-11-26"
+   "verified": "2026-12-13",
+   "note": "Site is live but refuses automated readers (checked 2026-12-13); check by hand or through search results."
   },
   {
    "name": "FEMA",
@@ -934,7 +944,8 @@
    "tier_label": "Official record",
    "covers": "Disaster declarations and aid",
    "watch": "Declarations including Flagler",
-   "verified": "2026-11-26"
+   "verified": "2026-12-13",
+   "note": "Site is live but refuses automated readers (checked 2026-12-13); check by hand or through search results."
   },
   {
    "name": "National Hurricane Center",
@@ -945,7 +956,7 @@
    "tier_label": "Official data and notices",
    "covers": "Tropical forecasts",
    "watch": "Storms threatening the coast",
-   "verified": "2026-11-26"
+   "verified": "2026-12-13"
   },
   {
    "name": "Associated Press",
@@ -956,7 +967,7 @@
    "tier_label": "Established newsroom",
    "covers": "National and Florida wire news",
    "watch": "National stories with a local angle",
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "Reuters",
@@ -967,7 +978,7 @@
    "tier_label": "Established newsroom",
    "covers": "National and international wire news",
    "watch": "National stories with a local angle",
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "NPR",
@@ -978,7 +989,7 @@
    "tier_label": "Established newsroom",
    "covers": "National public radio news",
    "watch": "National stories with a local angle",
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "PolitiFact",
@@ -989,7 +1000,7 @@
    "tier_label": "Fact-check and context",
    "covers": "Fact-checks, based in St. Petersburg",
    "watch": "Claims about Florida officials",
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "FactCheck.org",
@@ -1000,7 +1011,7 @@
    "tier_label": "Fact-check and context",
    "covers": "Nonpartisan fact-checks",
    "watch": "Viral claims",
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "The Wall Street Journal",
@@ -1013,7 +1024,7 @@
    "watch": "Economy, insurance, housing, federal policy",
    "note": "News pages are separate from its opinion pages. We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "The New York Times",
@@ -1026,7 +1037,7 @@
    "watch": "Federal policy, national stories with a Florida angle",
    "note": "News pages are separate from its opinion pages. We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "The Washington Post",
@@ -1039,7 +1050,7 @@
    "watch": "Federal agencies, Congress",
    "note": "News pages are separate from its opinion pages. We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "The Dispatch",
@@ -1052,7 +1063,7 @@
    "watch": "Federal policy, Congress",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "The Free Press",
@@ -1065,7 +1076,7 @@
    "watch": "National stories other outlets miss",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "Washington Examiner",
@@ -1091,7 +1102,7 @@
    "watch": "Federal and state policy debates",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Reason",
@@ -1104,7 +1115,7 @@
    "watch": "Government spending, regulation, civil liberties",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "The Atlantic",
@@ -1117,7 +1128,7 @@
    "watch": "National policy debates",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-14"
   },
   {
    "name": "Vox",
@@ -1130,7 +1141,7 @@
    "watch": "How federal policy works",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "The Nation",
@@ -1143,7 +1154,7 @@
    "watch": "Labor, housing, federal policy debates",
    "note": "Includes opinion pages. We use only its reported facts, confirmed against the record.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "ProPublica",
@@ -1156,7 +1167,7 @@
    "watch": "Investigations touching Florida",
    "note": "Nonprofit newsroom. We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Politico",
@@ -1169,7 +1180,7 @@
    "watch": "Congress, campaigns, Florida politics",
    "note": "We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Axios",
@@ -1182,7 +1193,7 @@
    "watch": "Federal policy and data",
    "note": "We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "The Hill",
@@ -1195,7 +1206,7 @@
    "watch": "Bills and votes affecting Florida",
    "note": "Includes opinion pages. We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Bloomberg",
@@ -1208,7 +1219,7 @@
    "watch": "Insurance, municipal bonds, economy",
    "note": "We use reported facts only.",
    "perspective": true,
-   "verified": "2026-11-26"
+   "verified": "2026-12-15"
   },
   {
    "name": "Florida's Voice",
@@ -1289,7 +1300,7 @@
    "tier_label": "Official record",
    "covers": "Mosquito control special district (Palm Coast, Bunnell, barrier island): spraying, treatments, budget",
    "watch": "Treatment notices, aerial spraying, board meetings, annual reports",
-   "verified": "2026-12-11",
+   "verified": "2026-12-14",
    "meetings_url": "https://flaglermosquito.gov/about/meeting-information/",
    "bot_access": "open",
    "agenda_url": "https://flaglermosquito.gov/about/meeting-information/",
@@ -1317,6 +1328,41 @@
    "covers": "State oversight of mosquito control districts; state-supported aerial spraying missions",
    "watch": "Aerial missions and district rules affecting Flagler",
    "verified": "2026-12-11"
+  },
+  {
+   "name": "Seventh Judicial Circuit Court of Florida",
+   "url": "https://www.circuit7.org",
+   "region": "region",
+   "area": "Flagler, Putnam, St. Johns and Volusia counties",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "Circuit and county courts serving Flagler (Kim C. Hammond Justice Center, Bunnell): court administration, administrative orders, news releases",
+   "watch": "Court news releases, administrative orders, judicial vacancies and new judgeships, court schedule changes",
+   "verified": "2026-12-14",
+   "note": "Flagler page: https://circuit7.org/flagler-county/ ; news releases: https://circuit7.org/news-releases/ . Blocks some automated readers."
+  },
+  {
+   "name": "The Florida Bar News",
+   "url": "https://www.floridabar.org/the-florida-bar-news/",
+   "region": "state",
+   "area": "Florida",
+   "tier": 3,
+   "tier_label": "Established newsroom",
+   "covers": "Florida courts, judicial certification of new judgeships, legal profession and court-related legislation",
+   "watch": "Florida Supreme Court opinions and court funding with a local effect",
+   "verified": "2026-12-14",
+   "note": "Published by The Florida Bar, a professional association with a named editorial staff; use for reported facts on courts."
+  },
+  {
+   "name": "FOX 35 Orlando (WOFL)",
+   "url": "https://www.fox35orlando.com",
+   "region": "region",
+   "area": "Central Florida",
+   "tier": 3,
+   "tier_label": "Established newsroom",
+   "covers": "Orlando-area TV news, including Flagler and Volusia counties",
+   "watch": "Regional leads; Flagler County tag page https://www.fox35orlando.com/tag/us/fl/flagler-county",
+   "verified": "2026-12-15"
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
