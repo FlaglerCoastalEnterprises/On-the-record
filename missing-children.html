@@ -48,9 +48,14 @@ h2{font-family:"Source Serif 4",Georgia,serif;font-size:26px;color:var(--navy);m
 .card .tip{margin-top:auto;padding-top:12px;font-size:15px}
 .card .tip a{color:var(--navy2);font-weight:700;text-decoration:none}
 .card .flyer{display:inline-flex;align-items:center;min-height:48px;margin-top:10px;padding:0 18px;border:2px solid var(--navy);border-radius:999px;color:var(--navy);font-weight:700;text-decoration:none;align-self:flex-start}
-details.neighbors{margin-top:38px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px 22px 18px}
-details.neighbors summary{cursor:pointer;font-family:"Source Serif 4",Georgia,serif;font-size:22px;color:var(--navy);padding:16px 0 6px;min-height:52px}
-details.neighbors h3{font-family:"Source Serif 4",Georgia,serif;color:var(--navy);margin:22px 0 10px}
+.neighbors{margin-top:38px}
+.neighbor-county{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:0 0 16px}
+.neighbor-county .county-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin:0 0 12px}
+.neighbor-county h3{font-family:"Source Serif 4",Georgia,serif;font-size:23px;color:var(--navy);margin:0}
+.count-badge{display:inline-block;padding:3px 12px;border-radius:999px;background:var(--navy);color:#fff;font-size:14px;font-weight:700;white-space:nowrap}
+.count-badge.zero{background:#EDE9DF;color:var(--navy)}
+.count-badge.stale-badge{background:#9B2C2C}
+.neighbor-county .checked{margin:12px 0 0}
 .signup{margin-top:40px;background:var(--navy);color:#fff;border-radius:16px;padding:24px 22px}
 .signup h2{color:#fff;margin:0 0 8px}
 .signup p{margin:0 0 16px;color:#DCE5F2}
@@ -99,12 +104,12 @@ details.neighbors h3{font-family:"Source Serif 4",Georgia,serif;color:var(--navy
     <p class="checked" id="rosterChecked"></p>
   </section>
 
-  <details class="neighbors">
-    <summary>Nearby counties</summary>
-    <p class="section-note">Children listed as missing from Volusia, St. Johns, and Putnam counties, from the same FDLE clearinghouse.</p>
+  <section class="neighbors" aria-labelledby="neighborsH">
+    <h2 id="neighborsH">Nearby counties</h2>
+    <p class="section-note">Flagler County comes first, above. These are the children listed as missing from the counties around us — Volusia, St. Johns, and Putnam — from the same FDLE clearinghouse, shown in full.</p>
     <div id="neighborsSlot"><div class="empty"><p>Loading…</p></div></div>
     <p class="checked" id="neighborsChecked"></p>
-  </details>
+  </section>
 
   <section class="signup" aria-labelledby="signupH">
     <h2 id="signupH">Get FDLE alerts directly</h2>
@@ -207,20 +212,28 @@ details.neighbors h3{font-family:"Source Serif 4",Georgia,serif;color:var(--navy
       document.getElementById("rosterChecked").textContent =
         rosterStamp ? "Roster checked against FDLE MEPIC — " + rosterStamp + "." : "";
       var nSlot = document.getElementById("neighborsSlot");
-      if(isStale(d.neighborsCheckedAt)){ nSlot.innerHTML = staleBox(); }
-      else {
-        var html = "";
-        ["Volusia","St. Johns","Putnam"].forEach(function(n){
-          var list = (d.neighbors && d.neighbors[n]) || [];
-          html += "<h3>" + esc(n) + " County</h3>";
-          html += list.length
-            ? '<div class="cards">' + list.map(card).join("") + "</div>"
-            : emptyBox("No children are currently listed as missing from " + n + " County.", "");
-        });
-        nSlot.innerHTML = html;
-      }
+      var nHtml = "";
+      ["Volusia","St. Johns","Putnam"].forEach(function(n){
+        var list = (d.neighbors && d.neighbors[n]) || [];
+        var countyIso = (d.neighborsCheckedAtByCounty && d.neighborsCheckedAtByCounty[n])
+          || (d.neighborsCheckedAt && typeof d.neighborsCheckedAt === "object" ? d.neighborsCheckedAt[n] : d.neighborsCheckedAt);
+        var countyStamp = fmtStamp(countyIso);
+        var countyStale = isStale(countyIso);
+        var badge = countyStale
+          ? '<span class="count-badge stale-badge">List hidden — check overdue</span>'
+          : '<span class="count-badge' + (list.length ? "" : " zero") + '">'
+            + list.length + (list.length === 1 ? " child listed" : " children listed") + "</span>";
+        nHtml += '<div class="neighbor-county"><div class="county-head"><h3>' + esc(n) + " County</h3>" + badge + "</div>";
+        if(countyStale){ nHtml += staleBox(); }
+        else if(list.length){ nHtml += '<div class="cards">' + list.map(card).join("") + "</div>"; }
+        else { nHtml += emptyBox("No children are currently listed as missing from " + n + " County.", "That is the full FDLE clearinghouse roster for this county as of the check below."); }
+        nHtml += '<p class="checked">' + (countyStamp
+          ? esc(n) + " County checked against FDLE MEPIC — " + countyStamp + "."
+          : esc(n) + " County has not been checked against FDLE MEPIC yet.") + "</p></div>";
+      });
+      nSlot.innerHTML = nHtml;
       document.getElementById("neighborsChecked").textContent =
-        neighborsStamp ? "Nearby counties checked against FDLE MEPIC — " + neighborsStamp + "." : "";
+        neighborsStamp ? "Nearby counties last checked against FDLE MEPIC — " + neighborsStamp + ". Each county above carries its own check time; any county not refreshed within a day hides its list." : "";
     })
     .catch(function(){
       document.getElementById("stampBox").classList.add("is-stale");
