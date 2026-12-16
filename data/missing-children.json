@@ -3,7 +3,7 @@
   "source": "FDLE MEPIC",
   "sourceUrl": "https://mepic.fdle.state.fl.us/AllCurrentAlerts.asp",
   "tipLine": "FDLE 1-888-FL-MISSING (1-888-356-4774)",
-  "alertsCheckedAt": "2026-12-16T04:14:52.464Z",
+  "alertsCheckedAt": "2026-12-16T05:13:15.383Z",
   "rosterCheckedAt": "2026-12-15T16:42:00Z",
   "alerts": [],
   "roster": [],
@@ -12,7 +12,7 @@
     "St. Johns": [],
     "Putnam": []
   },
-  "checkedAt": "2026-12-16T04:14:52.464Z",
-  "checkedAtET": "Dec 15, 2026, 11:14 PM ET",
+  "checkedAt": "2026-12-16T05:13:15.383Z",
+  "checkedAtET": "Dec 16, 2026, 12:13 AM ET",
   "neighborsCheckedAt": "2026-12-10T18:10:26.083157Z"
 }
