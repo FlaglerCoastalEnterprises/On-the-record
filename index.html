@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<style>html{background:#0A2342}</style>
+<style>html{background:#0A2342}.footer-nav a{display:inline-flex;align-items:center;min-height:48px;padding:6px 8px}</style>
 <script>
 /* ============ ORDER 0025 — REDESIGN PHASE 1 (preview build) ============
    This Week renders from the same live data as the existing briefing cards:
@@ -431,13 +431,13 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
   <a class="rd-tile" href="#/archive"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.5h8L19.5 8v13.5h-13.5z"/><path d="M13.5 2.5v6h6"/><path d="M9 13h6M9 17h6"/></svg><span>Records</span></a>
 </nav>
   <section class="rd-strip" id="rdStrip" aria-label="The record at a glance">
-    <a class="rd-strip-row" id="rdStripMeeting" data-date="2026-12-18" data-time="16:00" href="#building=government-services-building">
+    <a class="rd-strip-row" id="rdStripMeeting" data-date="2026-12-15" data-time="09:00" href="#building=palm-coast-city-hall">
       <span class="rd-strip-k">Next meeting</span>
-      <span class="rd-strip-v"><strong>County Commission + Palm Coast City Council joint workshop</strong> · Fri. Dec. 18, 2026 · 4:00 p.m. · Government Services Complex, Bunnell</span>
+      <span class="rd-strip-v"><strong>Palm Coast City Council</strong> · Tue. Dec. 15, 2026 · 9:00 a.m. · Palm Coast City Hall</span>
     </a>
     <a class="rd-strip-row" id="rdStripDecision" data-date="2026-12-20" href="#this-week">
       <span class="rd-strip-k">Top decision</span>
-      <span class="rd-strip-v">Palm Coast council approves $160.3 million price for sewer plant expansion</span>
+      <span class="rd-strip-v">Palm Coast council to vote Dec. 15 on $164.3 million sewer plant expansion</span>
     </a>
   </section>
     
@@ -450,7 +450,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
       <h2>THIS WEEK&rsquo;S DECISIONS</h2>
       <span class="rd-chip" id="rdWeekChip">Week of Dec 14–20, 2026</span>
     </div>
-    <div id="rdTopStories"><p class="rd-static-lead"><a href="#/week">Palm Coast council approves $160.3 million price for sewer plant expansion</a> — the week’s top decision, from the verified record.</p></div>
+    <div id="rdTopStories"><p class="rd-static-lead"><a href="#/week">Palm Coast council to vote Dec. 15 on $164.3 million sewer plant expansion</a> — the week’s top decision, from the verified record.</p></div>
     <article class="rd-ledger-card" id="rdLedgerCard">
       <p class="rd-card-eyebrow">THE PUBLIC LEDGER</p>
       <p class="rd-ledger-amt">$331.8M</p>
@@ -663,7 +663,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
     <div class="brief-cards">
       <article class="brief-card" id="briefTopCard">
         <p class="brief-tag">TOP DECISION</p>
-        <h2 id="briefTopHead">Palm Coast council approves $160.3 million price for sewer plant expansion</h2>
+        <h2 id="briefTopHead">Palm Coast council to vote Dec. 15 on $164.3 million sewer plant expansion</h2>
         <p id="briefTopDek">The week&rsquo;s top decision, from the verified record — plain-English summary first, official record one tap away.</p>
         <p class="brief-meta" id="briefTopMeta"></p>
         <a class="rd-card-link" id="briefTopLink" href="#/week">Read the record →</a>
@@ -2000,7 +2000,7 @@ function refreshMapSize(delay){
 var SHARE_LINES={
 1:"The County Commission meets Mon Dec. 7, 9 a.m. — the adoption hearing for the Flagler 2050 plan leads the agenda, with a 9:30 a.m. hearing on fire-rescue assessments and an alcohol-hours ordinance also on the agenda.",
 2:"No board news here this week — no board meets here; this is the Clerk of the Circuit Court & Comptroller's building. For what's happening here, check the court docket.",
-3:"Palm Coast City Council approved a $160.3 million price Dec. 15 for a sewer plant expansion required by a 2024 state consent order.",
+3:"Palm Coast City Council votes Tue Dec. 15, 9 a.m. on a $164.3 million sewer plant expansion required by a 2024 state consent order.",
 4:"The School Board approved its $3M share unanimously Nov 17 for the roughly $14M YMCA, on a 35-year lease.",
 6:"Bunnell adopted its wastewater facility plan and three land-use ordinances Nov. 23, per the city's official meeting recording.",
 7:"Flagler Beach City Commission meets Thu Dec. 10, 5:30 p.m. — the only December meeting. The Holiday at the Beach ran Dec. 4–5.",
@@ -2966,7 +2966,7 @@ function projectBySlug(slug){ for(var i=0;i<PROJECTS.length;i++){ if(PROJECTS[i]
    [DATA:current-week] Canonical embedded copy of data/weeks/2026-11-23.json's
    header fields (the week's items themselves live on the facility entries:
    active / badge / headline / bullets / next / timeline). */
-var WEEK_META={id:"2026-12-14",label:"Week of Dec 14\u201320, 2026",range:"Dec 14\u201320, 2026",lede:"This week: Palm Coast's council approved a $160.3 million price for the sewer plant expansion on Tuesday, Dec. 15. The County Commission and Bunnell commission met Monday, Dec. 14; their outcomes are added only when the minutes or meeting video post \u2014 agenda items are proposals until then. Everything below is drawn from the same verified items on the map, grouped by topic.",topStories:[3,1,21,47]};
+var WEEK_META={id:"2026-12-14",label:"Week of Dec 14\u201320, 2026",range:"Dec 14\u201320, 2026",lede:"Ahead this week: the County Commission takes up the Amendment 3 citizens committee Monday, Dec. 14, and Palm Coast's council votes Tuesday, Dec. 15 on a $164.3 million sewer plant expansion. Outcomes are added only when the minutes or meeting video post \u2014 agenda items are proposals until then. Everything below is drawn from the same verified items on the map, grouped by topic.",topStories:[3,1,21,47]};
 /* On the published site the same data also ships as JSON files next to the
    page — data/facilities.json, data/weeks/index.json, data/weeks/<id>.json —
    so adding a week is a new file plus one index entry, not an HTML edit.
@@ -3664,8 +3664,9 @@ function scrollMapPaneIntoView(){
 }
 /* ---------- Router ---------- */
 var VIEW_IDS=["view-home","view-map","view-week","view-archive","view-topic","view-newsletter","view-coverage","view-partner","view-about","view-sponsor"];
-var currentView="home", mapShownOnce=false;
+var currentView="home", mapShownOnce=false, __viewScroll={};
 function showView(name,param,section){
+  if(currentView&&currentView!==name) __viewScroll[currentView]=window.scrollY||0;
   currentView=name;
   document.body.classList.toggle("map-screen",name==="map");
   VIEW_IDS.forEach(function(id){ var el=document.getElementById(id); if(el) el.hidden=(id!=="view-"+name); });
@@ -3712,11 +3713,10 @@ function showView(name,param,section){
   if(section){
     setTimeout(function(){ var t=document.getElementById(section); if(t) t.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"}); },90);
   } else if(name==="map"){
-    /* Polish pass (Product spec 1.3): Map entry lands at the section top,
-       header visible, map below it — no auto-scroll past the header. */
     window.scrollTo({top:0,behavior:"auto"});
   } else {
-    window.scrollTo({top:0,behavior:"auto"});
+    /* Nav audit Dec 16: back/return restores where the reader was. */
+    window.scrollTo({top:(__viewScroll[name]||0),behavior:"auto"});
   }
 }
 function handleRoute(){
@@ -3725,7 +3725,7 @@ function handleRoute(){
     var parts=h.slice(2).split("/"); var v=(parts[0]||"home").split("?")[0]; var _qm=h.match(/[?&]q=([^&]*)/); var _q=_qm?decodeURIComponent(_qm[1].replace(/\+/g," ")):"";
     if(v==="topics"){ var t=parts[1]||"meetings"; if(!TOPIC_META[t]) t="meetings"; renderTopic(t); showView("topic",t); }
     else if(v==="home"||v==="map"||v==="week"||v==="archive"||v==="newsletter"||v==="coverage"||v==="partner"||v==="about"||v==="sponsor"){ showView(v); if(v==="archive"&&_q){ var _ai=document.getElementById("archiveSearch"); if(_ai&&_ai.value!==_q){ _ai.value=_q; _ai.dispatchEvent(new Event("input",{bubbles:true})); } } }
-    else showView("home");
+    else { if(window.history&&history.replaceState) history.replaceState(null,"","#/home"); showView("home"); }
     return;
   }
   var pslug=(typeof projectSlugFromHash==="function")?projectSlugFromHash():null;
