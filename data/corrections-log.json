@@ -2,7 +2,7 @@
  {
   "date": "2026-12-03",
   "item": "Seminole Trace (H.3 / H.4)",
-  "change": "Corrected: the Dec. 1 second readings did not take place — the H.3 FLUM amendment was denied unanimously on first reading Oct. 6, and the H.4 rezoning was withdrawn. An earlier tentative calendar line had implied the Dec. 1 readings."
+  "change": "Corrected: the Dec. 1 second readings did not take place \u2014 the H.3 FLUM amendment was denied unanimously on first reading Oct. 6, and the H.4 rezoning was withdrawn. An earlier tentative calendar line had implied the Dec. 1 readings."
  },
  {
   "date": "2026-12-10",
@@ -11,7 +11,12 @@
  },
  {
   "date": "2026-12-15",
-  "item": "Palm Coast City Hall card (facility 3) — sewer plant expansion vote",
+  "item": "Palm Coast City Hall card (facility 3) \u2014 sewer plant expansion vote",
   "change": "Corrected: the card's 'why', source, date and share line still described the Dec. 8 fire-assessment workshop under the Dec. 15 sewer-expansion headline. They now explain the expansion: a Dec. 12, 2024 DEP consent order requires Wastewater Treatment Facility No. 1 to grow from 6.83 to 10.83 MGD, paid from the Five-Year Utility Capital Projects Fund that customers' rates support, sourced to the Dec. 15 agenda packet. Headline updates to the outcome after the Dec. 15, 9 a.m. vote, citing minutes or video."
+ },
+ {
+  "date": "2026-12-15",
+  "item": "Palm Coast City Hall card (facility 3) \u2014 Dec. 8 fire-assessment scenario",
+  "change": "Corrected: we said the median home's tax bill would fall by $450 in the first year and $650 in the second under a $200 fire assessment. That was wrong \u2014 $450 was the gross tax reduction before the fee, and the $650 figure was unsupported. The News-Journal's account of Chief Berryhill's scenario: city portion about $1,242 to $829, plus a hypothetical $200 fee = about $1,029, or $213 less than today. The bullet now carries that math, attributed."
  }
 ]
