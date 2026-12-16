@@ -57,6 +57,28 @@ const COUNTIES = [
         notThis: "Resolution 2026-04 is the millage vote (10.0000 mills), same night.",
         verified: "Canonical-facts cross-check, Dec. 10, 2026" }
     ]
+  }  ,
+  {
+    id: "st-johns", name: "St. Johns County", roster: 3,
+    totalLabel: "sum of adopted General Fund totals — each government counts carryforward/reserves/transfers its own way; see rows",
+    footnotes: [
+      "Marineland spans Flagler and St. Johns counties; it is counted once, in Flagler County ($224,520, FY2026–27 adopted General Fund, Resolution 2026-05), and excluded here so it is never counted twice.",
+      "Adopted figures only. Amendments since adoption are not reflected until sourced and verified."
+    ],
+    governments: [
+      { name: "St. Johns County", amount: 543610743, measure: "Adopted General Fund total", period: "FY2026–27", status: "Adopted Sept. 15, 2026, 4-1", instrument: "Resolution 2026-314", recordStatus: "verified",
+        plain: "The county's main operating pot for the year.",
+        worthKnowing: "Includes cash carried forward of $179,476,124 (carried balance, never new revenue), transfers in of $14,963,305, reserves of $135,046,479, and $184,971,154 in transfers to constitutional officers inside the General Fund.",
+        verified: "R&D verification, Dec. 16, 2026" },
+      { name: "St. Augustine", amount: 59566733, measure: "Adopted General Fund total", period: "FY2026–27", status: "Adopted Sept. 23, 2026, unanimous", instrument: "Ordinance 2026-22", recordStatus: "verified", rowNote: "CRA component unit excluded",
+        plain: "The city's main operating pot for the year. CRA component unit excluded.",
+        worthKnowing: "CRA component unit excluded from this General Fund total. Adopted book: revenues = expenditures = $59,566,733, with Other Sources $9,590,796 and Other Uses $6,465,116; all-funds total $113,973,720 is a different measure and is not used here.",
+        verified: "Adopted book read directly (ClearGov), Dec. 16, 2026" },
+      { name: "St. Augustine Beach", amount: 11922683, measure: "Adopted General Fund total", period: "FY2026–27", status: "Adopted Oct. 5, 2026, unanimous", instrument: "Ordinance 2026-10", recordStatus: "verified",
+        plain: "The city's main operating pot for the year.",
+        worthKnowing: "Includes a $120,000 fund-balance transfer.",
+        verified: "R&D verification, Dec. 16, 2026" }
+    ]
   }
 ];
 // Count-only gathering entries: names + counts, never figures, until lit.
@@ -82,9 +104,9 @@ function layer1(c){
  const total=c.governments.reduce((s,g)=>s+g.amount,0),max=Math.max(...c.governments.map(g=>g.amount));
  app.innerHTML=`<div class="eyebrow">The Public Ledger</div><h1>Where ${c.name.replace(" County","")}'s public money sits</h1>${switcher(c.id)}
  <div class="card"><div class="total">$${(total/1e6).toFixed(1)} million</div>
- <p class="label">Adopted general funds, FY2026–27, ${c.roster} governments. Exact: ${money(total)}.</p>${c.governments.filter(g=>g.disclosure).map(g=>`<p class="label">One disclosure: ${g.name} (${money(g.amount)}, ${g.period} ${g.measure.toLowerCase()}) ${g.disclosure}.</p>`).join("")}</div>
+ <p class="label">${c.totalLabel?c.totalLabel+" — ":"Adopted general funds, "}FY2026–27, ${c.roster} governments. Exact: ${money(total)}.</p>${(c.footnotes||[]).map(f=>`<p class="label">${f}</p>`).join("")}${c.governments.filter(g=>g.disclosure).map(g=>`<p class="label">One disclosure: ${g.name} (${money(g.amount)}, ${g.period} ${g.measure.toLowerCase()}) ${g.disclosure}.</p>`).join("")}</div>
  <h2>Who holds it — tap one</h2>
- ${c.governments.map((g,i)=>`<button class="row" onclick="location.hash='#/${c.id}/${i}'">${g.name}<b>${short(g.amount)}</b><div class="bar" style="width:${Math.max(2,g.amount/max*100)}%"></div></button>`).join("")}
+ ${c.governments.map((g,i)=>`<button class="row" onclick="location.hash='#/${c.id}/${i}'">${g.name}${g.rowNote?` <span class="label">(${g.rowNote})</span>`:""}<b>${short(g.amount)}</b><div class="bar" style="width:${Math.max(2,g.amount/max*100)}%"></div></button>`).join("")}
  <p class="label">Gathering next: ${GATHERING.map(g=>`${g.name} — ${g.verified} of ${g.roster} governments verified`).join(" · ")}. Counties light only when every number is sourced.</p>`}
 function layer2(c,g,i){
  app.innerHTML=`<button class="btn alt" onclick="location.hash='#/${c.id}'">‹ All governments</button>
