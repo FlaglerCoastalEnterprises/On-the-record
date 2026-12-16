@@ -38,22 +38,16 @@
   }
  },
  "topicNextMeeting": {
-  "meetings": "Tue Dec 15, 9 a.m. — Palm Coast City Council business meeting",
-  "money": "Tue Dec 15, 9 a.m. — Palm Coast City Council business meeting",
-  "development": "Tue Dec 15, 9 a.m. — Palm Coast City Council business meeting",
-  "safety": "Tue Dec 15, 9 a.m. — Palm Coast City Council business meeting",
+  "meetings": "Fri Dec 18, 4 p.m. — Palm Coast City Council joint City/County workshop",
+  "money": "Fri Dec 18, 4 p.m. — Palm Coast City Council joint City/County workshop",
+  "development": "Fri Dec 18, 4 p.m. — Palm Coast City Council joint City/County workshop",
+  "safety": "Fri Dec 18, 4 p.m. — Palm Coast City Council joint City/County workshop",
   "schools": "Tue Jan 12, 2027, 3 p.m. — School Board agenda workshop",
   "community": "Library Board of Trustees — monthly, date not yet posted"
  },
  "keyDates": {
   "meetings": [
    {
-    "date": "Tue Dec 15",
-    "time": "9 a.m.",
-    "title": "Palm Coast City Council — business meeting",
-    "follow": "Palm Coast City Council Dec 15"
-   },
-   {
     "date": "Fri Dec 18",
     "time": "4 p.m.",
     "title": "Palm Coast City Council — joint City/County workshop",
@@ -64,16 +58,16 @@
     "time": "7 p.m.",
     "title": "Bunnell City Commission — regular meeting",
     "follow": "Bunnell City Commission Dec 28"
+   },
+   {
+    "date": "Tue Jan 5, 2027",
+    "time": "6 p.m.",
+    "title": "Bunnell Planning, Zoning and Appeals Board — regular meeting",
+    "follow": "Bunnell Planning Board Jan 5"
    }
   ],
   "money": [
    {
-    "date": "Tue Dec 15",
-    "time": "9 a.m.",
-    "title": "Palm Coast City Council — business meeting",
-    "follow": "Palm Coast City Council Dec 15"
-   },
-   {
     "date": "Fri Dec 18",
     "time": "4 p.m.",
     "title": "Palm Coast City Council — joint City/County workshop",
@@ -84,16 +78,16 @@
     "time": "7 p.m.",
     "title": "Bunnell City Commission — regular meeting",
     "follow": "Bunnell City Commission Dec 28"
+   },
+   {
+    "date": "Tue Jan 5, 2027",
+    "time": "6 p.m.",
+    "title": "Palm Coast City Council — business meeting",
+    "follow": "Palm Coast City Council Jan 5"
    }
   ],
   "development": [
    {
-    "date": "Tue Dec 15",
-    "time": "9 a.m.",
-    "title": "Palm Coast City Council — business meeting",
-    "follow": "Palm Coast City Council Dec 15"
-   },
-   {
     "date": "Fri Dec 18",
     "time": "4 p.m.",
     "title": "Palm Coast City Council — joint City/County workshop",
@@ -104,16 +98,16 @@
     "time": "7 p.m.",
     "title": "Bunnell City Commission — regular meeting",
     "follow": "Bunnell City Commission Dec 28"
+   },
+   {
+    "date": "Tue Jan 5, 2027",
+    "time": "6 p.m.",
+    "title": "Palm Coast City Council — business meeting",
+    "follow": "Palm Coast City Council Jan 5"
    }
   ],
   "safety": [
    {
-    "date": "Tue Dec 15",
-    "time": "9 a.m.",
-    "title": "Palm Coast City Council — business meeting",
-    "follow": "Palm Coast City Council Dec 15"
-   },
-   {
     "date": "Fri Dec 18",
     "time": "4 p.m.",
     "title": "Palm Coast City Council — joint City/County workshop",
@@ -124,6 +118,12 @@
     "time": "7 p.m.",
     "title": "Bunnell City Commission — regular meeting",
     "follow": "Bunnell City Commission Dec 28"
+   },
+   {
+    "date": "Tue Jan 5, 2027",
+    "time": "6 p.m.",
+    "title": "Palm Coast City Council — business meeting",
+    "follow": "Palm Coast City Council Jan 5"
    }
   ],
   "schools": [
