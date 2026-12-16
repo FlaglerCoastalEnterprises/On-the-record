@@ -22,7 +22,7 @@
 :root{--navy:#0A2342;--ink:#16202E;--muted:#5E6878;--rule:#E4E6EA;--gold:#B28D57;--serif:"Source Serif 4",Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}
 html,body{margin:0;background:#fff;color:var(--ink)}
-body{font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .wrap{max-width:880px;margin:0 auto;padding:0 24px}
 header{background:var(--navy);color:#fff}
@@ -41,7 +41,7 @@ h1{margin:0 0 14px;font-family:var(--serif);font-weight:400;font-size:38px;line-
 .tiers span{font-size:14.5px;color:var(--muted)}
 .tiers i{font-style:normal;font-family:var(--serif);font-size:20px;color:var(--gold);line-height:1.2}
 .controls{padding:28px 0 8px}
-.search{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #C9CED6;border-radius:0;color:var(--ink)}
+.search{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1px solid #C9CED6;border-radius:0;color:var(--ink)}
 .search:focus{outline:2px solid var(--navy);outline-offset:1px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .filters button{font:inherit;font-size:14px;font-weight:500;padding:8px 14px;border:1px solid #C9CED6;background:#fff;color:var(--navy);border-radius:0;cursor:pointer}
@@ -74,7 +74,7 @@ footer nav a:hover{text-decoration:underline;text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media(min-width:700px){h1{font-size:46px}.hero{padding:64px 0 36px}}
 @media(max-width:480px){.src-top{flex-direction:column;gap:2px}}
-</style>
+/*audit-targets*/header a,nav a{display:inline-flex;align-items:center;min-height:48px;padding:0 8px}</style>
 </head>
 <body>
 <header>
