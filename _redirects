@@ -1,2 +1,10 @@
 /sponsor /#/partner 302
 /sponsor/ /#/partner 302
+/map /#/map 302
+/map/ /#/map 302
+/week /#/week 302
+/week/ /#/week 302
+/archive /#/archive 302
+/archive/ /#/archive 302
+/home /#/home 302
+/topics/:topic /#/topics/:topic 302
