@@ -3,8 +3,8 @@
   "source": "FDLE MEPIC",
   "sourceUrl": "https://mepic.fdle.state.fl.us/AllCurrentAlerts.asp",
   "tipLine": "FDLE 1-888-FL-MISSING (1-888-356-4774)",
-  "alertsCheckedAt": "2026-12-17T16:13:34.879Z",
-  "rosterCheckedAt": "2026-12-17T12:42:47.922Z",
+  "alertsCheckedAt": "2026-12-17T16:41:57.965Z",
+  "rosterCheckedAt": "2026-12-17T16:41:57.965Z",
   "alerts": [],
   "roster": [],
   "neighbors": {
@@ -20,6 +20,30 @@
         "missingFrom": "Ormond Beach,FL",
         "photo": "https://mepic.fdle.state.fl.us/GetImage.asp?FIN=321047",
         "flyer": "https://mepic.fdle.state.fl.us/Flyers/FlyerCust2pic.asp?ID=24031"
+      },
+      {
+        "id": "525545",
+        "fin": "1156004",
+        "missingSince": "10/6/2026",
+        "name": "McDermott, Tasha R",
+        "ageToday": "--> Age: 16 yrs 6 months",
+        "ageMissing": "16 yrs",
+        "category": "Runaway",
+        "missingFrom": "Deland,FL",
+        "photo": "https://mepic.fdle.state.fl.us/GetImage.asp?FIN=1156004",
+        "flyer": "https://mepic.fdle.state.fl.us/Flyers/FlyerCust2pic.asp?ID=525545"
+      },
+      {
+        "id": "522210",
+        "fin": "1150843",
+        "missingSince": "8/24/2026",
+        "name": "Walker, Luke Sky",
+        "ageToday": "--> Age: 18 yrs 1 month",
+        "ageMissing": "17 yrs",
+        "category": "Runaway",
+        "missingFrom": "South Daytona,FL",
+        "photo": "https://mepic.fdle.state.fl.us/GetImage.asp?FIN=1150843",
+        "flyer": "https://mepic.fdle.state.fl.us/Flyers/FlyerCust2pic.asp?ID=522210"
       }
     ],
     "St. Johns": [
@@ -51,12 +75,12 @@
       }
     ]
   },
-  "checkedAt": "2026-12-17T16:13:34.879Z",
-  "checkedAtET": "Dec 17, 2026, 11:13 AM ET",
-  "neighborsCheckedAt": "2026-12-17T12:42:47.922Z",
+  "checkedAt": "2026-12-17T16:41:57.965Z",
+  "checkedAtET": "Dec 17, 2026, 11:42 AM ET",
+  "neighborsCheckedAt": "2026-12-17T16:41:57.965Z",
   "neighborsCheckedAtByCounty": {
-    "Volusia": "2026-12-17T12:42:49.607Z",
-    "St. Johns": "2026-12-17T12:42:49.989Z",
-    "Putnam": "2026-12-17T12:42:50.367Z"
+    "Volusia": "2026-12-17T16:41:59.831Z",
+    "St. Johns": "2026-12-17T16:42:00.564Z",
+    "Putnam": "2026-12-17T16:42:00.972Z"
   }
 }
