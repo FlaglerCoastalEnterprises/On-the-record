@@ -359,7 +359,15 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
 .rd-install-done{display:block;width:100%;min-height:54px;border:0;border-radius:999px;background:#0A2342;color:#fff;font-size:17px;font-weight:700;cursor:pointer;font-family:var(--rd-sans)}
 @media (display-mode:standalone){.rd-install-row{display:none!important}}
 </style>
-<style id="aesthetic-dec17">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}img{max-width:100%;height:auto}a{text-underline-offset:3px}:focus-visible{outline:3px solid #B28D57!important;outline-offset:2px;border-radius:4px}::selection{background:#0A2342;color:#E8B84B}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style></head>
+<style id="aesthetic-dec17">html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}img{max-width:100%;height:auto}a{text-underline-offset:3px}:focus-visible{outline:3px solid #B28D57!important;outline-offset:2px;border-radius:4px}::selection{background:#0A2342;color:#E8B84B}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style><style id="ia-a-dec17">
+.ia-seg{display:flex;border:1px solid #B28D57;border-radius:999px;overflow:hidden;margin:14px 0 10px}
+.ia-seg button{flex:1;min-height:48px;border:0;background:transparent;color:inherit;font:600 15px Inter,sans-serif;cursor:pointer;padding:10px 4px}
+.ia-seg button[aria-selected="true"]{background:#E8B84B;color:#04101F}
+.ia-panel{font-size:17px;line-height:1.55}
+.ia-panel[hidden]{display:none}
+.ia-panel .ia-label{font-size:13.5px;color:#55677D}
+#view-home .ia-panel .ia-label{color:#C7D5E8}
+</style></head>
 <body>
 
 <!-- ============ GLOBE OVERLAY (optional — the map is the main view) ============ -->
@@ -454,7 +462,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
     <article class="rd-ledger-card" id="rdLedgerCard">
       <p class="rd-card-eyebrow">THE PUBLIC LEDGER</p>
       <p class="rd-ledger-amt">$331.8M</p>
-      <p class="rd-ledger-label">FY2026-27 adopted General Fund — six governments combined ($331,833,060). Every figure labeled, resolutions linked.</p>
+      <div class="ia-seg" role="tablist" aria-label="Reading depth" data-ia="home-ledger"><button role="tab" aria-selected="true" data-ia-tab="seconds">Seconds</button><button role="tab" aria-selected="false" data-ia-tab="plain">Plain words</button><button role="tab" aria-selected="false" data-ia-tab="depth">Depth</button></div><div class="ia-panel" data-ia-panel="seconds"><p class="rd-ledger-label">FY2026-27 adopted General Fund — six governments combined ($331,833,060).</p></div><div class="ia-panel" data-ia-panel="plain" hidden><p>Adopted General Fund money for six governments, FY2026-27 — labeled by measure, period and instrument, never mixed with total budgets.</p></div><div class="ia-panel" data-ia-panel="depth" hidden><p class="ia-label">Measure: adopted General Fund · Period: FY2026-27 · Status: adopted · Instruments: each resolution, linked in the Ledger. Corrections stated openly.</p></div>
       <a class="rd-card-link" href="/ledger">Open the Ledger →</a>
     </article>
     <article class="rd-meetings-card" id="rdMeetingsCard">
@@ -665,12 +673,12 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
         <p class="brief-tag">TOP DECISION</p>
         <h2 id="briefTopHead">Palm Coast council approves $160.3 million price for sewer plant expansion</h2>
         <p id="briefTopDek">The week&rsquo;s top decision, from the verified record — plain-English summary first, official record one tap away.</p>
-        <p class="brief-meta" id="briefTopMeta"></p>
+        <div class="ia-seg" role="tablist" aria-label="Reading depth" data-ia="week-decision"><button role="tab" aria-selected="true" data-ia-tab="seconds">Seconds</button><button role="tab" aria-selected="false" data-ia-tab="plain">Plain words</button><button role="tab" aria-selected="false" data-ia-tab="depth">Depth</button></div><div class="ia-panel" data-ia-panel="seconds"><p><strong>$160,349,435</strong> guaranteed maximum price — sewer plant expansion, 6.83 → 10.83 MGD.</p><p class="ia-label">Palm Coast City Council decision, Dec. 15, 2026.</p></div><div class="ia-panel" data-ia-panel="plain" hidden><p>The council approved the price to expand sewer capacity. About $186M total net of grants, completion expected Jan. 2030.</p></div><div class="ia-panel" data-ia-panel="depth" hidden><p class="ia-label">Record: city release cited first; 4-1 tally as reported by Flagler County Buzz. Documents and corrections in the full record.</p></div><p class="brief-meta" id="briefTopMeta"></p>
         <a class="rd-card-link" id="briefTopLink" href="#/week">Read the record →</a>
       </article>
       <article class="brief-card">
         <h2>Money story, labeled</h2>
-        <p><strong>$331.8M</strong> — FY2026-27 adopted General Fund, six governments combined. General Fund vs total adopted budget is stated in the first line, every time.</p>
+        <div class="ia-seg" role="tablist" aria-label="Reading depth" data-ia="week-money"><button role="tab" aria-selected="true" data-ia-tab="seconds">Seconds</button><button role="tab" aria-selected="false" data-ia-tab="plain">Plain words</button><button role="tab" aria-selected="false" data-ia-tab="depth">Depth</button></div><div class="ia-panel" data-ia-panel="seconds"><p><strong>$331.8M</strong> — FY2026-27 adopted General Fund, six governments combined.</p></div><div class="ia-panel" data-ia-panel="plain" hidden><p>General Fund vs total adopted budget is stated in the first line, every time — like compared to like.</p></div><div class="ia-panel" data-ia-panel="depth" hidden><p class="ia-label">Exact: $331,833,060 · FY2026-27 adopted General Fund · resolutions linked per government; corrections open.</p></div>
         <a class="rd-card-link" href="/ledger">Open the Ledger →</a>
       </article>
       <article class="brief-card">
@@ -2005,7 +2013,7 @@ function refreshMapSize(delay){
 var SHARE_LINES={
 1:"The County Commission meets Mon Dec. 7, 9 a.m. — the adoption hearing for the Flagler 2050 plan leads the agenda, with a 9:30 a.m. hearing on fire-rescue assessments and an alcohol-hours ordinance also on the agenda.",
 2:"No board news here this week — no board meets here; this is the Clerk of the Circuit Court & Comptroller's building. For what's happening here, check the court docket.",
-3:"Palm Coast City Council votes Tue Dec. 15, 9 a.m. on a $164.3 million sewer plant expansion required by a 2024 state consent order.",
+3:"Palm Coast City Council approved a $160.3 million guaranteed maximum price Dec. 15 for the sewer plant expansion required by a 2024 state consent order.",
 4:"The School Board approved its $3M share unanimously Nov 17 for the roughly $14M YMCA, on a 35-year lease.",
 6:"Bunnell adopted its wastewater facility plan and three land-use ordinances Nov. 23, per the city's official meeting recording.",
 7:"Flagler Beach City Commission meets Thu Dec. 10, 5:30 p.m. — the only December meeting. The Holiday at the Beach ran Dec. 4–5.",
@@ -2971,7 +2979,7 @@ function projectBySlug(slug){ for(var i=0;i<PROJECTS.length;i++){ if(PROJECTS[i]
    [DATA:current-week] Canonical embedded copy of data/weeks/2026-11-23.json's
    header fields (the week's items themselves live on the facility entries:
    active / badge / headline / bullets / next / timeline). */
-var WEEK_META={id:"2026-12-14",label:"Week of Dec 14\u201320, 2026",range:"Dec 14\u201320, 2026",lede:"Ahead this week: the County Commission takes up the Amendment 3 citizens committee Monday, Dec. 14, and Palm Coast's council votes Tuesday, Dec. 15 on a $164.3 million sewer plant expansion. Outcomes are added only when the minutes or meeting video post \u2014 agenda items are proposals until then. Everything below is drawn from the same verified items on the map, grouped by topic.",topStories:[3,1,21,47]};
+var WEEK_META={id:"2026-12-14",label:"Week of Dec 14\u201320, 2026",range:"Dec 14\u201320, 2026",lede:"This week: Palm Coast's council approved a $160.3 million guaranteed maximum price Dec. 15 for the sewer plant expansion; the County Commission Amendment 3 outcome is added only when minutes or meeting video post. Everything below is drawn from the same verified items on the map, grouped by topic.",topStories:[3,1,21,47]};
 /* On the published site the same data also ships as JSON files next to the
    page — data/facilities.json, data/weeks/index.json, data/weeks/<id>.json —
    so adding a week is a new file plus one index entry, not an HTML edit.
@@ -5479,5 +5487,5 @@ pill.addEventListener('click',function(){set(sheet.hidden)});
 scrim.addEventListener('click',function(){set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sheet.hidden){set(false);pill.focus()}});})();
 </script>
-<style id="overlap-dec17">.tabbar{height:66px!important;padding-bottom:env(safe-area-inset-bottom)}.tabbar .tab{white-space:nowrap!important;font-size:12px!important;letter-spacing:.05em;line-height:1.1;gap:3px!important;justify-content:center}.tabbar .tab svg{width:22px!important;height:22px!important}.tabbar .tab.active svg{width:48px!important;height:26px!important;padding:2px 12px!important}body{padding-bottom:76px}</style></body>
+<style id="overlap-dec17">.tabbar{height:66px!important;padding-bottom:env(safe-area-inset-bottom)}.tabbar .tab{white-space:nowrap!important;font-size:12px!important;letter-spacing:.05em;line-height:1.1;gap:3px!important;justify-content:center}.tabbar .tab svg{width:22px!important;height:22px!important}.tabbar .tab.active svg{width:48px!important;height:26px!important;padding:2px 12px!important}body{padding-bottom:76px}</style><script id="ia-a-js">(function(){document.querySelectorAll("[data-ia]").forEach(function(seg){var card=seg.parentElement;seg.addEventListener("click",function(e){var b=e.target.closest("[data-ia-tab]");if(!b)return;seg.querySelectorAll("[data-ia-tab]").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});card.querySelectorAll("[data-ia-panel]").forEach(function(p){p.hidden=p.getAttribute("data-ia-panel")!==b.getAttribute("data-ia-tab")})})})})();</script></body>
 </html>
