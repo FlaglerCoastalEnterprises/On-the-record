@@ -2,7 +2,7 @@
  {
   "date": "2026-12-03",
   "item": "Seminole Trace (H.3 / H.4)",
-  "change": "Corrected: the Dec. 1 second readings did not take place — the H.3 FLUM amendment was denied unanimously on first reading Oct. 6, and the H.4 rezoning was withdrawn. An earlier tentative calendar line had implied the Dec. 1 readings."
+  "change": "Corrected: the Dec. 1 second readings did not take place \u2014 the H.3 FLUM amendment was denied unanimously on first reading Oct. 6, and the H.4 rezoning was withdrawn. An earlier tentative calendar line had implied the Dec. 1 readings."
  },
  {
   "date": "2026-12-10",
@@ -11,57 +11,12 @@
  },
  {
   "date": "2026-12-15",
-  "item": "Palm Coast City Hall card (facility 3) — sewer plant expansion vote",
+  "item": "Palm Coast City Hall card (facility 3) \u2014 sewer plant expansion vote",
   "change": "Corrected: the card's 'why', source, date and share line still described the Dec. 8 fire-assessment workshop under the Dec. 15 sewer-expansion headline. They now explain the expansion: a Dec. 12, 2024 DEP consent order requires Wastewater Treatment Facility No. 1 to grow from 6.83 to 10.83 MGD, paid from the Five-Year Utility Capital Projects Fund that customers' rates support, sourced to the Dec. 15 agenda packet. Headline updates to the outcome after the Dec. 15, 9 a.m. vote, citing minutes or video."
  },
  {
   "date": "2026-12-15",
-  "item": "Palm Coast City Hall card (facility 3) — Dec. 8 fire-assessment scenario",
-  "change": "Corrected: we said the median home's tax bill would fall by $450 in the first year and $650 in the second under a $200 fire assessment. That was wrong — $450 was the gross tax reduction before the fee, and the $650 figure was unsupported. The News-Journal's account of Chief Berryhill's scenario: city portion about $1,242 to $829, plus a hypothetical $200 fee = about $1,029, or $213 less than today. The bullet now carries that math, attributed."
- },
- {
-  "date": "2026-12-16",
-  "item": "Palm Coast City Hall card (facility 3) — sewer plant expansion vote",
-  "change": "Corrected Dec. 16: the headline, next, cardNext and why fields still described a future Dec. 15 vote and called $164,349,435 “the expansion.” That figure was the $160,349,435 guaranteed maximum price plus a $4 million contingency. The council approved the $160,349,435 price Dec. 15; the city puts the total project at about $186 million net of grants. The fields now report the outcome, citing the city’s release."
- },
- {
-  "date": "2026-12-16",
-  "item": "Government Services Building card (facility 1) — next meeting",
-  "change": "Corrected Dec. 16: the next and cardNext fields still pointed to the Mon. Dec. 14 meeting as upcoming. They now point to the Dec. 18 joint workshop with Palm Coast and the next regular meeting Jan. 11, 2027. Dec. 14 outcomes await minutes or video."
- },
- {
-  "date": "2026-12-16",
-  "item": "Bunnell Commission Chambers card (facility 6) — Dec. 14 meeting",
-  "change": "Corrected Dec. 16: the headline and next field still described the Dec. 14 meeting as upcoming. The commission met Dec. 14; no minutes or video outcome is posted yet. Next meetings are Dec. 28, 2026 and Jan. 7, 2027, per the city’s Granicus page."
- },
- {
-  "date": "2026-12-16",
-  "item": "Emergency Operations Center card (facility 21) — mitigation meeting",
-  "change": "Corrected Dec. 16: the next and cardNext fields pointed to the Dec. 15 Local Mitigation Strategy meeting as upcoming; it was held Dec. 15. The fields now carry the damage-report and no-wake lines only."
- },
- {
-  "date": "2026-12-16",
-  "item": "Bunnell Police Department card (facility 25) — accused person named",
-  "change": "Corrected Dec. 16: this item named a private individual who is accused but not convicted, which our standards do not allow. The name has been removed; the charges remain attributed to Bunnell police and the jail record."
- },
- {
-  "date": "2026-12-17",
-  "item": "Government Services Building card (facility 1) — Dec. 14 Amendment 3 outcome",
-  "change": "Corrected Dec. 17: the headline, why and storyDate were still about Dec. 7, the top bullet said the Dec. 14 Amendment 3 outcomes were still to come, and the second bullet described the Dec. 14 vote in the future tense. The card now reports the Dec. 14 outcome as reported by FlaglerLive (21 percent cut tabled; three-tier ranking approved 4-1) until minutes or video post, and the Dec. 18 workshop line now cites the county agenda's two items."
- },
- {
-  "date": "2026-12-17",
-  "item": "Bunnell Commission Chambers card (facility 6) — Dec. 14 outcomes",
-  "change": "Corrected Dec. 17: the card said the Dec. 14 outcomes were still to come, the second bullet described the Dec. 14 vote in the future tense, and the why field was empty. The card now reports the outcomes as reported by Flagler County Buzz (stormwater fee tabled 3-2; Steve Alexander hired as interim city attorney) until minutes post."
- },
- {
-  "date": "2026-12-17",
-  "item": "Emergency Operations Center card (facility 21) — mosquito spraying dates",
-  "change": "Corrected Dec. 17: the mosquito bullet said the county release gave no dates for aerial spraying, the Dec. 14 mosquito board meeting was written as upcoming, and storyDate read 'Updated Dec. 1, 2026' though the card had items through Dec. 15. The county's Dec. 16 release sets spraying for Dec. 17 through at least Dec. 19; the card now carries those dates and a Dec. 17 update stamp."
- },
- {
-  "date": "2026-12-17",
-  "item": "School Board card (facility 45) — Dec. 8 outcomes",
-  "change": "Corrected Dec. 17: the first bullet said Dec. 8 outcomes would be added when the minutes post while the next bullet already reported a Dec. 8 board vote, and the why and cardNext fields were empty. The first bullet now points to the reported Dec. 8 outcome below, and why/cardNext are filled."
+  "item": "Palm Coast City Hall card (facility 3) \u2014 Dec. 8 fire-assessment scenario",
+  "change": "Corrected: we said the median home's tax bill would fall by $450 in the first year and $650 in the second under a $200 fire assessment. That was wrong \u2014 $450 was the gross tax reduction before the fee, and the $650 figure was unsupported. The News-Journal's account of Chief Berryhill's scenario: city portion about $1,242 to $829, plus a hypothetical $200 fee = about $1,029, or $213 less than today. The bullet now carries that math, attributed."
  }
 ]

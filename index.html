@@ -160,7 +160,7 @@ function renderRedesignWeek(){
 <title>On The Record — Flagler County — Know before they vote.</title>
 <meta name="google-site-verification" content="X06DRhqoICD-IAzqhRw1xlMOPzREuxs7WTKf64zEb-Q">
 <meta name="description" content="On The Record tracks Flagler County government: what was decided at each public building, what it cost, and what happens next — every item sourced from the official record.">
-<link rel="canonical" href="https://on-the-record.coastalenterprises386.workers.dev/">
+<link rel="canonical" href="https://ontherecord.flaglercoastalenterprises.com/">
 <meta name="theme-color" content="#0A2342">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -169,7 +169,7 @@ function renderRedesignWeek(){
 <meta property="og:title" content="On The Record — Flagler County — Know before they vote.">
 <meta property="og:description" content="Know before they vote — votes, dollars and development in Flagler County, building by building, from the official record.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://on-the-record.coastalenterprises386.workers.dev/">
+<meta property="og:url" content="https://ontherecord.flaglercoastalenterprises.com/">
 <meta property="og:image" content="https://on-the-record.coastalenterprises386.workers.dev/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="On The Record — Flagler County — Know before they vote.">
@@ -367,7 +367,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
 .ia-panel[hidden]{display:none}
 .ia-panel .ia-label{font-size:13.5px;color:#55677D}
 #view-home .ia-panel .ia-label{color:#C7D5E8}
-</style></head>
+</style><style id="staging-visual-dec17">.sheet-row{min-height:52px;padding:6px 8px}.sheet-group{margin:14px 8px 4px}.card{margin:12px 0}.row,.flrow{margin:8px 0;min-height:52px}main{padding-top:16px}h1{margin:8px 0}</style></head>
 <body>
 
 <!-- ============ GLOBE OVERLAY (optional — the map is the main view) ============ -->
@@ -673,7 +673,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
         <p class="brief-tag">TOP DECISION</p>
         <h2 id="briefTopHead">County Commission tables 21% across-the-board cut and approves three-tier service ranking</h2>
         <p id="briefTopDek">The week&rsquo;s top decision, from the verified record — plain-English summary first, official record one tap away.</p>
-        <div class="ia-seg" role="tablist" aria-label="Reading depth" data-ia="week-decision"><button role="tab" aria-selected="true" data-ia-tab="seconds">Seconds</button><button role="tab" aria-selected="false" data-ia-tab="plain">Plain words</button><button role="tab" aria-selected="false" data-ia-tab="depth">Depth</button></div><div class="ia-panel" data-ia-panel="seconds"><p><strong>$160,349,435</strong> guaranteed maximum price — sewer plant expansion, 6.83 → 10.83 MGD.</p><p class="ia-label">Palm Coast City Council decision, Dec. 15, 2026.</p></div><div class="ia-panel" data-ia-panel="plain" hidden><p>The council approved the price to expand sewer capacity. About $186M total net of grants, completion expected Jan. 2030.</p></div><div class="ia-panel" data-ia-panel="depth" hidden><p class="ia-label">Record: city release cited first; 4-1 tally as reported by Flagler County Buzz. Documents and corrections in the full record.</p></div><p class="brief-meta" id="briefTopMeta"></p>
+        <div class="ia-seg" role="tablist" aria-label="Reading depth" data-ia="week-decision"><button role="tab" aria-selected="true" data-ia-tab="seconds">Seconds</button><button role="tab" aria-selected="false" data-ia-tab="plain">Plain words</button><button role="tab" aria-selected="false" data-ia-tab="depth">Depth</button></div><div class="ia-panel" data-ia-panel="seconds"><p class="ia-label">Also decided this week — Palm Coast sewer expansion:</p><p><strong>$160,349,435</strong> guaranteed maximum price — sewer plant expansion, 6.83 → 10.83 MGD.</p><p class="ia-label">Palm Coast City Council decision, Dec. 15, 2026.</p></div><div class="ia-panel" data-ia-panel="plain" hidden><p>The council approved the price to expand sewer capacity. About $186M total net of grants, completion expected Jan. 2030.</p></div><div class="ia-panel" data-ia-panel="depth" hidden><p class="ia-label">Record: city release cited first; 4-1 tally as reported by Flagler County Buzz. Documents and corrections in the full record.</p></div><p class="brief-meta" id="briefTopMeta"></p>
         <a class="rd-card-link" id="briefTopLink" href="#/week">Read the record →</a>
       </article>
       <article class="brief-card">
@@ -4214,7 +4214,7 @@ document.addEventListener("keydown",function(e){
 
 <script>
 /* ORDER 0025 — AUDIT V2 FOLD-INS: record-strip stale guard + Suggestion Box wiring */
-if (window.innerWidth < 560) { var _si = document.getElementById("rdSearchInput"); if (_si) _si.placeholder = "Search a building, board or topic"; var _ai = document.getElementById("archiveSearch"); if (_ai) _ai.placeholder = "Try \u201ctrash pickup\u201d, \u201ctaxes\u201d\u2026"; }
+if (window.innerWidth < 560) { var _si = document.getElementById("rdSearchInput"); if (_si) _si.placeholder = "Search the record"; var _ai = document.getElementById("archiveSearch"); if (_ai) _ai.placeholder = "Try \u201ctrash pickup\u201d, \u201ctaxes\u201d\u2026"; }
 (function () {
   /* Strip: never show a past meeting as next. Dates judged in ET. */
   var todayET = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
@@ -5487,5 +5487,5 @@ pill.addEventListener('click',function(){set(sheet.hidden)});
 scrim.addEventListener('click',function(){set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!sheet.hidden){set(false);pill.focus()}});})();
 </script>
-<style id="overlap-dec17">.tabbar{height:66px!important;padding-bottom:env(safe-area-inset-bottom)}.tabbar .tab{white-space:nowrap!important;font-size:12px!important;letter-spacing:.05em;line-height:1.1;gap:3px!important;justify-content:center}.tabbar .tab svg{width:22px!important;height:22px!important}.tabbar .tab.active svg{width:48px!important;height:26px!important;padding:2px 12px!important}body{padding-bottom:76px}</style><script id="ia-a-js">(function(){document.querySelectorAll("[data-ia]").forEach(function(seg){var card=seg.parentElement;seg.addEventListener("click",function(e){var b=e.target.closest("[data-ia-tab]");if(!b)return;seg.querySelectorAll("[data-ia-tab]").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});card.querySelectorAll("[data-ia-panel]").forEach(function(p){p.hidden=p.getAttribute("data-ia-panel")!==b.getAttribute("data-ia-tab")})})})})();</script></body>
+<style id="overlap-dec17">.tabbar{height:66px!important;padding-bottom:env(safe-area-inset-bottom)}.tabbar .tab{white-space:nowrap!important;font-size:12px!important;letter-spacing:.05em;line-height:1.1;gap:3px!important;justify-content:center}.tabbar .tab svg{width:22px!important;height:22px!important}.tabbar .tab.active svg{width:48px!important;height:26px!important;padding:2px 12px!important}body{padding-bottom:76px}</style><script id="ia-a-js">(function(){document.querySelectorAll("[data-ia]").forEach(function(seg){var card=seg.parentElement;seg.addEventListener("click",function(e){var b=e.target.closest("[data-ia-tab]");if(!b)return;seg.querySelectorAll("[data-ia-tab]").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});card.querySelectorAll("[data-ia-panel]").forEach(function(p){p.hidden=p.getAttribute("data-ia-panel")!==b.getAttribute("data-ia-tab")})})})})();</script><style id="map-attribution-dec17">@media (max-width:1023px){#view-map .leaflet-control-attribution{position:fixed;left:14px;right:auto;margin:0;bottom:calc(58px + env(safe-area-inset-bottom) + 78px);padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.88);color:#44566b;box-shadow:0 2px 8px rgba(10,35,66,.18);max-width:calc(100vw - 28px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#view-map .leaflet-control-attribution a{color:#0a2342}}</style></body>
 </html>

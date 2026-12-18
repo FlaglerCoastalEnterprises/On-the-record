@@ -45,12 +45,13 @@
     "status": "resolved"
   },
   {
-    "opened": "2026-12-11",
-    "body_key": "pc",
-    "meeting_date": "2026-12-18",
-    "publicdocket_says": "No row for the Dec 18 joint workshop in meetings.json (generated 2026-12-04; checked Dec 11, 2026)",
-    "official_says": "Joint workshop Fri Dec 18, 2026, 4:00 p.m., Flagler County BOCC + Palm Coast City Council, Government Services Complex, 1769 E. Moody Blvd., Bunnell \u2014 animal control and other topics, per official joint workshop notice",
-    "official_url": "https://agendas.palmcoastgov.com/meetings/2026/12/123_A_City_Council_26-12-18.pdf",
-    "status": "resolved"
+    "body_key": "sb",
+    "meeting_date": "2026-12-08",
+    "official_says": "Dec. 8, 6-8 p.m. School Board meeting YouTube video (watch?v=Jvs_tkH80Zs) is private/unavailable as of Dec. 12, 2026 (Source Watch Night 6; oEmbed 403 verified Dec. 12). Citation swapped to verified-live Dec. 8 agenda-workshop video (watch?v=Z5Xfi8EGZc0, HTTP 200 Dec. 12) + Flagler Schools BoardDocs public page; story notes evening video no longer public.",
+    "official_url": "https://www.youtube.com/watch?v=Z5Xfi8EGZc0",
+    "opened": "2026-12-12",
+    "publicdocket_says": "Week of Dec. 7-13 story cited the now-private evening-meeting video as official record",
+    "status": "resolved",
+    "verifier": "Site Crew (Source Watch Night 6 escalation via COO desk)"
   }
 ]
