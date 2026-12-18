@@ -18,5 +18,30 @@
   "date": "2026-12-15",
   "item": "Palm Coast City Hall card (facility 3) \u2014 Dec. 8 fire-assessment scenario",
   "change": "Corrected: we said the median home's tax bill would fall by $450 in the first year and $650 in the second under a $200 fire assessment. That was wrong \u2014 $450 was the gross tax reduction before the fee, and the $650 figure was unsupported. The News-Journal's account of Chief Berryhill's scenario: city portion about $1,242 to $829, plus a hypothetical $200 fee = about $1,029, or $213 less than today. The bullet now carries that math, attributed."
+ },
+ {
+  "date": "2026-12-18",
+  "item": "Palm Coast City Hall card (facility 3) \u2014 sewer plant expansion outcome",
+  "change": "Corrected Dec. 18: the headline reported the Dec. 15 approval, but the first bullet still said the council \u201cvotes on\u201d the item and the outcome had no source. The bullet now reports the approval in past tense, cites the Dec. 15 agenda (item H.1), and gives the 4\u20131 tally as reported by FlaglerLive (Dec. 16) until minutes post."
+ },
+ {
+  "date": "2026-12-18",
+  "item": "Bunnell Commission Chambers card (facility 6) \u2014 Dec. 14 outcome",
+  "change": "Corrected Dec. 18: this item still described the Dec. 14 meeting as upcoming, and a bullet still said the Nov. 23 minutes were \u201cexpected to be approved Dec. 14.\u201d The headline and first bullet now report the outcome as reported by Flagler County Buzz (Kim Hunt, Dec. 15) \u2014 the stormwater ordinance tabled 3\u20132 and Steve Alexander hired as interim city attorney for January\u2013March 2027 \u2014 citing the Dec. 14 agenda until minutes post. Next meeting is Dec. 28 at 7 p.m."
+ },
+ {
+  "date": "2026-12-18",
+  "item": "Government Services Building card (facility 1) \u2014 Dec. 14 Amendment 3 outcome",
+  "change": "Corrected Dec. 18: the headline was about Dec. 7 while the first bullet still previewed the Dec. 14 Amendment 3 vote in future tense. The bullet now reports the Dec. 14 outcome as reported \u2014 the 21% cut tabled, the three-tier ranking approved 4\u20131, and the citizens committee approved in principle \u2014 citing the Dec. 14 agenda (item 8.b) and FlaglerLive (Dec. 15) until minutes post. The next and cardNext fields no longer point to Dec. 14 as upcoming."
+ },
+ {
+  "date": "2026-12-18",
+  "item": "Emergency Operations Center card (facility 21) \u2014 mosquito spraying dates",
+  "change": "Corrected Dec. 18: the Dec. 10 bullet said the county gave no dates for aerial spraying, and the Dec. 14 mosquito board meeting and Dec. 15 mitigation meeting were still written as upcoming. The county's Dec. 16 release sets nightly spraying starting Dec. 17 through at least Dec. 19; the bullet, headline, next and cardNext now carry those dates, and the two meetings are written in past tense."
+ },
+ {
+  "date": "2026-12-18",
+  "item": "Bunnell Police Department card (facility 25) \u2014 accused person named",
+  "change": "Corrected Dec. 18: this item named a private individual who is accused but not convicted of a crime, which our standards do not allow. The name has been removed from the card, next and cardNext fields; the charges remain attributed to Bunnell police and the jail record."
  }
 ]

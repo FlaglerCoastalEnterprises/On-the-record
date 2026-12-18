@@ -3,31 +3,31 @@
  "slug": "beverly-beach-town-hall",
  "kind": "facility",
  "name": "Beverly Beach Town Hall",
- "short": "Town Hall · N Oceanshore Blvd",
- "type": "Town Government · Town of Beverly Beach",
+ "short": "Town Hall \u00b7 N Oceanshore Blvd",
+ "type": "Town Government \u00b7 Town of Beverly Beach",
  "address": "2735 N Oceanshore Blvd, Beverly Beach",
  "mapsQ": "Beverly Beach Town Hall 2735 N Oceanshore Blvd Beverly Beach FL",
  "moneyLabel": "",
  "moneyAmount": "",
- "meetsHtml": "<p class=\"m-who\">Beverly Beach Town Commission</p><p>Meeting notices, agendas and minutes are posted on the town’s website (mybeverlybeach.org) and at Town Hall.</p><p><strong>Town Hall hours:</strong> Mon–Fri 10:00 a.m.–2:00 p.m.</p>",
- "shareLine": "",
+ "meetsHtml": "<p class=\"m-who\">Beverly Beach Town Commission</p><p>Meeting notices, agendas and minutes are posted on the town\u2019s website (mybeverlybeach.org) and at Town Hall.</p><p><strong>Town Hall hours:</strong> Mon\u2013Fri 10:00 a.m.\u20132:00 p.m.</p>",
+ "shareLine": "Beverly Beach's three sitting commissioners and sitting mayor qualified by petition for the four seats on the 2027 ballot; next Town Commission meeting Jan. 4, 2027.",
  "meetings": [],
  "documents": [],
  "stories": [
   {
-   "headline": "Town Hall for Beverly Beach, the small oceanfront town between Palm Coast and Flagler Beach.",
-   "badge": "QUIET THIS WEEK",
-   "storyDate": "",
+   "headline": "Beverly Beach incumbents qualify for the 2027 town election; next meeting Jan. 4.",
+   "badge": "NEWS THIS WEEK",
+   "storyDate": "Dec. 8, 2026",
    "bullets": [
+    "The town says three sitting commissioners and the sitting mayor qualified by petition before the Dec. 8 deadline for the four seats on the 2027 ballot \u2014 all four seats on the town's governing board are on the ballot. The next regular Town Commission meeting is Monday, Jan. 4, 2027, at 6 p.m. (Official record: <a href=\"https://mybeverlybeach.org/news-%26-announcements\" target=\"_blank\" rel=\"noopener\">Town of Beverly Beach news and announcements</a>.)",
     "Seat of the Town of Beverly Beach's government and Town Commission.",
-    "Town Hall hours: Monday–Friday, 10:00 a.m.–2:00 p.m. Phone: (386) 439-6888.",
-    "Source: Town of Beverly Beach (mybeverlybeach.org).",
-    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+    "Town Hall hours: Monday\u2013Friday, 10:00 a.m.\u20132:00 p.m. Phone: (386) 439-6888.",
+    "Source: Town of Beverly Beach (mybeverlybeach.org)."
    ],
-   "why": "",
-   "cardNext": "",
-   "sourceName": "",
-   "sourceUrl": "",
+   "why": "All four seats on Beverly Beach's governing board are on the 2027 ballot, and the incumbents have qualified by petition.",
+   "cardNext": "Next regular Town Commission meeting Mon, Jan. 4, 2027, 6:00 p.m.",
+   "sourceName": "Town of Beverly Beach \u2014 news and announcements",
+   "sourceUrl": "https://mybeverlybeach.org/news-%26-announcements",
    "week": "2026-12-14",
    "id": ""
   },
@@ -37,9 +37,9 @@
    "storyDate": "",
    "bullets": [
     "Seat of the Town of Beverly Beach's government and Town Commission.",
-    "Town Hall hours: Monday–Friday, 10:00 a.m.–2:00 p.m. Phone: (386) 439-6888.",
+    "Town Hall hours: Monday\u2013Friday, 10:00 a.m.\u20132:00 p.m. Phone: (386) 439-6888.",
     "Source: Town of Beverly Beach (mybeverlybeach.org).",
-    "Quiet this week so far — no new meeting or news found for Nov. 30–Dec 6."
+    "Quiet this week so far \u2014 no new meeting or news found for Nov. 30\u2013Dec 6."
    ],
    "why": "",
    "cardNext": "",

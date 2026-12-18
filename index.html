@@ -514,7 +514,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
       </div>
       <h1>On The Record — <span>Flagler County</span></h1>
       <p class="subtitle">Tap a building, see what happened there. <strong>Know before they vote.</strong> Gold pin = decision this week · gray pin = quiet.</p>
-      <p class="updated-line" id="lastUpdated">Last updated: December 17, 2026</p>
+      <p class="updated-line" id="lastUpdated">Last updated: December 18, 2026</p>
     </div>
     <div class="topbar-actions">
       <a class="topbar-link" href="#/about">About</a>
@@ -666,7 +666,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
       <h1>The briefing.</h1>
       <p class="week-sub">What was decided, what it costs, what happens next.</p>
       <p class="week-range">This Week in Flagler Government — Dec 14–20, 2026</p>
-      <p class="updated-line updated-dark">Last updated: December 17, 2026</p>
+      <p class="updated-line updated-dark">Last updated: December 18, 2026</p>
     </div>
     <div class="brief-cards">
       <article class="brief-card" id="briefTopCard">
@@ -719,7 +719,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
   <div class="page-wrap" style="max-width:980px">
     <div class="eyebrow">Archive</div>
     <h1>Past weeks, on the record</h1>
-    <p class="updated-line updated-dark">Last updated: December 17, 2026</p>
+    <p class="updated-line updated-dark">Last updated: December 18, 2026</p>
     <p class="page-lede">Every week stays here — browsable by date and topic — so decisions don’t disappear when a new week loads. Filter by topic to follow one thread over time.</p>
 
     <section class="archive-search-sec" aria-label="Search the record">
@@ -751,7 +751,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
   <div class="page-wrap" style="max-width:980px">
     <div class="eyebrow">Topic</div>
     <h1 id="topicTitle">Meetings</h1>
-    <p class="updated-line updated-dark">Last updated: December 17, 2026</p>
+    <p class="updated-line updated-dark">Last updated: December 18, 2026</p>
     <p class="topic-desc" id="topicDesc"></p>
     <div id="topicSummary"></div>
     <div id="topicSpecial"></div>
@@ -831,7 +831,7 @@ body:has(#mapCard:not([hidden])) #detailPanel{display:none}
 <section class="info-card" id="about" aria-label="About On The Record">
   <div class="eyebrow">About</div>
   <h1>About On The Record</h1>
-  <p class="updated-line updated-dark">Last updated: December 17, 2026</p>
+  <p class="updated-line updated-dark">Last updated: December 18, 2026</p>
   <p class="mission-line">“Know before they vote.”</p>
   <p>On The Record is a free interactive map of Flagler County government. Tap a building — a city hall, a courthouse, a fire station, a development site — and see what was decided there, what it cost, and what happens next. No agenda PDFs to decode and no jargon: every item is summarized in clear language and carries its source, so you can check the original yourself.</p>
   <p><strong>Who runs it:</strong> On The Record is published by Flagler Coastal Enterprises LLC of Palm Coast, Florida. We research the week's meetings and records, write the summaries, and keep the map current.</p>
@@ -2011,18 +2011,18 @@ function refreshMapSize(delay){
    and get the honest quiet-week line instead of an invented headline. */
 /* [DATA:share-lines] Per-facility share text — merged into data/facilities.json as each entry's "shareLine". */
 var SHARE_LINES={
-1:"The County Commission meets Mon Dec. 7, 9 a.m. — the adoption hearing for the Flagler 2050 plan leads the agenda, with a 9:30 a.m. hearing on fire-rescue assessments and an alcohol-hours ordinance also on the agenda.",
+1:"The County Commission tabled a proposed 21% across-the-board cut Dec. 14 and ranked county services in three tiers for Amendment 3, as reported; citizens committee members are to be named Jan. 11.",
 2:"No board news here this week — no board meets here; this is the Clerk of the Circuit Court & Comptroller's building. For what's happening here, check the court docket.",
 3:"Palm Coast City Council approved a $160.3 million guaranteed maximum price Dec. 15 for the sewer plant expansion required by a 2024 state consent order.",
 4:"The School Board approved its $3M share unanimously Nov 17 for the roughly $14M YMCA, on a 35-year lease.",
-6:"Bunnell adopted its wastewater facility plan and three land-use ordinances Nov. 23, per the city's official meeting recording.",
+6:"Bunnell tabled its stormwater utility ordinance 3–2 Dec. 14 and hired Steve Alexander as interim city attorney for January–March 2027, as reported.",
 7:"Flagler Beach City Commission meets Thu Dec. 10, 5:30 p.m. — the only December meeting. The Holiday at the Beach ran Dec. 4–5.",
 8:"The pier is under reconstruction as a new concrete structure (closed since fall 2022); substantial completion is targeted for January 2027.",
 9:"The county approved a $350,000 one-year animal-control contract 5–0 on Nov 16, ending a nearly four-week lapse in coverage.",
 45:"The School Board reorganized Nov 17 — Ramirez chair, Ruddy vice chair — approved its $3M YMCA share unanimously and the 2027-28 calendar 4-1.",
 46:"Flagler County Fire Rescue: Dec 7, 9:30 a.m. hearing on using the tax bill for fire-rescue assessments (from Oct 1, 2027); the department passed its 2026 state EMS inspection in full.",
 47:"Correction, Dec. 10: S.R. 40 lane closures listed on FDOT\u2019s page Dec. 7 no longer appear on the live page. The U.S. 1 bridges over Pellicer Creek are being replaced, with completion expected in fall 2027.",
-10:"The Sheriff's Office returned $4 million in unspent funds to the county, including $3.2 million in excess federal payments from its ICE detention contracts — the first public disclosure of their size (FlaglerLive, Nov. 23)."
+10:"Cpl. Artie Erlandson, director of the Sheriff's Police Athletic League, received the Florida Department of Juvenile Justice's Outstanding Law Enforcement Award Dec. 16."
 };
 function shareTextFor(f){
   var line=SHARE_LINES[f.id];
@@ -2979,7 +2979,7 @@ function projectBySlug(slug){ for(var i=0;i<PROJECTS.length;i++){ if(PROJECTS[i]
    [DATA:current-week] Canonical embedded copy of data/weeks/2026-11-23.json's
    header fields (the week's items themselves live on the facility entries:
    active / badge / headline / bullets / next / timeline). */
-var WEEK_META={id:"2026-12-14",label:"Week of Dec 14\u201320, 2026",range:"Dec 14\u201320, 2026",lede:"This week: Palm Coast's council approved a $160.3 million guaranteed maximum price Dec. 15 for the sewer plant expansion; the County Commission Amendment 3 outcome is added only when minutes or meeting video post. Everything below is drawn from the same verified items on the map, grouped by topic.",topStories:[3,1,21,47]};
+var WEEK_META={id:"2026-12-14",label:"Week of Dec 14\u201320, 2026",range:"Dec 14\u201320, 2026",lede:"This week: the County Commission tabled a proposed 21% across-the-board cut Dec. 14 and ranked county services in three tiers for Amendment 3, and Palm Coast approved a $160.3 million sewer plant expansion contract Dec. 15. Vote tallies are as reported until minutes post. Everything below is drawn from the same verified items on the map, grouped by topic.",topStories:[1,3,6,21]};
 /* On the published site the same data also ships as JSON files next to the
    page — data/facilities.json, data/weeks/index.json, data/weeks/<id>.json —
    so adding a week is a new file plus one index entry, not an HTML edit.

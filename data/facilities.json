@@ -1,11 +1,11 @@
 [
  {
   "id": 1,
-  "icon": "🏛",
+  "icon": "\ud83c\udfdb",
   "name": "Government Services Building",
-  "short": "County HQ · BOCC",
+  "short": "County HQ \u00b7 BOCC",
   "address": "1769 E Moody Blvd, Bunnell",
-  "type": "County Government · BOCC",
+  "type": "County Government \u00b7 BOCC",
   "lat": 29.47195,
   "lng": -81.2457,
   "cats": [
@@ -16,16 +16,16 @@
   "moneyLabel": "Amendment 3 cuts",
   "mapsQ": "Government Services Building 1769 E Moody Blvd Bunnell FL",
   "slug": "government-services-building",
-  "meets": "<div class=\"m-board\"><p class=\"m-who\">Flagler County Board of County Commissioners</p><p><strong>Meets:</strong> 1st Monday · 9:00 a.m. and 3rd Monday · 5:00 p.m. A 1:00 p.m. workshop may be added if needed.</p><p><strong>Agendas:</strong> <a href=\"https://flaglercofl.portal.civicclerk.com/\" target=\"_blank\" rel=\"noopener\">CivicClerk portal</a> — agendas before Aug 17, 2026 are in the county archive.</p><p><strong>Watch live:</strong> <a href=\"https://www.youtube.com/@FlaglerCounty/live\" target=\"_blank\" rel=\"noopener\">Flagler County on YouTube</a> — also airs on Spectrum channel 492.</p><p><strong>Public records:</strong> PublicRecords@flaglercounty.gov · 386-313-4005 · in person at 1769 E. Moody Blvd., Bldg. 2, 3rd Floor, Bunnell.</p></div>",
-  "shareLine": "The County Commission meets Mon Dec. 7, 9 a.m. — the adoption hearing for the Flagler 2050 plan leads the agenda, with a 9:30 a.m. hearing on fire-rescue assessments and an alcohol-hours ordinance also on the agenda."
+  "meets": "<div class=\"m-board\"><p class=\"m-who\">Flagler County Board of County Commissioners</p><p><strong>Meets:</strong> 1st Monday \u00b7 9:00 a.m. and 3rd Monday \u00b7 5:00 p.m. A 1:00 p.m. workshop may be added if needed.</p><p><strong>Agendas:</strong> <a href=\"https://flaglercofl.portal.civicclerk.com/\" target=\"_blank\" rel=\"noopener\">CivicClerk portal</a> \u2014 agendas before Aug 17, 2026 are in the county archive.</p><p><strong>Watch live:</strong> <a href=\"https://www.youtube.com/@FlaglerCounty/live\" target=\"_blank\" rel=\"noopener\">Flagler County on YouTube</a> \u2014 also airs on Spectrum channel 492.</p><p><strong>Public records:</strong> PublicRecords@flaglercounty.gov \u00b7 386-313-4005 \u00b7 in person at 1769 E. Moody Blvd., Bldg. 2, 3rd Floor, Bunnell.</p></div>",
+  "shareLine": "The County Commission tabled a proposed 21% across-the-board cut Dec. 14 and ranked county services in three tiers for Amendment 3, as reported; citizens committee members are to be named Jan. 11."
  },
  {
   "id": 2,
-  "icon": "⚖",
+  "icon": "\u2696",
   "name": "Kim C. Hammond Justice Center",
-  "short": "Courthouse · Clerk of Court",
+  "short": "Courthouse \u00b7 Clerk of Court",
   "address": "1769 E Moody Blvd, Bunnell",
-  "type": "Courthouse · Public Safety",
+  "type": "Courthouse \u00b7 Public Safety",
   "lat": 29.47345,
   "lng": -81.2457,
   "cats": [
@@ -33,18 +33,18 @@
   ],
   "mapsQ": "Kim C Hammond Justice Center Bunnell FL",
   "slug": "kim-c-hammond-justice-center",
-  "meets": "<p class=\"m-who\">No board meets here</p><p>This is the home of the Clerk of the Circuit Court &amp; Comptroller.</p><p><strong>Hours:</strong> Mon–Fri 8:30 a.m.–4:30 p.m. · <strong>Phone:</strong> 386-313-4400</p><p><strong>Court today:</strong> <a href=\"https://flaglerclerk.gov/docket/\" target=\"_blank\" rel=\"noopener\">Today’s court docket</a> — updates every 5 minutes.</p>",
-  "shareLine": "No board news here this week — no board meets here; this is the Clerk of the Circuit Court & Comptroller's building. For what's happening here, check the court docket."
+  "meets": "<p class=\"m-who\">No board meets here</p><p>This is the home of the Clerk of the Circuit Court &amp; Comptroller.</p><p><strong>Hours:</strong> Mon\u2013Fri 8:30 a.m.\u20134:30 p.m. \u00b7 <strong>Phone:</strong> 386-313-4400</p><p><strong>Court today:</strong> <a href=\"https://flaglerclerk.gov/docket/\" target=\"_blank\" rel=\"noopener\">Today\u2019s court docket</a> \u2014 updates every 5 minutes.</p>",
+  "shareLine": "No board news here this week \u2014 no board meets here; this is the Clerk of the Circuit Court & Comptroller's building. For what's happening here, check the court docket."
  },
  {
   "id": 3,
-  "icon": "🏙",
+  "icon": "\ud83c\udfd9",
   "name": "Palm Coast City Hall",
-  "short": "City Council · Palm Coast",
+  "short": "City Council \u00b7 Palm Coast",
   "moneyAmount": "$17M",
   "moneyLabel": "Town Center land deal",
   "address": "160 Lake Ave, Palm Coast",
-  "type": "City Government · Palm Coast City Council",
+  "type": "City Government \u00b7 Palm Coast City Council",
   "lat": 29.48647,
   "lng": -81.20768,
   "cats": [
@@ -53,19 +53,19 @@
   ],
   "mapsQ": "Palm Coast City Hall 160 Lake Ave Palm Coast FL",
   "slug": "palm-coast-city-hall",
-  "meets": "<p class=\"m-who\">Palm Coast City Council</p><p><strong>Meets:</strong> business meetings 1st Tuesday · 6:00 p.m. and 3rd Tuesday · 9:00 a.m.; workshops 2nd Tuesday · 9:00 a.m.</p><p><strong>Agendas, minutes &amp; video:</strong> <a href=\"https://www.palmcoast.gov/agendas\" target=\"_blank\" rel=\"noopener\">palmcoast.gov/agendas</a></p><p><strong>Watch live:</strong> <a href=\"https://www.youtube.com/channel/UCutMtNq3Rm4NzsRYtNMHSAg\" target=\"_blank\" rel=\"noopener\">City of Palm Coast on YouTube</a></p><p><strong>Public records:</strong> the City Clerk is the records custodian — CityClerk@palmcoastgov.com · (386) 986-3713 · City Hall, 160 Lake Ave. · <a href=\"https://www.palmcoast.gov/city-clerk\" target=\"_blank\" rel=\"noopener\">City Clerk page</a> · <a href=\"https://records.palmcoast.gov/\" target=\"_blank\" rel=\"noopener\">Searchable records database</a></p>",
+  "meets": "<p class=\"m-who\">Palm Coast City Council</p><p><strong>Meets:</strong> business meetings 1st Tuesday \u00b7 6:00 p.m. and 3rd Tuesday \u00b7 9:00 a.m.; workshops 2nd Tuesday \u00b7 9:00 a.m.</p><p><strong>Agendas, minutes &amp; video:</strong> <a href=\"https://www.palmcoast.gov/agendas\" target=\"_blank\" rel=\"noopener\">palmcoast.gov/agendas</a></p><p><strong>Watch live:</strong> <a href=\"https://www.youtube.com/channel/UCutMtNq3Rm4NzsRYtNMHSAg\" target=\"_blank\" rel=\"noopener\">City of Palm Coast on YouTube</a></p><p><strong>Public records:</strong> the City Clerk is the records custodian \u2014 CityClerk@palmcoastgov.com \u00b7 (386) 986-3713 \u00b7 City Hall, 160 Lake Ave. \u00b7 <a href=\"https://www.palmcoast.gov/city-clerk\" target=\"_blank\" rel=\"noopener\">City Clerk page</a> \u00b7 <a href=\"https://records.palmcoast.gov/\" target=\"_blank\" rel=\"noopener\">Searchable records database</a></p>",
   "shareLine": "Palm Coast City Council approved a $160.3 million guaranteed maximum price Dec. 15 for the sewer plant expansion required by a 2024 state consent order."
  },
  {
   "id": 4,
-  "icon": "🏊",
-  "name": "Town Center — Future YMCA Site",
-  "short": "$14M project · Central Ave",
+  "icon": "\ud83c\udfca",
+  "name": "Town Center \u2014 Future YMCA Site",
+  "short": "$14M project \u00b7 Central Ave",
   "moneyAmount": "$14M",
   "moneyLabel": "Project cost",
   "devStatus": "Approved",
   "address": "1580 Central Ave, Palm Coast",
-  "type": "Development Project · Multi-agency",
+  "type": "Development Project \u00b7 Multi-agency",
   "lat": 29.48449,
   "lng": -81.19767,
   "cats": [
@@ -74,16 +74,16 @@
   ],
   "mapsQ": "1580 Central Ave Palm Coast FL YMCA",
   "slug": "town-center-ymca",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the future ~$14 million YMCA site — city land on a 35-year lease. The School Board approved its $3 million share unanimously on Nov 17, 2026.</p><p>No agendas or livestreams apply here — the decisions behind it live on the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> and <a href=\"#building=government-services-building\">Government Services Building</a> cards.</p>",
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the future ~$14 million YMCA site \u2014 city land on a 35-year lease. The School Board approved its $3 million share unanimously on Nov 17, 2026.</p><p>No agendas or livestreams apply here \u2014 the decisions behind it live on the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> and <a href=\"#building=government-services-building\">Government Services Building</a> cards.</p>",
   "shareLine": "The School Board approved its $3M share unanimously Nov 17 for the roughly $14M YMCA, on a 35-year lease."
  },
  {
   "id": 5,
-  "icon": "🏢",
+  "icon": "\ud83c\udfe2",
   "name": "Old Bunnell City Hall",
-  "short": "Historic City Hall · Church St",
+  "short": "Historic City Hall \u00b7 Church St",
   "address": "200 S Church St, Bunnell",
-  "type": "Historic Landmark · Former City Hall",
+  "type": "Historic Landmark \u00b7 Former City Hall",
   "lat": 29.46587,
   "lng": -81.25632,
   "cats": [
@@ -91,15 +91,15 @@
   ],
   "mapsQ": "Bunnell City Hall 200 S Church St Bunnell FL",
   "slug": "bunnell-city-hall",
-  "meets": "<p class=\"m-who\">No public board meets here anymore</p><p>This is the historic former City Hall, now a city event venue. Bunnell’s City Commission, administration and Police Department are at 2400 Commerce Pkwy — see the <a href=\"#building=bunnell-commission-chambers\">Bunnell Commission Chambers</a> pin.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here anymore</p><p>This is the historic former City Hall, now a city event venue. Bunnell\u2019s City Commission, administration and Police Department are at 2400 Commerce Pkwy \u2014 see the <a href=\"#building=bunnell-commission-chambers\">Bunnell Commission Chambers</a> pin.</p>"
  },
  {
   "id": 6,
-  "icon": "🗣",
+  "icon": "\ud83d\udde3",
   "name": "Bunnell Commission Chambers",
-  "short": "City Commission · Commerce Pkwy",
+  "short": "City Commission \u00b7 Commerce Pkwy",
   "address": "2400 Commerce Pkwy, Bunnell",
-  "type": "City Government · Bunnell City Commission",
+  "type": "City Government \u00b7 Bunnell City Commission",
   "lat": 29.47313,
   "lng": -81.23886,
   "cats": [
@@ -109,16 +109,16 @@
   ],
   "mapsQ": "2400 Commerce Pkwy Bunnell FL",
   "slug": "bunnell-commission-chambers",
-  "meets": "<p class=\"m-who\">Bunnell City Commission</p><p><strong>Meets:</strong> 2nd &amp; 4th Monday · 7:00 p.m.</p><p><strong>Agendas &amp; minutes:</strong> <a href=\"https://www.bunnellcity.us/1479/Agendas-Minutes\" target=\"_blank\" rel=\"noopener\">bunnellcity.us — Agendas &amp; Minutes</a></p><p><strong>Watch:</strong> meetings are broadcast on the City of Bunnell YouTube channel — broadcasts resumed October 2026, starting with the Oct 26, 2026 regular meeting.</p><p><strong>Public records:</strong> City Clerk Kristen Bates · (386) 437-7500, Option 5 · <a href=\"https://www.bunnellcity.us/1197/City-Clerk\" target=\"_blank\" rel=\"noopener\">City Clerk page</a></p>",
-  "shareLine": "Bunnell adopted its wastewater facility plan and three land-use ordinances Nov. 23, per the city's official meeting recording."
+  "meets": "<p class=\"m-who\">Bunnell City Commission</p><p><strong>Meets:</strong> 2nd &amp; 4th Monday \u00b7 7:00 p.m.</p><p><strong>Agendas &amp; minutes:</strong> <a href=\"https://www.bunnellcity.us/1479/Agendas-Minutes\" target=\"_blank\" rel=\"noopener\">bunnellcity.us \u2014 Agendas &amp; Minutes</a></p><p><strong>Watch:</strong> meetings are broadcast on the City of Bunnell YouTube channel \u2014 broadcasts resumed October 2026, starting with the Oct 26, 2026 regular meeting.</p><p><strong>Public records:</strong> City Clerk Kristen Bates \u00b7 (386) 437-7500, Option 5 \u00b7 <a href=\"https://www.bunnellcity.us/1197/City-Clerk\" target=\"_blank\" rel=\"noopener\">City Clerk page</a></p>",
+  "shareLine": "Bunnell tabled its stormwater utility ordinance 3\u20132 Dec. 14 and hired Steve Alexander as interim city attorney for January\u2013March 2027, as reported."
  },
  {
   "id": 7,
-  "icon": "🌊",
+  "icon": "\ud83c\udf0a",
   "name": "Flagler Beach City Hall",
-  "short": "City Commission · Flagler Beach",
+  "short": "City Commission \u00b7 Flagler Beach",
   "address": "105 S 2nd St, Flagler Beach",
-  "type": "City Government · Flagler Beach Commission",
+  "type": "City Government \u00b7 Flagler Beach Commission",
   "lat": 29.47984,
   "lng": -81.12757,
   "cats": [
@@ -127,17 +127,17 @@
   ],
   "mapsQ": "Flagler Beach City Hall 105 S 2nd St Flagler Beach FL",
   "slug": "flagler-beach-city-hall",
-  "meets": "<p class=\"m-who\">Flagler Beach City Commission</p><p><strong>Meets:</strong> usually 2nd &amp; 4th Thursday · 5:30 p.m. In November and December 2026 there is one meeting a month: Nov 12 and Dec 10.</p><p><strong>Agendas, packets, minutes &amp; video:</strong> <a href=\"https://flaglerbeach-fl.municodemeetings.com/\" target=\"_blank\" rel=\"noopener\">Flagler Beach meetings hub</a></p><p><strong>Meeting video:</strong> the city’s meetings hub carries agendas, packets, minutes and meeting video.</p><p><strong>Public records:</strong> City Clerk Penny Overstreet · poverstreet@cityofflaglerbeach.com · (386) 517-2000 x233 · 105 S. 2nd St., Flagler Beach · <a href=\"https://www.cityofflaglerbeach.com/DocumentCenter/View/1211/For-public-records-requests?bidId=\" target=\"_blank\" rel=\"noopener\">How to request records</a></p><p><strong>Police records:</strong> (386) 517-2020 · Sbuttner@fbpd.org · 204 S. Flagler Ave.</p>",
-  "shareLine": "Flagler Beach City Commission meets Thu Dec. 10, 5:30 p.m. — the only December meeting. The Holiday at the Beach ran Dec. 4–5."
+  "meets": "<p class=\"m-who\">Flagler Beach City Commission</p><p><strong>Meets:</strong> usually 2nd &amp; 4th Thursday \u00b7 5:30 p.m. In November and December 2026 there is one meeting a month: Nov 12 and Dec 10.</p><p><strong>Agendas, packets, minutes &amp; video:</strong> <a href=\"https://flaglerbeach-fl.municodemeetings.com/\" target=\"_blank\" rel=\"noopener\">Flagler Beach meetings hub</a></p><p><strong>Meeting video:</strong> the city\u2019s meetings hub carries agendas, packets, minutes and meeting video.</p><p><strong>Public records:</strong> City Clerk Penny Overstreet \u00b7 poverstreet@cityofflaglerbeach.com \u00b7 (386) 517-2000 x233 \u00b7 105 S. 2nd St., Flagler Beach \u00b7 <a href=\"https://www.cityofflaglerbeach.com/DocumentCenter/View/1211/For-public-records-requests?bidId=\" target=\"_blank\" rel=\"noopener\">How to request records</a></p><p><strong>Police records:</strong> (386) 517-2020 \u00b7 Sbuttner@fbpd.org \u00b7 204 S. Flagler Ave.</p>",
+  "shareLine": "Flagler Beach City Commission meets Thu Dec. 10, 5:30 p.m. \u2014 the only December meeting. The Holiday at the Beach ran Dec. 4\u20135."
  },
  {
   "id": 8,
-  "icon": "🎣",
+  "icon": "\ud83c\udfa3",
   "name": "Flagler Beach Pier",
-  "short": "New pier · Ocean Shore Blvd",
+  "short": "New pier \u00b7 Ocean Shore Blvd",
   "devStatus": "Under construction",
   "address": "S Ocean Shore Blvd, Flagler Beach",
-  "type": "Development · Landmark Project",
+  "type": "Development \u00b7 Landmark Project",
   "lat": 29.47879,
   "lng": -81.12631,
   "cats": [
@@ -145,18 +145,18 @@
   ],
   "mapsQ": "Flagler Beach Pier FL",
   "slug": "flagler-beach-pier",
-  "meets": "<p class=\"m-who\">No board meets here</p><p>This is the city-owned pier, under reconstruction.</p><p>Pier decisions are made by the Flagler Beach City Commission — see its <a href=\"https://flaglerbeach-fl.municodemeetings.com/\" target=\"_blank\" rel=\"noopener\">meetings hub</a> for agendas and decisions.</p>",
+  "meets": "<p class=\"m-who\">No board meets here</p><p>This is the city-owned pier, under reconstruction.</p><p>Pier decisions are made by the Flagler Beach City Commission \u2014 see its <a href=\"https://flaglerbeach-fl.municodemeetings.com/\" target=\"_blank\" rel=\"noopener\">meetings hub</a> for agendas and decisions.</p>",
   "shareLine": "The pier is under reconstruction as a new concrete structure (closed since fall 2022); substantial completion is targeted for January 2027."
  },
  {
   "id": 9,
-  "icon": "🐾",
+  "icon": "\ud83d\udc3e",
   "name": "Flagler Humane Society",
-  "short": "Animal control · Shelter Dr",
+  "short": "Animal control \u00b7 Shelter Dr",
   "moneyAmount": "$350,000",
   "moneyLabel": "Animal-control contract",
   "address": "1 Shelter Dr, Palm Coast",
-  "type": "Nonprofit Vendor · County Contract",
+  "type": "Nonprofit Vendor \u00b7 County Contract",
   "lat": 29.55756,
   "lng": -81.26587,
   "cats": [
@@ -164,18 +164,18 @@
   ],
   "mapsQ": "Flagler Humane Society 1 Shelter Dr Palm Coast FL",
   "slug": "flagler-humane-society",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>A nonprofit animal shelter — the county contracts with it for animal control (1-year, $350,000 contract approved by the County Commission Nov 16, 2026).</p><p><strong>Phone:</strong> (386) 445-1814 · <strong>Web:</strong> <a href=\"https://flaglerhumanesociety.org/\" target=\"_blank\" rel=\"noopener\">flaglerhumanesociety.org</a></p><p><strong>Open:</strong> Sat–Tue 10 a.m.–5 p.m. · Wed–Fri 10 a.m.–7 p.m.</p><p><strong>Animal Services:</strong> (386) 246-8612 · 7 days a week, 8 a.m.–5 p.m.</p>",
-  "shareLine": "The county approved a $350,000 one-year animal-control contract 5–0 on Nov 16, ending a nearly four-week lapse in coverage."
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>A nonprofit animal shelter \u2014 the county contracts with it for animal control (1-year, $350,000 contract approved by the County Commission Nov 16, 2026).</p><p><strong>Phone:</strong> (386) 445-1814 \u00b7 <strong>Web:</strong> <a href=\"https://flaglerhumanesociety.org/\" target=\"_blank\" rel=\"noopener\">flaglerhumanesociety.org</a></p><p><strong>Open:</strong> Sat\u2013Tue 10 a.m.\u20135 p.m. \u00b7 Wed\u2013Fri 10 a.m.\u20137 p.m.</p><p><strong>Animal Services:</strong> (386) 246-8612 \u00b7 7 days a week, 8 a.m.\u20135 p.m.</p>",
+  "shareLine": "The county approved a $350,000 one-year animal-control contract 5\u20130 on Nov 16, ending a nearly four-week lapse in coverage."
  },
  {
   "id": 10,
-  "icon": "🛡",
+  "icon": "\ud83d\udee1",
   "name": "Flagler County Sheriff's Office",
-  "short": "Sheriff · Operations Center, Bunnell",
+  "short": "Sheriff \u00b7 Operations Center, Bunnell",
   "moneyAmount": "$4M",
   "moneyLabel": "Returned funds",
   "address": "61 Sheriff EW Johnston Dr, Bunnell",
-  "type": "Law Enforcement · Public Safety",
+  "type": "Law Enforcement \u00b7 Public Safety",
   "lat": 29.47081,
   "lng": -81.24074,
   "cats": [
@@ -184,16 +184,16 @@
   ],
   "mapsQ": "Flagler County Sheriff Operations Center 61 Sheriff EW Johnston Dr Bunnell FL",
   "slug": "flagler-county-sheriffs-office",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Sheriff’s Office headquarters — the Operations Center (opened Dec 2022), off Commerce Pkwy in Bunnell. The street is named for E.W. Johnston, Flagler County’s first sheriff.</p><p><strong>Records Unit:</strong> Mon–Fri 8:00 a.m.–4:00 p.m. · publicrecordsrequest@flaglersheriff.com · (386) 437-4116.</p>",
-  "shareLine": "The Sheriff's Office returned $4 million in unspent funds to the county, including $3.2 million in excess federal payments from its ICE detention contracts — the first public disclosure of their size (FlaglerLive, Nov. 23)."
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Sheriff\u2019s Office headquarters \u2014 the Operations Center (opened Dec 2022), off Commerce Pkwy in Bunnell. The street is named for E.W. Johnston, Flagler County\u2019s first sheriff.</p><p><strong>Records Unit:</strong> Mon\u2013Fri 8:00 a.m.\u20134:00 p.m. \u00b7 publicrecordsrequest@flaglersheriff.com \u00b7 (386) 437-4116.</p>",
+  "shareLine": "Cpl. Artie Erlandson, director of the Sheriff's Police Athletic League, received the Florida Department of Juvenile Justice's Outstanding Law Enforcement Award Dec. 16."
  },
  {
   "id": 11,
-  "icon": "📚",
-  "name": "Flagler County Public Library — Palm Coast",
-  "short": "Library · Palm Coast Pkwy",
+  "icon": "\ud83d\udcda",
+  "name": "Flagler County Public Library \u2014 Palm Coast",
+  "short": "Library \u00b7 Palm Coast Pkwy",
   "address": "2500 Palm Coast Pkwy NW, Palm Coast",
-  "type": "Public Library · Community",
+  "type": "Public Library \u00b7 Community",
   "lat": 29.55416,
   "lng": -81.23815,
   "cats": [
@@ -201,17 +201,17 @@
   ],
   "mapsQ": "Flagler County Public Library Palm Coast 2500 Palm Coast Pkwy NW",
   "slug": "flagler-county-public-library",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Flagler County Public Library branch in Palm Coast — a public library, not a meeting hall for a public board.</p><p>Meeting info not verified yet.</p><p>The library system is overseen by the Flagler County Public Library Board of Trustees, which posts monthly agendas and minutes (per the library’s FY 2026–27 Annual Plan of Service, approved by the County Commission on Nov 16, 2026).</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Flagler County Public Library branch in Palm Coast \u2014 a public library, not a meeting hall for a public board.</p><p>Meeting info not verified yet.</p><p>The library system is overseen by the Flagler County Public Library Board of Trustees, which posts monthly agendas and minutes (per the library\u2019s FY 2026\u201327 Annual Plan of Service, approved by the County Commission on Nov 16, 2026).</p>"
  },
  {
   "id": 12,
-  "icon": "🚒",
+  "icon": "\ud83d\ude92",
   "name": "Fire Station 22",
-  "short": "Fire Department · Palm Harbor",
+  "short": "Fire Department \u00b7 Palm Harbor",
   "moneyAmount": "$230,000",
   "moneyLabel": "Budget amendment for higher station costs",
   "address": "350 Palm Coast Pkwy NE, Palm Coast",
-  "type": "Public Safety · Palm Coast Fire Department",
+  "type": "Public Safety \u00b7 Palm Coast Fire Department",
   "lat": 29.56159,
   "lng": -81.19738,
   "cats": [
@@ -220,15 +220,15 @@
   ],
   "mapsQ": "Fire Station 22 350 Palm Coast Pkwy NE Palm Coast FL",
   "slug": "fire-station-22",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station — home to Engine 22 and Rescue 22, serving the Palm Harbor area.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station \u2014 home to Engine 22 and Rescue 22, serving the Palm Harbor area.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council \u2014 see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
  },
  {
   "id": 13,
-  "icon": "🚒",
+  "icon": "\ud83d\ude92",
   "name": "Fire Station 21",
-  "short": "Fire Department · Corporate Dr",
+  "short": "Fire Department \u00b7 Corporate Dr",
   "address": "9 Corporate Dr, Palm Coast",
-  "type": "Public Safety · Palm Coast Fire Department",
+  "type": "Public Safety \u00b7 Palm Coast Fire Department",
   "lat": 29.55123,
   "lng": -81.24075,
   "cats": [
@@ -236,15 +236,15 @@
   ],
   "mapsQ": "Fire Station 21 9 Corporate Dr Palm Coast FL",
   "slug": "fire-station-21",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council \u2014 see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
  },
  {
   "id": 14,
-  "icon": "🚒",
+  "icon": "\ud83d\ude92",
   "name": "Fire Station 23",
-  "short": "Fire Department · Belle Terre Pkwy",
+  "short": "Fire Department \u00b7 Belle Terre Pkwy",
   "address": "5750 Belle Terre Pkwy, Palm Coast",
-  "type": "Public Safety · Palm Coast Fire Department",
+  "type": "Public Safety \u00b7 Palm Coast Fire Department",
   "lat": 29.58944,
   "lng": -81.26038,
   "cats": [
@@ -252,15 +252,15 @@
   ],
   "mapsQ": "Fire Station 23 5750 Belle Terre Pkwy Palm Coast FL",
   "slug": "fire-station-23",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council \u2014 see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
  },
  {
   "id": 15,
-  "icon": "🚒",
+  "icon": "\ud83d\ude92",
   "name": "Fire Station 24",
-  "short": "Fire Department · Palm Harbor Pkwy",
+  "short": "Fire Department \u00b7 Palm Harbor Pkwy",
   "address": "1505 Palm Harbor Pkwy, Palm Coast",
-  "type": "Public Safety · Palm Coast Fire Department",
+  "type": "Public Safety \u00b7 Palm Coast Fire Department",
   "lat": 29.5872,
   "lng": -81.22059,
   "cats": [
@@ -268,15 +268,15 @@
   ],
   "mapsQ": "Fire Station 24 1505 Palm Harbor Pkwy Palm Coast FL",
   "slug": "fire-station-24",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council \u2014 see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
  },
  {
   "id": 16,
-  "icon": "🚒",
+  "icon": "\ud83d\ude92",
   "name": "Fire Station 25",
-  "short": "Fire Department HQ · Belle Terre Pkwy",
+  "short": "Fire Department HQ \u00b7 Belle Terre Pkwy",
   "address": "1250 Belle Terre Pkwy, Palm Coast",
-  "type": "Public Safety · Palm Coast Fire Department",
+  "type": "Public Safety \u00b7 Palm Coast Fire Department",
   "lat": 29.49507,
   "lng": -81.21923,
   "cats": [
@@ -284,15 +284,15 @@
   ],
   "mapsQ": "Fire Station 25 1250 Belle Terre Pkwy Palm Coast FL",
   "slug": "fire-station-25",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station — and the department’s headquarters.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station \u2014 and the department\u2019s headquarters.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council \u2014 see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
  },
  {
   "id": 17,
-  "icon": "🚒",
+  "icon": "\ud83d\ude92",
   "name": "Fire Station 26",
-  "short": "Fire Department · Seminole Woods",
+  "short": "Fire Department \u00b7 Seminole Woods",
   "address": "72 Airport Commerce Way, Palm Coast",
-  "type": "Public Safety · Palm Coast Fire Department",
+  "type": "Public Safety \u00b7 Palm Coast Fire Department",
   "lat": 29.45726,
   "lng": -81.18678,
   "cats": [
@@ -300,15 +300,15 @@
   ],
   "mapsQ": "Fire Station 26 72 Airport Commerce Way Palm Coast FL",
   "slug": "fire-station-26",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station — the department’s newest, opened May 2026.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council — see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Palm Coast Fire Department station \u2014 the department\u2019s newest, opened May 2026.</p><p>Fire Department budgets and decisions are made by the Palm Coast City Council \u2014 see the <a href=\"#building=palm-coast-city-hall\">Palm Coast City Hall</a> card.</p>"
  },
  {
   "id": 18,
-  "icon": "🏠",
+  "icon": "\ud83c\udfe0",
   "name": "Palm Coast Community Center",
-  "short": "Community Center · Palm Coast Pkwy NE",
+  "short": "Community Center \u00b7 Palm Coast Pkwy NE",
   "address": "305 Palm Coast Pkwy NE, Palm Coast",
-  "type": "Community Facility · City of Palm Coast",
+  "type": "Community Facility \u00b7 City of Palm Coast",
   "lat": 29.55799,
   "lng": -81.20337,
   "cats": [
@@ -316,15 +316,15 @@
   ],
   "mapsQ": "Palm Coast Community Center 305 Palm Coast Pkwy NE Palm Coast FL",
   "slug": "palm-coast-community-center",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the City of Palm Coast’s community center.</p><p><strong>Hours:</strong> Mon–Fri 8 a.m.–6 p.m. (palmcoast.gov)</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the City of Palm Coast\u2019s community center.</p><p><strong>Hours:</strong> Mon\u2013Fri 8 a.m.\u20136 p.m. (palmcoast.gov)</p>"
  },
  {
   "id": 19,
-  "icon": "📚",
-  "name": "Flagler County Public Library — Bunnell (Nexus Center)",
-  "short": "Library · Commerce Pkwy, Bunnell",
+  "icon": "\ud83d\udcda",
+  "name": "Flagler County Public Library \u2014 Bunnell (Nexus Center)",
+  "short": "Library \u00b7 Commerce Pkwy, Bunnell",
   "address": "2199 Commerce Pkwy, Bunnell",
-  "type": "Public Library · Community",
+  "type": "Public Library \u00b7 Community",
   "lat": 29.47174,
   "lng": -81.24181,
   "cats": [
@@ -332,16 +332,16 @@
   ],
   "mapsQ": "Flagler County Public Library Bunnell 2199 Commerce Pkwy Bunnell FL",
   "slug": "flagler-county-public-library-bunnell",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Bunnell branch of the Flagler County Public Library, inside the Nexus Center. The Library Board of Trustees posts monthly agendas and minutes.</p><p><strong>Phone:</strong> (386) 437-7390 · flaglerlibrary.org</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Bunnell branch of the Flagler County Public Library, inside the Nexus Center. The Library Board of Trustees posts monthly agendas and minutes.</p><p><strong>Phone:</strong> (386) 437-7390 \u00b7 flaglerlibrary.org</p>"
  },
  {
   "id": 20,
-  "icon": "✈️",
+  "icon": "\u2708\ufe0f",
   "name": "Flagler Executive Airport",
-  "short": "County Airport · Airport Rd",
+  "short": "County Airport \u00b7 Airport Rd",
   "devStatus": "Existing",
   "address": "201 Airport Rd, Palm Coast",
-  "type": "County Airport · Flagler County",
+  "type": "County Airport \u00b7 Flagler County",
   "lat": 29.4722,
   "lng": -81.20743,
   "cats": [
@@ -349,15 +349,15 @@
   ],
   "mapsQ": "Flagler Executive Airport 201 Airport Rd Palm Coast FL",
   "slug": "flagler-executive-airport",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is Flagler County’s public-use airport, run by the county’s Airport department.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is Flagler County\u2019s public-use airport, run by the county\u2019s Airport department.</p>"
  },
  {
   "id": 21,
-  "icon": "🚨",
+  "icon": "\ud83d\udea8",
   "name": "Flagler County Emergency Operations Center",
-  "short": "EOC · GSB campus, Bunnell",
+  "short": "EOC \u00b7 GSB campus, Bunnell",
   "address": "1769 E Moody Blvd, Bunnell",
-  "type": "Emergency Management · Flagler County",
+  "type": "Emergency Management \u00b7 Flagler County",
   "lat": 29.47195,
   "lng": -81.2432,
   "cats": [
@@ -365,15 +365,16 @@
   ],
   "mapsQ": "Flagler County Emergency Operations Center 1769 E Moody Blvd Bunnell FL",
   "slug": "flagler-county-emergency-operations-center",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is Flagler County Emergency Management’s headquarters and the county EOC (Building 3 of the Government Services campus).</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is Flagler County Emergency Management\u2019s headquarters and the county EOC (Building 3 of the Government Services campus).</p>",
+  "shareLine": "State aerial mosquito spraying runs nightly from dusk to dawn through at least Dec. 19, weather permitting, the county says."
  },
  {
   "id": 22,
-  "icon": "🔒",
+  "icon": "\ud83d\udd12",
   "name": "Sheriff Perry Hall Inmate Detention Facility",
-  "short": "County Jail · Justice Ln, Bunnell",
+  "short": "County Jail \u00b7 Justice Ln, Bunnell",
   "address": "1002 Justice Ln, Bunnell",
-  "type": "Detention Facility · Public Safety",
+  "type": "Detention Facility \u00b7 Public Safety",
   "lat": 29.45221,
   "lng": -81.25635,
   "cats": [
@@ -381,15 +382,15 @@
   ],
   "mapsQ": "Sheriff Perry Hall Inmate Detention Facility 1002 Justice Ln Bunnell FL",
   "slug": "sheriff-perry-hall-detention-facility",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the county jail, operated by the Sheriff’s Office. Inmate search and visitation info: flaglersheriff.com.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the county jail, operated by the Sheriff\u2019s Office. Inmate search and visitation info: flaglersheriff.com.</p>"
  },
  {
   "id": 23,
-  "icon": "🚒",
-  "name": "Flagler Beach Fire Department — Station 11",
-  "short": "Fire Department · S Flagler Ave",
+  "icon": "\ud83d\ude92",
+  "name": "Flagler Beach Fire Department \u2014 Station 11",
+  "short": "Fire Department \u00b7 S Flagler Ave",
   "address": "320 S Flagler Ave, Flagler Beach",
-  "type": "Public Safety · Flagler Beach Fire Department",
+  "type": "Public Safety \u00b7 Flagler Beach Fire Department",
   "lat": 29.47768,
   "lng": -81.12986,
   "cats": [
@@ -397,15 +398,15 @@
   ],
   "mapsQ": "Flagler Beach Fire Department 320 S Flagler Ave Flagler Beach FL",
   "slug": "flagler-beach-fire-station-11",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Flagler Beach Fire Department station.</p><p>Fire Department budgets and decisions are made by the Flagler Beach City Commission — see the <a href=\"#building=flagler-beach-city-hall\">Flagler Beach City Hall</a> card.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a working Flagler Beach Fire Department station.</p><p>Fire Department budgets and decisions are made by the Flagler Beach City Commission \u2014 see the <a href=\"#building=flagler-beach-city-hall\">Flagler Beach City Hall</a> card.</p>"
  },
  {
   "id": 24,
-  "icon": "🚓",
+  "icon": "\ud83d\ude93",
   "name": "Flagler Beach Police Department",
-  "short": "Police · S Flagler Ave",
+  "short": "Police \u00b7 S Flagler Ave",
   "address": "204 S Flagler Ave, Flagler Beach",
-  "type": "Law Enforcement · Public Safety",
+  "type": "Law Enforcement \u00b7 Public Safety",
   "lat": 29.47878,
   "lng": -81.13049,
   "cats": [
@@ -413,15 +414,15 @@
   ],
   "mapsQ": "Flagler Beach Police Department 204 S Flagler Ave Flagler Beach FL",
   "slug": "flagler-beach-police-department",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Flagler Beach Police Department.</p><p><strong>Records:</strong> (386) 517-2020 · fbpd.org</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Flagler Beach Police Department.</p><p><strong>Records:</strong> (386) 517-2020 \u00b7 fbpd.org</p>"
  },
  {
   "id": 25,
-  "icon": "🚓",
+  "icon": "\ud83d\ude93",
   "name": "Bunnell Police Department",
-  "short": "Police · Commerce Pkwy, Bunnell",
+  "short": "Police \u00b7 Commerce Pkwy, Bunnell",
   "address": "2400 Commerce Pkwy, Bunnell",
-  "type": "Law Enforcement · Public Safety",
+  "type": "Law Enforcement \u00b7 Public Safety",
   "lat": 29.47255,
   "lng": -81.23945,
   "cats": [
@@ -429,15 +430,15 @@
   ],
   "mapsQ": "Bunnell Police Department 2400 Commerce Pkwy Bunnell FL",
   "slug": "bunnell-police-department",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Bunnell Police Department, in the city’s Administration &amp; Police complex.</p><p><strong>Phone:</strong> (386) 437-7508</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is the Bunnell Police Department, in the city\u2019s Administration &amp; Police complex.</p><p><strong>Phone:</strong> (386) 437-7508</p>"
  },
  {
   "id": 26,
-  "icon": "🏛",
+  "icon": "\ud83c\udfdb",
   "name": "Beverly Beach Town Hall",
-  "short": "Town Hall · N Oceanshore Blvd",
+  "short": "Town Hall \u00b7 N Oceanshore Blvd",
   "address": "2735 N Oceanshore Blvd, Beverly Beach",
-  "type": "Town Government · Town of Beverly Beach",
+  "type": "Town Government \u00b7 Town of Beverly Beach",
   "lat": 29.52019,
   "lng": -81.14658,
   "cats": [
@@ -445,15 +446,16 @@
   ],
   "mapsQ": "Beverly Beach Town Hall 2735 N Oceanshore Blvd Beverly Beach FL",
   "slug": "beverly-beach-town-hall",
-  "meets": "<p class=\"m-who\">Beverly Beach Town Commission</p><p>Meeting notices, agendas and minutes are posted on the town’s website (mybeverlybeach.org) and at Town Hall.</p><p><strong>Town Hall hours:</strong> Mon–Fri 10:00 a.m.–2:00 p.m.</p>"
+  "meets": "<p class=\"m-who\">Beverly Beach Town Commission</p><p>Meeting notices, agendas and minutes are posted on the town\u2019s website (mybeverlybeach.org) and at Town Hall.</p><p><strong>Town Hall hours:</strong> Mon\u2013Fri 10:00 a.m.\u20132:00 p.m.</p>",
+  "shareLine": "Beverly Beach's three sitting commissioners and sitting mayor qualified by petition for the four seats on the 2027 ballot; next Town Commission meeting Jan. 4, 2027."
  },
  {
   "id": 27,
-  "icon": "🏛",
-  "name": "Town of Marineland — Town Office",
-  "short": "Town Office · Marina Dr",
+  "icon": "\ud83c\udfdb",
+  "name": "Town of Marineland \u2014 Town Office",
+  "short": "Town Office \u00b7 Marina Dr",
   "address": "176 Marina Dr, Marineland",
-  "type": "Town Government · Town of Marineland",
+  "type": "Town Government \u00b7 Town of Marineland",
   "lat": 29.66886,
   "lng": -81.2134,
   "cats": [
@@ -461,16 +463,16 @@
   ],
   "mapsQ": "Town of Marineland 176 Marina Dr Marineland FL",
   "slug": "town-of-marineland",
-  "meets": "<p class=\"m-who\">Town of Marineland Commission</p><p>The Commission meets at the GTMNERR main conference room, 9741 N Oceanshore Blvd, St. Augustine — not at the town office.</p><p><strong>Town office:</strong> 176 Marina Dr · (386) 232-8060 · townofmarineland.org</p>"
+  "meets": "<p class=\"m-who\">Town of Marineland Commission</p><p>The Commission meets at the GTMNERR main conference room, 9741 N Oceanshore Blvd, St. Augustine \u2014 not at the town office.</p><p><strong>Town office:</strong> 176 Marina Dr \u00b7 (386) 232-8060 \u00b7 townofmarineland.org</p>"
  },
  {
   "id": 28,
-  "icon": "⛽",
-  "name": "Seminole Woods & Sesame — Commercial Corner",
-  "short": "Approved · Seminole Woods Blvd",
+  "icon": "\u26fd",
+  "name": "Seminole Woods & Sesame \u2014 Commercial Corner",
+  "short": "Approved \u00b7 Seminole Woods Blvd",
   "devStatus": "Approved",
   "address": "2614 Seminole Woods Blvd, Palm Coast",
-  "type": "Development Project · Commercial",
+  "type": "Development Project \u00b7 Commercial",
   "lat": 29.44402,
   "lng": -81.18063,
   "cats": [
@@ -482,12 +484,12 @@
  },
  {
   "id": 29,
-  "icon": "🏗",
-  "name": "Evolve Palm Coast — Phase 2",
-  "short": "Approved · US-1 at Whiteview Pkwy",
+  "icon": "\ud83c\udfd7",
+  "name": "Evolve Palm Coast \u2014 Phase 2",
+  "short": "Approved \u00b7 US-1 at Whiteview Pkwy",
   "devStatus": "Approved",
   "address": "11 Evolve Pkwy, Palm Coast",
-  "type": "Development Project · Multifamily",
+  "type": "Development Project \u00b7 Multifamily",
   "lat": 29.53174,
   "lng": -81.2616,
   "cats": [
@@ -499,12 +501,12 @@
  },
  {
   "id": 30,
-  "icon": "🏗",
+  "icon": "\ud83c\udfd7",
   "name": "Lakeview Estates",
-  "short": "Approved · Lakeview Blvd / US-1",
+  "short": "Approved \u00b7 Lakeview Blvd / US-1",
   "devStatus": "Approved",
   "address": "398 Lakeview Blvd, Palm Coast",
-  "type": "Development Project · Mixed Use",
+  "type": "Development Project \u00b7 Mixed Use",
   "lat": 29.61787,
   "lng": -81.26994,
   "cats": [
@@ -516,12 +518,12 @@
  },
  {
   "id": 31,
-  "icon": "🔌",
+  "icon": "\ud83d\udd0c",
   "name": "DC BLOX Cable Landing Station",
-  "short": "Under Construction · Town Center",
+  "short": "Under Construction \u00b7 Town Center",
   "devStatus": "Under construction",
   "address": "1035 Town Center Blvd, Palm Coast",
-  "type": "Development Project · Infrastructure",
+  "type": "Development Project \u00b7 Infrastructure",
   "lat": 29.49298,
   "lng": -81.19528,
   "cats": [
@@ -529,15 +531,15 @@
   ],
   "mapsQ": "DC BLOX 1035 Town Center Blvd Palm Coast FL",
   "slug": "dc-blox-cable-landing-station",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a development site. The project was permitted by the City of Palm Coast; see palmcoast.gov/cls for the city’s project page.</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a development site. The project was permitted by the City of Palm Coast; see palmcoast.gov/cls for the city\u2019s project page.</p>"
  },
  {
   "id": 32,
-  "icon": "🏫",
+  "icon": "\ud83c\udfeb",
   "name": "Belle Terre Elementary School",
-  "short": "Elementary · Belle Terre Pkwy",
+  "short": "Elementary \u00b7 Belle Terre Pkwy",
   "address": "5545 Belle Terre Pkwy, Palm Coast",
-  "type": "Public Elementary School · Grades Pre-K-5",
+  "type": "Public Elementary School \u00b7 Grades Pre-K-5",
   "lat": 29.583481,
   "lng": -81.258121,
   "cats": [
@@ -547,15 +549,15 @@
   "schoolUrl": "http://btesbobcats.com/",
   "grade": "A",
   "slug": "belle-terre-elementary-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a public elementary school. District decisions are made by the Flagler County School Board — see its card. Site: <a href=\"http://btesbobcats.com/\" target=\"_blank\" rel=\"noopener\">btesbobcats.com</a> · (386) 447-1500</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>This is a public elementary school. District decisions are made by the Flagler County School Board \u2014 see its card. Site: <a href=\"http://btesbobcats.com/\" target=\"_blank\" rel=\"noopener\">btesbobcats.com</a> \u00b7 (386) 447-1500</p>"
  },
  {
   "id": 33,
-  "icon": "🏫",
+  "icon": "\ud83c\udfeb",
   "name": "Bunnell Elementary School",
-  "short": "Elementary · Bunnell",
+  "short": "Elementary \u00b7 Bunnell",
   "address": "305 N Palmetto St, Bunnell",
-  "type": "Public Elementary School · Grades Pre-K-5",
+  "type": "Public Elementary School \u00b7 Grades Pre-K-5",
   "lat": 29.473117,
   "lng": -81.254066,
   "cats": [
@@ -565,15 +567,15 @@
   "schoolUrl": "https://besbullpups.com/",
   "grade": "B",
   "slug": "bunnell-elementary-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public elementary school. Site: <a href=\"https://besbullpups.com/\" target=\"_blank\" rel=\"noopener\">besbullpups.com</a> · (386) 437-7533</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public elementary school. Site: <a href=\"https://besbullpups.com/\" target=\"_blank\" rel=\"noopener\">besbullpups.com</a> \u00b7 (386) 437-7533</p>"
  },
  {
   "id": 34,
-  "icon": "🏫",
+  "icon": "\ud83c\udfeb",
   "name": "Old Kings Elementary School",
-  "short": "Elementary · Flagler Beach",
+  "short": "Elementary \u00b7 Flagler Beach",
   "address": "301 Old Kings Rd S, Flagler Beach",
-  "type": "Public Elementary School · Grades Pre-K-5",
+  "type": "Public Elementary School \u00b7 Grades Pre-K-5",
   "lat": 29.472779,
   "lng": -81.175395,
   "cats": [
@@ -583,15 +585,15 @@
   "schoolUrl": "http://okesowls.com/",
   "grade": "A",
   "slug": "old-kings-elementary-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public elementary school. Site: <a href=\"http://okesowls.com/\" target=\"_blank\" rel=\"noopener\">okesowls.com</a> · (386) 517-2060</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public elementary school. Site: <a href=\"http://okesowls.com/\" target=\"_blank\" rel=\"noopener\">okesowls.com</a> \u00b7 (386) 517-2060</p>"
  },
  {
   "id": 35,
-  "icon": "🏫",
+  "icon": "\ud83c\udfeb",
   "name": "Rymfire Elementary School",
-  "short": "Elementary · Palm Coast",
+  "short": "Elementary \u00b7 Palm Coast",
   "address": "1425 Rymfire Dr, Palm Coast",
-  "type": "Public Elementary School · Grades Pre-K-5",
+  "type": "Public Elementary School \u00b7 Grades Pre-K-5",
   "lat": 29.501898,
   "lng": -81.252665,
   "cats": [
@@ -601,15 +603,15 @@
   "schoolUrl": "http://resroadrunners.com/",
   "grade": "B",
   "slug": "rymfire-elementary-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public elementary school. Site: <a href=\"http://resroadrunners.com/\" target=\"_blank\" rel=\"noopener\">resroadrunners.com</a> · (386) 206-4600</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public elementary school. Site: <a href=\"http://resroadrunners.com/\" target=\"_blank\" rel=\"noopener\">resroadrunners.com</a> \u00b7 (386) 206-4600</p>"
  },
  {
   "id": 36,
-  "icon": "🏫",
+  "icon": "\ud83c\udfeb",
   "name": "Lewis E. Wadsworth Elementary School",
-  "short": "Elementary · Belle Terre Pkwy",
+  "short": "Elementary \u00b7 Belle Terre Pkwy",
   "address": "4550 Belle Terre Pkwy, Palm Coast",
-  "type": "Public Elementary School · Grades Pre-K-5",
+  "type": "Public Elementary School \u00b7 Grades Pre-K-5",
   "lat": 29.531928,
   "lng": -81.224572,
   "cats": [
@@ -619,15 +621,15 @@
   "schoolUrl": "http://wespanthers.com/",
   "grade": "B",
   "slug": "wadsworth-elementary-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public elementary school. Site: <a href=\"http://wespanthers.com/\" target=\"_blank\" rel=\"noopener\">wespanthers.com</a> · (386) 446-6720</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public elementary school. Site: <a href=\"http://wespanthers.com/\" target=\"_blank\" rel=\"noopener\">wespanthers.com</a> \u00b7 (386) 446-6720</p>"
  },
  {
   "id": 37,
-  "icon": "🏫",
+  "icon": "\ud83c\udfeb",
   "name": "Buddy Taylor Middle School",
-  "short": "Middle School · Belle Terre Pkwy",
+  "short": "Middle School \u00b7 Belle Terre Pkwy",
   "address": "4500 Belle Terre Pkwy, Palm Coast",
-  "type": "Public Middle School · Grades 6-8",
+  "type": "Public Middle School \u00b7 Grades 6-8",
   "lat": 29.529342,
   "lng": -81.224009,
   "cats": [
@@ -637,15 +639,15 @@
   "schoolUrl": "https://btmseagles.com/",
   "grade": "A",
   "slug": "buddy-taylor-middle-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public middle school. Site: <a href=\"https://btmseagles.com/\" target=\"_blank\" rel=\"noopener\">btmseagles.com</a> · (386) 446-6700</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public middle school. Site: <a href=\"https://btmseagles.com/\" target=\"_blank\" rel=\"noopener\">btmseagles.com</a> \u00b7 (386) 446-6700</p>"
  },
  {
   "id": 38,
-  "icon": "🏫",
+  "icon": "\ud83c\udfeb",
   "name": "Indian Trails Middle School",
-  "short": "Middle School · Belle Terre Pkwy",
+  "short": "Middle School \u00b7 Belle Terre Pkwy",
   "address": "5505 Belle Terre Pkwy, Palm Coast",
-  "type": "Public Middle School · Grades 6-8",
+  "type": "Public Middle School \u00b7 Grades 6-8",
   "lat": 29.577541,
   "lng": -81.258391,
   "cats": [
@@ -655,15 +657,15 @@
   "schoolUrl": "https://itmsmustangs.com/",
   "grade": "A",
   "slug": "indian-trails-middle-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public middle school. Site: <a href=\"https://itmsmustangs.com/\" target=\"_blank\" rel=\"noopener\">itmsmustangs.com</a> · (386) 446-6732</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public middle school. Site: <a href=\"https://itmsmustangs.com/\" target=\"_blank\" rel=\"noopener\">itmsmustangs.com</a> \u00b7 (386) 446-6732</p>"
  },
  {
   "id": 39,
-  "icon": "🎓",
+  "icon": "\ud83c\udf93",
   "name": "Flagler Palm Coast High School",
-  "short": "High School · E Highway 100",
+  "short": "High School \u00b7 E Highway 100",
   "address": "5500 E Highway 100, Palm Coast",
-  "type": "Public High School · Grades 9-12",
+  "type": "Public High School \u00b7 Grades 9-12",
   "lat": 29.47677,
   "lng": -81.20901,
   "cats": [
@@ -673,15 +675,15 @@
   "schoolUrl": "https://www.fpcbulldogs.com/",
   "grade": "A",
   "slug": "flagler-palm-coast-high-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public high school. Site: <a href=\"https://www.fpcbulldogs.com/\" target=\"_blank\" rel=\"noopener\">fpcbulldogs.com</a> · (386) 437-7540</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public high school. Site: <a href=\"https://www.fpcbulldogs.com/\" target=\"_blank\" rel=\"noopener\">fpcbulldogs.com</a> \u00b7 (386) 437-7540</p>"
  },
  {
   "id": 40,
-  "icon": "🎓",
+  "icon": "\ud83c\udf93",
   "name": "Matanzas High School",
-  "short": "High School · Pirate Nation Way",
+  "short": "High School \u00b7 Pirate Nation Way",
   "address": "3535 Pirate Nation Way, Palm Coast",
-  "type": "Public High School · Grades 8-12",
+  "type": "Public High School \u00b7 Grades 8-12",
   "lat": 29.60162,
   "lng": -81.23491,
   "cats": [
@@ -691,15 +693,15 @@
   "schoolUrl": "https://www.mhspirates.com/",
   "grade": "A",
   "slug": "matanzas-high-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public high school. Site: <a href=\"https://www.mhspirates.com/\" target=\"_blank\" rel=\"noopener\">mhspirates.com</a> · (386) 447-1575</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public high school. Site: <a href=\"https://www.mhspirates.com/\" target=\"_blank\" rel=\"noopener\">mhspirates.com</a> \u00b7 (386) 447-1575</p>"
  },
  {
   "id": 41,
-  "icon": "🏫",
+  "icon": "\ud83c\udfeb",
   "name": "Imagine School at Town Center",
-  "short": "Charter · Town Center Blvd",
+  "short": "Charter \u00b7 Town Center Blvd",
   "address": "775 Town Center Blvd, Palm Coast",
-  "type": "Public Charter School · Grades K-8",
+  "type": "Public Charter School \u00b7 Grades K-8",
   "lat": 29.4888,
   "lng": -81.197,
   "cats": [
@@ -709,15 +711,15 @@
   "schoolUrl": "http://www.imagineschooltowncenter.org",
   "grade": "B",
   "slug": "imagine-school-at-town-center",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public charter school. Site: <a href=\"http://www.imagineschooltowncenter.org\" target=\"_blank\" rel=\"noopener\">imagineschooltowncenter.org</a> · (386) 586-0100</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Public charter school. Site: <a href=\"http://www.imagineschooltowncenter.org\" target=\"_blank\" rel=\"noopener\">imagineschooltowncenter.org</a> \u00b7 (386) 586-0100</p>"
  },
  {
   "id": 42,
-  "icon": "💻",
+  "icon": "\ud83d\udcbb",
   "name": "iFlagler Virtual School",
-  "short": "Virtual · E Highway 100",
+  "short": "Virtual \u00b7 E Highway 100",
   "address": "5400 E Highway 100, Portable 5, Palm Coast",
-  "type": "Virtual School · Grades K-12",
+  "type": "Virtual School \u00b7 Grades K-12",
   "lat": 29.4766,
   "lng": -81.2108,
   "cats": [
@@ -727,15 +729,15 @@
   "schoolUrl": "https://www.iflagler.org",
   "grade": "I",
   "slug": "iflagler-virtual-school",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Virtual school. Site: <a href=\"https://www.iflagler.org\" target=\"_blank\" rel=\"noopener\">iflagler.org</a> · (386) 447-1520</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Virtual school. Site: <a href=\"https://www.iflagler.org\" target=\"_blank\" rel=\"noopener\">iflagler.org</a> \u00b7 (386) 447-1520</p>"
  },
  {
   "id": 43,
-  "icon": "🛠",
+  "icon": "\ud83d\udee0",
   "name": "Flagler Technical College",
-  "short": "Technical College · E Highway 100",
+  "short": "Technical College \u00b7 E Highway 100",
   "address": "5400 E Highway 100, Palm Coast",
-  "type": "Postsecondary Career/Technical College · Adult Students",
+  "type": "Postsecondary Career/Technical College \u00b7 Adult Students",
   "lat": 29.47625,
   "lng": -81.21132,
   "cats": [
@@ -744,15 +746,15 @@
   "mapsQ": "Flagler Technical College 5400 E Highway 100 Palm Coast FL",
   "schoolUrl": "https://flaglertech.edu/",
   "slug": "flagler-technical-college",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Postsecondary technical college for adult students. Site: <a href=\"https://flaglertech.edu/\" target=\"_blank\" rel=\"noopener\">flaglertech.edu</a> · (386) 447-4345</p>"
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Postsecondary technical college for adult students. Site: <a href=\"https://flaglertech.edu/\" target=\"_blank\" rel=\"noopener\">flaglertech.edu</a> \u00b7 (386) 447-4345</p>"
  },
  {
   "id": 44,
-  "icon": "🏛",
-  "name": "Flagler Schools — District Office",
-  "short": "District Office · Bunnell",
+  "icon": "\ud83c\udfdb",
+  "name": "Flagler Schools \u2014 District Office",
+  "short": "District Office \u00b7 Bunnell",
   "address": "1769 E Moody Blvd, Bldg. 2, Bunnell",
-  "type": "School District Office · Flagler Schools",
+  "type": "School District Office \u00b7 Flagler Schools",
   "lat": 29.473399,
   "lng": -81.245376,
   "cats": [
@@ -761,15 +763,15 @@
   "mapsQ": "Flagler Schools District Office 1769 E Moody Blvd Bunnell FL",
   "schoolUrl": "https://www.flaglerschools.com/",
   "slug": "flagler-schools-district-office",
-  "meets": "<p class=\"m-who\">Flagler Schools — District Office</p><p>Superintendent LaShakia Moore · (386) 437-7526 · 1769 E Moody Blvd, Bldg. 2, Bunnell.</p>"
+  "meets": "<p class=\"m-who\">Flagler Schools \u2014 District Office</p><p>Superintendent LaShakia Moore \u00b7 (386) 437-7526 \u00b7 1769 E Moody Blvd, Bldg. 2, Bunnell.</p>"
  },
  {
   "id": 45,
-  "icon": "🗳",
+  "icon": "\ud83d\uddf3",
   "name": "Flagler County School Board",
-  "short": "School Board · Meets at GSB, Bunnell",
+  "short": "School Board \u00b7 Meets at GSB, Bunnell",
   "address": "1769 E Moody Blvd, Bunnell",
-  "type": "Elected Board · Flagler County School Board",
+  "type": "Elected Board \u00b7 Flagler County School Board",
   "lat": 29.4726,
   "lng": -81.2446,
   "cats": [
@@ -780,16 +782,16 @@
   "moneyLabel": "YMCA share",
   "mapsQ": "Flagler County School Board 1769 E Moody Blvd Bunnell FL",
   "slug": "flagler-county-school-board",
-  "meets": "<div class=\"m-board\"><p class=\"m-who\">Flagler County School Board</p><p><strong>Members:</strong> Cathy Moon (District 1), Rob Wood (District 2), Janie Ruddy (District 3), Christy Chong (District 4), Lauren Ramirez (District 5). <strong>Chair:</strong> Lauren Ramirez. <strong>Vice chair:</strong> Janie Ruddy. <strong>Superintendent:</strong> LaShakia Moore.</p><p><strong>Meets:</strong> regular meeting once a month, usually 4th Tuesday · 6:00 p.m.; agenda workshop 2nd Tuesday · 3:00 p.m.; information workshop the same day as the regular meeting · 1:00 p.m. Meets at the Government Services Building, 1769 E Moody Blvd, Bunnell.</p><p><strong>Agendas:</strong> <a href=\"https://go.boarddocs.com/fla/flcsd/Board.nsf/Public\" target=\"_blank\" rel=\"noopener\">BoardDocs</a></p><p><strong>Meeting videos:</strong> <a href=\"https://youtube.com/playlist?list=PLfx_w2JpNlBzcLsx7mTHJCM0z9nNsKrZE\" target=\"_blank\" rel=\"noopener\">YouTube playlist</a></p><p><strong>Public records:</strong> publicrecordsrequests@flaglerschools.com · 386-437-7526 x1120</p></div>",
-  "shareLine": "The School Board reorganized Nov 17 — Ramirez chair, Ruddy vice chair — approved its $3M YMCA share unanimously and the 2027-28 calendar 4-1."
+  "meets": "<div class=\"m-board\"><p class=\"m-who\">Flagler County School Board</p><p><strong>Members:</strong> Cathy Moon (District 1), Rob Wood (District 2), Janie Ruddy (District 3), Christy Chong (District 4), Lauren Ramirez (District 5). <strong>Chair:</strong> Lauren Ramirez. <strong>Vice chair:</strong> Janie Ruddy. <strong>Superintendent:</strong> LaShakia Moore.</p><p><strong>Meets:</strong> regular meeting once a month, usually 4th Tuesday \u00b7 6:00 p.m.; agenda workshop 2nd Tuesday \u00b7 3:00 p.m.; information workshop the same day as the regular meeting \u00b7 1:00 p.m. Meets at the Government Services Building, 1769 E Moody Blvd, Bunnell.</p><p><strong>Agendas:</strong> <a href=\"https://go.boarddocs.com/fla/flcsd/Board.nsf/Public\" target=\"_blank\" rel=\"noopener\">BoardDocs</a></p><p><strong>Meeting videos:</strong> <a href=\"https://youtube.com/playlist?list=PLfx_w2JpNlBzcLsx7mTHJCM0z9nNsKrZE\" target=\"_blank\" rel=\"noopener\">YouTube playlist</a></p><p><strong>Public records:</strong> publicrecordsrequests@flaglerschools.com \u00b7 386-437-7526 x1120</p></div>",
+  "shareLine": "The School Board reorganized Nov 17 \u2014 Ramirez chair, Ruddy vice chair \u2014 approved its $3M YMCA share unanimously and the 2027-28 calendar 4-1."
  },
  {
   "id": 46,
-  "icon": "🚒",
+  "icon": "\ud83d\ude92",
   "name": "Flagler County Fire Rescue",
-  "short": "County Fire Rescue · Bunnell",
+  "short": "County Fire Rescue \u00b7 Bunnell",
   "address": "1769 E Moody Blvd, Bunnell",
-  "type": "County Fire Rescue · Flagler County",
+  "type": "County Fire Rescue \u00b7 Flagler County",
   "lat": 29.4732,
   "lng": -81.244,
   "cats": [
@@ -797,17 +799,17 @@
   ],
   "mapsQ": "Flagler County Fire Rescue 1769 E Moody Blvd Bunnell FL",
   "slug": "flagler-county-fire-rescue",
-  "meets": "<p class=\"m-who\">No public board meets here</p><p>Flagler County Fire Rescue — county department with 13 stations across 571 square miles. Decisions and the Dec 7 assessment hearing are before the County Commission — see the Government Services Building card.</p>",
+  "meets": "<p class=\"m-who\">No public board meets here</p><p>Flagler County Fire Rescue \u2014 county department with 13 stations across 571 square miles. Decisions and the Dec 7 assessment hearing are before the County Commission \u2014 see the Government Services Building card.</p>",
   "shareLine": "Flagler County Fire Rescue: Dec 7, 9:30 a.m. hearing on using the tax bill for fire-rescue assessments (from Oct 1, 2027); the department passed its 2026 state EMS inspection in full."
  },
  {
   "id": 47,
-  "icon": "🌉",
+  "icon": "\ud83c\udf09",
   "name": "U.S. 1 Bridges over Pellicer Creek",
-  "short": "Bridge replacement · Flagler–St. Johns line",
+  "short": "Bridge replacement \u00b7 Flagler\u2013St. Johns line",
   "devStatus": "Under construction",
   "address": "U.S. 1 at Pellicer Creek, Palm Coast",
-  "type": "Road Project · FDOT",
+  "type": "Road Project \u00b7 FDOT",
   "lat": 29.6555,
   "lng": -81.2875,
   "cats": [
@@ -815,6 +817,6 @@
   ],
   "mapsQ": "U.S. 1 Pellicer Creek Bridge Palm Coast FL",
   "slug": "us-1-pellicer-creek-bridge",
-  "shareLine": "Correction, Dec. 10: S.R. 40 lane closures listed on FDOT’s page Dec. 7 no longer appear on the live page. The U.S. 1 bridges over Pellicer Creek are being replaced, with completion expected in fall 2027."
+  "shareLine": "Correction, Dec. 10: S.R. 40 lane closures listed on FDOT\u2019s page Dec. 7 no longer appear on the live page. The U.S. 1 bridges over Pellicer Creek are being replaced, with completion expected in fall 2027."
  }
 ]
