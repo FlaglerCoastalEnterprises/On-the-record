@@ -3,7 +3,7 @@
   "source": "FDLE MEPIC",
   "sourceUrl": "https://mepic.fdle.state.fl.us/AllCurrentAlerts.asp",
   "tipLine": "FDLE 1-888-FL-MISSING (1-888-356-4774)",
-  "alertsCheckedAt": "2026-12-18T02:13:33.246Z",
+  "alertsCheckedAt": "2026-12-18T03:13:26.560Z",
   "rosterCheckedAt": "2026-12-17T16:41:57.965Z",
   "alerts": [],
   "roster": [],
@@ -75,8 +75,8 @@
       }
     ]
   },
-  "checkedAt": "2026-12-18T02:13:33.246Z",
-  "checkedAtET": "Dec 17, 2026, 9:13 PM ET",
+  "checkedAt": "2026-12-18T03:13:26.560Z",
+  "checkedAtET": "Dec 17, 2026, 10:13 PM ET",
   "neighborsCheckedAt": "2026-12-17T16:41:57.965Z",
   "neighborsCheckedAtByCounty": {
     "Volusia": "2026-12-17T16:41:59.831Z",
