@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money trail — The Public Ledger</title>
+<meta name="description" content="How adopted public money is dispersed, county by county — every figure labeled with measure, fiscal period, status and instrument.">
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,sans-serif;background:#FAF7F0;color:#0A2342;font-size:17px;line-height:1.5}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px 48px}
+header{background:#0A2342;color:#fff;padding:24px 18px 18px;margin:0 -18px 0;border-bottom:3px solid #B28D57}
+.kick{color:#E8B84B;font-size:13.5px;letter-spacing:2px;font-weight:700}
+h1{font-family:"Source Serif 4",Georgia,serif;font-size:32px;line-height:1.12;margin:8px 0}
+.sub{color:#D7DEE8;font-size:17px}
+.tabs{display:flex;gap:8px;margin:18px 0 6px}
+.tabs button{flex:1;min-height:56px;font:700 16px Inter,system-ui,sans-serif;background:#fff;color:#0A2342;border:2px solid #0A2342;border-radius:4px;cursor:pointer;padding:8px 4px}
+.tabs button[aria-selected="true"]{background:#0A2342;color:#E8B84B}
+h2{font-family:"Source Serif 4",Georgia,serif;font-size:22px;margin:26px 0 8px}
+.big{font-family:"Source Serif 4",Georgia,serif;font-size:36px;font-weight:700;overflow-wrap:anywhere}
+.lbl{font-size:14px;color:#55677D}
+.card{background:#fff;border:1px solid #E4E0D2;border-radius:4px;padding:16px;margin:12px 0}
+.absent{border:1px dashed #B28D57;background:#FFF9EC;padding:14px;border-radius:4px;margin:12px 0}
+.absent b{color:#715628}
+.bar{height:10px;background:#E8B84B;margin:6px 0 4px}
+.bar.navy{background:#0A2342}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #E4E0D2;min-height:56px;align-items:center}
+.row b{white-space:nowrap;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:10px 6px;border-bottom:1px solid #E4E0D2;text-align:left;vertical-align:top}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;background:#E8B84B;color:#0A2342;font-weight:700;padding:16px;border-radius:4px;text-decoration:none;margin:10px 0;min-height:56px;border:0;width:100%;font-size:17px;cursor:pointer}
+.btn.ghost{background:#fff;border:2px solid #0A2342}
+.tl{border-left:3px solid #B28D57;margin:16px 0 16px 8px;padding-left:20px}
+.tl .ev{position:relative;padding:0 0 22px}
+.tl .ev:before{content:"";position:absolute;left:-28px;top:5px;width:13px;height:13px;border-radius:50%;background:#E8B84B;border:3px solid #0A2342}
+.tl .ev.gap:before{background:#fff;border-color:#B28D57}
+.date{font-size:13.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#715628}
+details{background:#fff;border:1px solid #E4E0D2;border-radius:4px;padding:6px 16px;margin:10px 0}
+summary{font-weight:700;cursor:pointer;min-height:56px;display:flex;align-items:center}
+details p{padding:0 0 14px}
+.foot{font-size:14px;color:#55677D;margin-top:30px;border-top:1px solid #E4E0D2;padding-top:14px}
+.back{display:inline-flex;align-items:center;min-height:56px;color:#0A2342;font-weight:700}
+:focus-visible{outline:3px solid #B28D57;outline-offset:2px}
+@media print{.tabs,.btn,.back{display:none}body{background:#fff}}
+</style></head><body><div class="wrap">
+<header><div class="kick">THE PUBLIC LEDGER · MONEY TRAIL</div>
+<h1>Where it goes.</h1>
+<div class="sub">How adopted money is dispersed — departments, transfers and reserves, only where the adopted document prints them. Built for journalists; plain words first.</div></header>
+<a class="back" href="/ledger">‹ The Public Ledger</a>
+<nav class="tabs" role="tablist" aria-label="Money trail views">
+<button role="tab" data-tab="where" aria-selected="true">Where it goes</button>
+<button role="tab" data-tab="reporter" aria-selected="false">Reporter desk</button>
+<button role="tab" data-tab="teach" aria-selected="false">Teach me</button>
+</nav>
+<main id="app"></main>
+<div class="foot">Every figure: FY2026–27 adopted General Fund unless labeled otherwise. Adopted ≠ amended ≠ spent. Beverly Beach: figures verified as the town&rsquo;s published budget summary; adoption instrument unverified — no resolution number is printed for it. Carry-forward is never revenue; reserves are never spending. The Public Ledger · Flagler Coastal Enterprises LLC, Palm Coast.</div>
+</div>
+<script>
+// County data model: county -> government -> fund -> function -> instrument -> timeline -> export row.
+// Every node: measure, period, status, instrument/basis, verified date, absence label where printed nothing.
+const COUNTY = {
+ id:"flagler", name:"Flagler County", period:"FY2026–27",
+ combinedLabel:"Combined FY2026–27 adopted General Funds, six governments. Each government counts carry-forward, reserves and transfers its own way — see rows. Carry-forward is never revenue.",
+ governments:[
+  {name:"Flagler County",amount:216446194,measure:"Adopted General Fund appropriations",status:"Adopted Sept. 14, 2026",instrument:"Resolution 2026-53, Schedule A",verified:"Canonical-facts cross-check, Dec. 10, 2026",
+   notes:["Constitutional-officer transfers $63,258,917 sit inside the adopted General Fund — no officer split is printed, so it is never assigned wholesale to public safety.","Reserves $60,323,645 — money held back, not money spent."],
+   traps:["The ~$216.7M in news coverage was the July tentative stage, not the adopted figure."],
+   functions:null,functionsAbsence:"Department-level adopted detail not yet gathered for Flagler County."},
+  {name:"Palm Coast",amount:88006917,measure:"Adopted General Fund appropriations",status:"Adopted Sept. 23, 2026",instrument:"Resolution 2026-125, Exhibit A",verified:"Canonical-facts cross-check, Dec. 10, 2026",
+   notes:["Includes $11,000,000 loan proceeds and $8,033,310 appropriated fund balance — borrowed and saved money, labeled, never dressed as tax revenue."],
+   traps:["Resolution 2026-124 is the separate millage vote (4.1387 mills); the budget instrument is 2026-125."],
+   functions:null,functionsAbsence:"Department-level adopted detail not yet gathered for Palm Coast."},
+  {name:"Flagler Beach",amount:16197955,measure:"Adopted General Fund appropriations",status:"Adopted Sept. 24, 2026",instrument:"Resolution 2026-69, Adopted Budget Book",verified:"Printed fund × function cells re-added exactly, Dec. 7, 2026",
+   notes:["Function slices below re-add exactly to the adopted total."],
+   traps:[],
+   functions:[
+    ["Public Safety",5594723,""],["Financial & Administrative",2381723,""],["General Government",1851470,""],
+    ["Culture & Recreation",716652,""],["Transportation",552963,""],["Physical Environment",373609,""],
+    ["Transfers Out",1487224,"money moved to other funds"],["Fund Balance — Emergencies",3239591,"reserve, not spending"]],
+   functionsAbsence:"Human Services and Debt Services print no General Fund amount in Flagler Beach's adopted book. Absence is shown, never printed as zero."},
+  {name:"Bunnell",amount:9471027,measure:"Adopted General Fund appropriations",status:"Adopted Sept. 28, 2026",instrument:"Resolution 2026-15, Composite Exhibit A",verified:"Canonical-facts cross-check, Dec. 10, 2026",
+   notes:[],traps:["Every Exhibit A page is headed “Resolution Number: 2026-12” — a template carry-over. Cite 2026-15."],
+   functions:null,functionsAbsence:"Department-level adopted detail not yet gathered for Bunnell."},
+  {name:"Beverly Beach",amount:1486447,measure:"General Fund total appropriated",status:"Town-published budget summary; adoption instrument unverified",instrument:"No instrument on file — records request sent to Town Clerk Dec. 8, 2026, reply awaited",verified:"Town-published summary, columns re-add exactly; instrument pending",
+   notes:["Reserves/carried balance $1,122,810 are about three times the $363,637 operating budget — the true shape of the town's finances.","Public safety and parks print no lines — labeled absences, not zeros."],
+   traps:["Never cite a resolution number for Beverly Beach until the instrument verifies."],
+   functions:null,functionsAbsence:"Function detail beyond the published summary is not yet gathered for Beverly Beach."},
+  {name:"Marineland",amount:224520,measure:"Adopted General Fund appropriations (= total budget, single-fund town)",status:"Adopted Sept. 28, 2026",instrument:"Resolution 2026-05",verified:"Canonical-facts cross-check, Dec. 10, 2026",
+   notes:["Single-fund town. Printed slices (general government $138,093 · CRA transfer $74,776 · physical environment $11,652) sum to $224,521 — the instrument itself is off by $1 against its printed $224,520 total. We print both as adopted and adjust neither.","Counted once, under Flagler — the town straddles two counties and is never split."],
+   traps:["Resolution 2026-04 is the millage vote (10.0000 mills), same night."],
+   functions:[["General Government",138093,""],["CRA Transfer",74776,"transfer, not department spending"],["Physical Environment",11652,""]],
+   functionsAbsence:"Public safety, roads, water and parks print no lines — labeled absences, not zeros."}
+ ],
+ timeline:[
+  {date:"Sept. 14, 2026",title:"Flagler County adopts",body:"$216,446,194 FY2026–27 adopted General Fund — Resolution 2026-53, Schedule A."},
+  {date:"Sept. 23, 2026",title:"Palm Coast adopts",body:"$88,006,917 FY2026–27 adopted General Fund — Resolution 2026-125, Exhibit A."},
+  {date:"Sept. 24, 2026",title:"Flagler Beach adopts",body:"$16,197,955 FY2026–27 adopted General Fund — Resolution 2026-69, Adopted Budget Book."},
+  {date:"Sept. 28, 2026",title:"Bunnell and Marineland adopt",body:"Bunnell $9,471,027 (Resolution 2026-15) · Marineland $224,520 (Resolution 2026-05), both FY2026–27 adopted General Funds."},
+  {date:"Date unverified",title:"Beverly Beach — instrument pending",body:"$1,486,447 FY2026–27 General Fund total appropriated, from the town's published budget summary. Adoption instrument unverified; records request sent Dec. 8, 2026.",gap:true},
+  {date:"Not yet gathered",title:"Amended",body:"Mid-year budget amendments change adopted figures by vote. Our amendment sweep is owed — until each amendment ties to its instrument, this page says adopted only.",gap:true},
+  {date:"Not yet gathered",title:"Spent / actuals",body:"FY2026–27 actuals come later, in audited reports. When they land, spent sits beside adopted — never blended into it.",gap:true}
+ ],
+ unverified:[
+  "Beverly Beach adoption instrument — records request to Town Clerk sent Dec. 8, 2026, reply awaited. Figure prints with disclosure everywhere.",
+  "Amendments since adoption, all six governments — sweep owed; adopted figures only until sourced.",
+  "Spent / actuals FY2026–27 — not yet reported; never zero-filled.",
+  "Contracts and vendors — no verified rows yet; the empty table is the honest state.",
+  "Flagler County department layer — not in Resolution 2026-53; second adopted-budget book PDF unverified, visual pull owed. Nov. 16, 2026 carry-forward amendment (+$130,559,368 all-funds, secondary agenda copy) noted — adopted figures are never labeled current.",
+  "Palm Coast Non-Departmental $19,579,570 composition — not broken out in Exhibit A; detail pending. Executed Resolution 2026-125 copy pull owed for provenance.",
+  "Flagler Beach department lines inside functions — in the adopted book, not yet extracted.",
+  "Marineland printed function slices sum to $224,521, $1 over the adopted $224,520 total (Resolution 2026-05) — the instrument itself is off by $1; both printed as adopted, neither adjusted."
+ ],
+ corrections:[
+  {date:"Standing disclosure",item:"Beverly Beach",change:"Published summary figure carried with instrument-unverified disclosure on every surface, including this page and its exports. No resolution number is printed for it."},
+  {date:"Standing note",item:"Marineland",change:"Counted once, under Flagler County, and excluded from St. Johns so the town-wide budget is never counted twice or split by county."},
+  {date:"Standing note",item:"Combined total",change:"The combined figure is a sum of adopted General Fund totals; each government counts carry-forward, reserves and transfers its own way. It is never presented as one government's budget or as revenue."}
+ ]
+};
+
+// Department layer (R&D dossier Dec. 18, 2026): deepest printed layer per government, exact to dossier.
+// level = department | function | line, as printed. Re-adds printed on page; Marineland +$1 is the instrument's own.
+const DEPT = {
+ "Flagler County":{level:"function",label:"By function — the adopted instrument prints no department layer",
+  absence:"Department allocations are not in Resolution 2026-53 — Schedule A is fund × function only. A second adopted-budget book PDF is unverified; visual pull owed before claiming departments either way. Officer-level split of the $63,258,917 constitutional-officer transfer is likewise not printed — never assign it wholesale to public safety (Public Safety above excludes the Sheriff).",
+  lines:[["Transfer to Constitutional Officers",63258917,"no officer split printed"],["Reserves",60323645,"appropriated, not spending"],["Public Safety",35056762,"excludes Sheriff — see transfer"],["General Government",30658384,""],["Interfund Transfers",12170810,""],["Human Services",6262915,""],["Culture/Recreation",5458690,""],["Transportation",1430994,"most road money sits outside the General Fund"],["Court Related",575703,""],["Physical Environment",534988,""],["Economic Environment",428726,""],["Debt Service",285660,""]]},
+ "Palm Coast":{level:"department",label:"By department — 18 lines as printed, Exhibit A",
+  absence:"Non-Departmental $19,579,570 — the largest single line — is not broken out in Exhibit A; its composition is absent from the adopting instrument and is never folded into departments. No division or personnel/operating/capital split is printed. Law Enforcement prints as a city budget line; Exhibit A does not state a provider/contract split.",
+  lines:[["Non-Departmental",19579570,"composition not broken out in Exhibit A — detail pending"],["Fire",17030954,""],["Law Enforcement",12484964,""],["Streets Maintenance",10921336,""],["Planning, Code Enforcement, & Business Tax",7920299,""],["Parks Maintenance",4048823,""],["Parks & Recreation",3101034,""],["Financial Services",2407838,""],["Palm Harbor Golf Club",1731347,""],["City Manager",1522530,""],["Economic Development",1369952,""],["Construction Management & Engineering",1366858,""],["Human Resources",1152381,""],["City Attorney",840000,""],["Southern Recreation Center",788128,""],["Communications & Marketing",775491,""],["Aquatic Center",556258,""],["City Council",409154,""]]},
+ "Flagler Beach":{level:"function",label:"By function — department lines inside each function not yet extracted",
+  absence:"Human Services and Debt Services print no General Fund amount — labeled absences, not zeros. Department-level lines exist in the adopted book but are not yet extracted; honest blank until pulled.",
+  lines:[["Public Safety",5594723,""],["Fund Balance — Emergencies",3239591,"reserve, not spending"],["Financial & Administrative",2381723,""],["General Government",1851470,""],["Transfers Out",1487224,"money moved to other funds"],["Culture & Recreation",716652,""],["Transportation",552963,""],["Physical Environment",373609,""]]},
+ "Bunnell":{level:"department",label:"By department — 16 lines + reserves, Exhibit A General Fund 001",
+  absence:"No fire line exists in Bunnell's General Fund — Police is police only; fire is not printed as $0. Water/sewer/solid waste are separate enterprise funds, not in this total. Stormwater Management is stormwater only.",
+  lines:[["Police",2918072,"police only — no fire line in the General Fund"],["Reserves",1325000,"printed line, part of the total — not spending"],["Public Works",1022838,""],["Debt Service",1016250,""],["Executive",682785,""],["Financial & Administrative",616182,""],["Community Development",485649,""],["Parks & Recreation",482992,""],["Legislative",227973,""],["IT",165919,""],["Municipal Complex",160152,""],["Fleet Maintenance",133985,""],["Legal",125590,""],["Stormwater Management",47100,"stormwater only"],["Health Services",36240,""],["Special Events",24300,""],["Economic Environment",0,"printed as – in the instrument"]]},
+ "Beverly Beach":{level:"line",label:"By line — 12 printed lines + carried balance; no department structure in the published summary",
+  absence:"Public safety and parks & recreation print no lines — labeled absences, not zeros. Adoption instrument unverified: basis is the town-published budget summary, stated in words; no resolution number prints.",
+  lines:[["Carried balance / reserves",1122810,"about 3× the $363,637 operating budget — not spending"],["Waste, Sanitation, Recycling and Commissions",118694,"sanitation only — town runs no water/sewer utility"],["Payroll Expense",52893,""],["Professional and Consulting Fees",46000,"accounting, legal, NEFRC"],["Infrastructure Maintenance Upgrades/Improvements",42261,""],["Elected Officials' Stipends",36600,""],["Infrastructure Repair & Maintenance",33264,"roads, walkovers, ROW"],["Insurances",17330,""],["Telephone/Internet/Electric – Town Hall & Meeting Hall",6000,""],["Office Operations",4400,""],["Dues, Publications, Education & Training",2945,""],["Election Expense",2500,""],["Auto/Mileage Reimbursement",750,""]]},
+ "Marineland":{level:"line",label:"By line — single-fund town; printed lines sum $1 over the printed total",
+  absence:"Public safety, roads & transportation, water & utilities and parks & recreation print no lines — labeled absences, not zeros. The $1 gap is the instrument's own: lines $224,521 vs printed total $224,520, both printed as adopted, neither adjusted.",
+  lines:[["General Government",138093,""],["Community Redevelopment Area transfer",74776,"transfer, not department spending"],["Physical Environment",11652,""],["Debt Service",0,"printed $0 in the instrument"]]}
+};
+
+const money=n=>"$"+n.toLocaleString("en-US");
+const total=COUNTY.governments.reduce((s,g)=>s+g.amount,0);
+const app=document.getElementById("app");
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
+
+function seconds(){
+ return `<div class="card"><div class="lbl">${COUNTY.name.toUpperCase()} · SIX GOVERNMENTS · LIT</div>
+ <div class="big">${money(total)}</div><div class="lbl">${COUNTY.combinedLabel}</div></div>`;
+}
+function where(){
+ const max=Math.max(...COUNTY.governments.map(g=>g.amount));
+ let h=seconds()+`<h2>By government</h2><div class="lbl">Share of the combined adopted total, labeled by instrument — a size picture, not a ranking claim.</div>`;
+ for(const g of COUNTY.governments){
+  h+=`<div class="row"><span><b>${g.name}</b><div class="lbl">${g.instrument} · ${g.status}</div></span><b>${money(g.amount)}</b></div>
+  <div class="bar navy" style="width:${Math.max(2,Math.round(g.amount/max*100))}%"></div>`;
+ }
+ for(const g of COUNTY.governments){
+  const d=DEPT[g.name]; if(!d) continue;
+  const fmax=Math.max(...d.lines.map(f=>f[1]),1);
+  const sum=d.lines.reduce((a,f)=>a+f[1],0);
+  const diff=sum-g.amount;
+  const readd=diff===0?`Lines re-add exactly to the adopted total — difference $0.`:`Lines sum to ${money(sum)} — ${money(Math.abs(diff))} ${diff>0?"over":"under"} the printed adopted total. The instrument itself is off by that amount; both print as adopted, neither adjusted.`;
+  h+=`<h2>${g.name} — ${d.label}</h2><div class="lbl">${COUNTY.period} adopted General Fund ${money(g.amount)} · ${g.instrument} · ${g.status}. Deepest printed layer: ${d.level}. ${readd}</div>`;
+  for(const [name,amt,note] of d.lines){
+   h+=`<div class="row"><span>${name}${note?`<div class="lbl">${note}</div>`:""}</span><b>${money(amt)}</b></div>
+   <div class="bar" style="width:${amt===0?0:Math.max(2,Math.round(amt/fmax*100))}%"></div>`;
+  }
+  h+=`<div class="absent"><b>Labeled absence:</b> ${d.absence}</div>`;
+ }
+ h+=`<h2>Transfers &amp; reserves, plainly</h2>`;
+ for(const g of COUNTY.governments){
+  if(g.notes.length) h+=`<div class="card"><b>${g.name}</b>${g.notes.map(n=>`<div class="lbl" style="margin-top:6px">${n}</div>`).join("")}</div>`;
+ }
+ h+=`<div class="absent"><b>Honest blanks:</b> amended and spent layers for all six governments; contracts/vendors; County department pages (book pull owed); Palm Coast Non-Departmental composition; Flagler Beach department extraction. Adopted only, labeled everywhere.</div>`;
+ return h;
+}
+function exportRows(){
+ const rows=[];
+ for(const g of COUNTY.governments){
+  rows.push({county:COUNTY.name,government:g.name,level:"government",item:"General Fund total",amount_usd:g.amount,measure:g.measure,period:COUNTY.period,status:g.status,instrument:g.instrument,verified:g.verified});
+  const d=DEPT[g.name];
+  for(const [name,amt,note] of (d?d.lines:[]))
+   rows.push({county:COUNTY.name,government:g.name,level:d.level,item:name+(note?" ("+note+")":""),amount_usd:amt,measure:"Adopted General Fund, by "+d.level+" as printed",period:COUNTY.period,status:g.status,instrument:g.instrument,verified:"R&D department dossier Dec. 18, 2026 — re-added from printed lines"});
+ }
+ return rows;
+}
+function download(name,type,text){
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+}
+function reporter(){
+ let h=seconds()+`<h2>Instruments on file — sources</h2>
+ <table><tr><th>Government</th><th>Adopted GF</th><th>Instrument · status · verified</th></tr>`;
+ for(const g of COUNTY.governments)
+  h+=`<tr><td><b>${g.name}</b></td><td>${money(g.amount)}</td><td>${g.instrument}<div class="lbl">${g.status} · ${g.measure}, ${COUNTY.period} · ${g.verified}</div></td></tr>`;
+ h+=`</table><div class="lbl">Beverly Beach has no instrument to cite — basis stated in words, never a borrowed resolution number.</div>`;
+ h+=`<h2>Timeline — adopted → amended → spent</h2><div class="tl">`;
+ for(const e of COUNTY.timeline)
+  h+=`<div class="ev${e.gap?" gap":""}"><div class="date">${e.date}</div><b>${e.title}</b><div class="lbl">${e.body}</div></div>`;
+ h+=`</div>`;
+ h+=`<h2>Contracts &amp; vendors</h2>
+ <div class="absent"><b>Not yet gathered — adopted only.</b> No vendor, contract or payment figure prints until it ties to a source instrument. This empty table is the honest state of the record today.</div>
+ <table><tr><th>Vendor</th><th>Contract</th><th>Amount</th><th>Instrument</th></tr>
+ <tr><td colspan="4" class="lbl">— no verified rows yet —</td></tr></table>`;
+ h+=`<h2>Take the data</h2>
+ <button class="btn" id="dl-csv">Download CSV — adopted figures + instruments</button>
+ <button class="btn ghost" id="dl-json">Download JSON — county → government → function</button>
+ <button class="btn ghost" id="dl-print">Print this page — labels intact</button>
+ <div class="lbl">Exports carry measure, fiscal period, status, instrument and verified date on every row. No naked numbers, even in a spreadsheet.</div>`;
+ h+=`<h2>Unverified &amp; missing — stated</h2>`+
+  COUNTY.unverified.map(u=>`<div class="absent">${u}</div>`).join("");
+ h+=`<h2>Known traps, stated</h2><div class="card">`+
+  COUNTY.governments.flatMap(g=>g.traps.map(t=>`<div class="lbl" style="margin:6px 0">· <b>${g.name}:</b> ${t}</div>`)).join("")+`</div>`;
+ h+=`<h2>Corrections &amp; disclosures log</h2>`+
+  COUNTY.corrections.map(c=>`<div class="card"><div class="date">${c.date}</div><b>${c.item}</b><div class="lbl">${c.change}</div></div>`).join("")+
+  `<div class="lbl">Corrections are stated openly and appended, never silently edited. Ledger figure corrections will land here with date, item and what changed.</div>`;
+ return h;
+}
+function teach(){
+ return `<h2>Seconds</h2><div class="card"><div class="big">${money(total)}</div>
+ <div class="lbl">Six Flagler governments' FY2026–27 adopted General Funds combined. “Adopted” means voted and signed. “General Fund” is each government's main operating budget — police, roads, parks, the daily work. Each government counts carry-forward, reserves and transfers its own way.</div></div>
+ <h2>In plain words — one dollar, start to finish</h2>
+ <details open><summary>1 · The dollar arrives</summary><p>Taxes, fees, state sharing, grants — and sometimes money carried from last year or borrowed. Palm Coast's adopted fund includes $11,000,000 in loan proceeds: borrowed money is labeled, never dressed as tax revenue. Carry-forward is never revenue.</p></details>
+ <details><summary>2 · It's adopted — a plan, signed</summary><p>Each government votes its budget in September. Flagler County: Resolution 2026-53, $216,446,194 FY2026–27 adopted General Fund. That is a plan for the year, not proof of spending.</p></details>
+ <details><summary>3 · It's dispersed — departments, transfers, reserves</summary><p>Some money runs departments (Palm Coast prints Fire at $17,030,954 and Law Enforcement at $12,484,964 of its $88,006,917 adopted General Fund, Resolution 2026-125; Bunnell prints Police at $2,918,072 of $9,471,027, Resolution 2026-15). Where the instrument prints no departments — Flagler County — this page says so instead of guessing. Some is transferred to other funds or constitutional officers (County: $63,258,917). Some is held as reserves (County: $60,323,645) — held back on purpose, not spent.</p></details>
+ <details><summary>4 · It can be amended</summary><p>Budgets change mid-year by vote. <b>Not yet gathered:</b> our amendment sweep is owed, so this page says “adopted only” until each amendment ties to its instrument.</p></details>
+ <details><summary>5 · It's spent — then reported</summary><p>Actuals come later, in audited reports. <b>Not yet gathered</b> for FY2026–27. When they land, spent sits beside adopted — never blended into it.</p></details>
+ <h2>Depth</h2><div class="card"><div class="lbl">Government by government, instrument by instrument: County Res. 2026-53 · Palm Coast Res. 2026-125 · Flagler Beach Res. 2026-69 · Bunnell Res. 2026-15 · Marineland Res. 2026-05 · Beverly Beach published summary, instrument unverified. The Reporter desk tab carries the full tables, timeline, unverified list and exports.</div></div>
+ <a class="btn" href="/ledger">Open the full Ledger →</a>`;
+}
+const VIEWS={where,reporter,teach};
+function show(tab){
+ document.querySelectorAll(".tabs button").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===tab)));
+ app.innerHTML=VIEWS[tab]();
+ if(tab==="reporter"){
+  document.getElementById("dl-csv").onclick=()=>{
+   const rows=exportRows(),cols=Object.keys(rows[0]);
+   const csv=[cols.join(",")].concat(rows.map(r=>cols.map(c=>`"${String(r[c]).replace(/"/g,'""')}"`).join(","))).join("\n");
+   download("flagler-money-trail-adopted.csv","text/csv",csv);};
+  document.getElementById("dl-json").onclick=()=>
+   download("flagler-money-trail-adopted.json","application/json",JSON.stringify({county:COUNTY.name,period:COUNTY.period,combined_adopted_general_funds_usd:total,combined_label:COUNTY.combinedLabel,rows:exportRows(),unverified:COUNTY.unverified},null,2));
+  document.getElementById("dl-print").onclick=()=>window.print();
+ }
+}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{location.hash="#/"+b.dataset.tab;});
+function route(){const t=location.hash.replace("#/","");show(VIEWS[t]?t:"where");}
+addEventListener("hashchange",route);route();
+</script></body></html>
