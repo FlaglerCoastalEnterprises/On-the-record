@@ -4,7 +4,7 @@
   "sourceUrl": "https://mepic.fdle.state.fl.us/AllCurrentAlerts.asp",
   "tipLine": "FDLE 1-888-FL-MISSING (1-888-356-4774)",
   "alertsCheckedAt": "2026-12-19T10:09:16.349Z",
-  "rosterCheckedAt": "2026-12-18T12:06:39.077Z",
+  "rosterCheckedAt": "2026-12-19T11:24:48.977Z",
   "alerts": [],
   "roster": [],
   "neighbors": {
@@ -26,7 +26,7 @@
         "fin": "1156004",
         "missingSince": "10/6/2026",
         "name": "McDermott, Tasha R",
-        "ageToday": "--> Age: 16 yrs 6 months",
+        "ageToday": "--> Age: 16 yrs 7 months",
         "ageMissing": "16 yrs",
         "category": "Runaway",
         "missingFrom": "Deland,FL",
@@ -75,12 +75,12 @@
       }
     ]
   },
-  "checkedAt": "2026-12-19T10:09:16.349Z",
-  "checkedAtET": "Dec 19, 2026, 5:09 AM ET",
-  "neighborsCheckedAt": "2026-12-18T12:06:39.077Z",
+  "checkedAt": "2026-12-19T11:24:48.977Z",
+  "checkedAtET": "Dec 19, 2026, 6:24 AM ET",
+  "neighborsCheckedAt": "2026-12-19T11:24:48.977Z",
   "neighborsCheckedAtByCounty": {
-    "Volusia": "2026-12-18T12:06:41.167Z",
-    "St. Johns": "2026-12-18T12:06:41.534Z",
-    "Putnam": "2026-12-18T12:06:42.045Z"
+    "Volusia": "2026-12-19T11:24:50.687Z",
+    "St. Johns": "2026-12-19T11:24:51.137Z",
+    "Putnam": "2026-12-19T11:24:51.479Z"
   }
 }
