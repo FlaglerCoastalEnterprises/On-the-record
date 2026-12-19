@@ -2,7 +2,7 @@
  {
   "date": "2026-12-03",
   "item": "Seminole Trace (H.3 / H.4)",
-  "change": "Corrected: the Dec. 1 second readings did not take place \u2014 the H.3 FLUM amendment was denied unanimously on first reading Oct. 6, and the H.4 rezoning was withdrawn. An earlier tentative calendar line had implied the Dec. 1 readings."
+  "change": "Corrected: the Dec. 1 second readings did not take place — the H.3 FLUM amendment was denied unanimously on first reading Oct. 6, and the H.4 rezoning was withdrawn. An earlier tentative calendar line had implied the Dec. 1 readings."
  },
  {
   "date": "2026-12-10",
@@ -11,37 +11,77 @@
  },
  {
   "date": "2026-12-15",
-  "item": "Palm Coast City Hall card (facility 3) \u2014 sewer plant expansion vote",
+  "item": "Palm Coast City Hall card (facility 3) — sewer plant expansion vote",
   "change": "Corrected: the card's 'why', source, date and share line still described the Dec. 8 fire-assessment workshop under the Dec. 15 sewer-expansion headline. They now explain the expansion: a Dec. 12, 2024 DEP consent order requires Wastewater Treatment Facility No. 1 to grow from 6.83 to 10.83 MGD, paid from the Five-Year Utility Capital Projects Fund that customers' rates support, sourced to the Dec. 15 agenda packet. Headline updates to the outcome after the Dec. 15, 9 a.m. vote, citing minutes or video."
  },
  {
   "date": "2026-12-15",
-  "item": "Palm Coast City Hall card (facility 3) \u2014 Dec. 8 fire-assessment scenario",
-  "change": "Corrected: we said the median home's tax bill would fall by $450 in the first year and $650 in the second under a $200 fire assessment. That was wrong \u2014 $450 was the gross tax reduction before the fee, and the $650 figure was unsupported. The News-Journal's account of Chief Berryhill's scenario: city portion about $1,242 to $829, plus a hypothetical $200 fee = about $1,029, or $213 less than today. The bullet now carries that math, attributed."
+  "item": "Palm Coast City Hall card (facility 3) — Dec. 8 fire-assessment scenario",
+  "change": "Corrected: we said the median home's tax bill would fall by $450 in the first year and $650 in the second under a $200 fire assessment. That was wrong — $450 was the gross tax reduction before the fee, and the $650 figure was unsupported. The News-Journal's account of Chief Berryhill's scenario: city portion about $1,242 to $829, plus a hypothetical $200 fee = about $1,029, or $213 less than today. The bullet now carries that math, attributed."
+ },
+ {
+  "date": "2026-12-16",
+  "item": "Palm Coast City Hall card (facility 3) — sewer plant expansion vote",
+  "change": "Corrected Dec. 16: the headline, next, cardNext and why fields still described a future Dec. 15 vote and called $164,349,435 “the expansion.” That figure was the $160,349,435 guaranteed maximum price plus a $4 million contingency. The council approved the $160,349,435 price Dec. 15; the city puts the total project at about $186 million net of grants. The fields now report the outcome, citing the city’s release."
+ },
+ {
+  "date": "2026-12-16",
+  "item": "Government Services Building card (facility 1) — next meeting",
+  "change": "Corrected Dec. 16: the next and cardNext fields still pointed to the Mon. Dec. 14 meeting as upcoming. They now point to the Dec. 18 joint workshop with Palm Coast and the next regular meeting Jan. 11, 2027. Dec. 14 outcomes await minutes or video."
+ },
+ {
+  "date": "2026-12-16",
+  "item": "Bunnell Commission Chambers card (facility 6) — Dec. 14 meeting",
+  "change": "Corrected Dec. 16: the headline and next field still described the Dec. 14 meeting as upcoming. The commission met Dec. 14; no minutes or video outcome is posted yet. Next meetings are Dec. 28, 2026 and Jan. 7, 2027, per the city’s Granicus page."
+ },
+ {
+  "date": "2026-12-16",
+  "item": "Emergency Operations Center card (facility 21) — mitigation meeting",
+  "change": "Corrected Dec. 16: the next and cardNext fields pointed to the Dec. 15 Local Mitigation Strategy meeting as upcoming; it was held Dec. 15. The fields now carry the damage-report and no-wake lines only."
+ },
+ {
+  "date": "2026-12-16",
+  "item": "Bunnell Police Department card (facility 25) — accused person named",
+  "change": "Corrected Dec. 16: this item named a private individual who is accused but not convicted, which our standards do not allow. The name has been removed; the charges remain attributed to Bunnell police and the jail record."
  },
  {
   "date": "2026-12-18",
-  "item": "Palm Coast City Hall card (facility 3) \u2014 sewer plant expansion outcome",
-  "change": "Corrected Dec. 18: the headline reported the Dec. 15 approval, but the first bullet still said the council \u201cvotes on\u201d the item and the outcome had no source. The bullet now reports the approval in past tense, cites the Dec. 15 agenda (item H.1), and gives the 4\u20131 tally as reported by FlaglerLive (Dec. 16) until minutes post."
+  "item": "Government Services Building card (facility 1) — Dec. 14 Amendment 3 outcome",
+  "change": "Corrected Dec. 18: the headline was about Dec. 7 while the first bullet still previewed the Dec. 14 Amendment 3 vote in future tense. The bullet now reports the Dec. 14 outcome as reported — the 21% cut tabled, the three-tier ranking approved 4–1, and the citizens committee approved in principle — citing the Dec. 14 agenda (item 8.b) and FlaglerLive (Dec. 15) until minutes post. The next and cardNext fields no longer point to Dec. 14 as upcoming."
  },
  {
   "date": "2026-12-18",
-  "item": "Bunnell Commission Chambers card (facility 6) \u2014 Dec. 14 outcome",
-  "change": "Corrected Dec. 18: this item still described the Dec. 14 meeting as upcoming, and a bullet still said the Nov. 23 minutes were \u201cexpected to be approved Dec. 14.\u201d The headline and first bullet now report the outcome as reported by Flagler County Buzz (Kim Hunt, Dec. 15) \u2014 the stormwater ordinance tabled 3\u20132 and Steve Alexander hired as interim city attorney for January\u2013March 2027 \u2014 citing the Dec. 14 agenda until minutes post. Next meeting is Dec. 28 at 7 p.m."
+  "item": "Palm Coast City Hall card (facility 3) — sewer plant expansion outcome",
+  "change": "Corrected Dec. 18: the headline reported the Dec. 15 approval, but the first bullet still said the council “votes on” the item and the outcome had no source. The bullet now reports the approval in past tense, cites the Dec. 15 agenda (item H.1), and gives the 4–1 tally as reported by FlaglerLive (Dec. 16) until minutes post."
  },
  {
   "date": "2026-12-18",
-  "item": "Government Services Building card (facility 1) \u2014 Dec. 14 Amendment 3 outcome",
-  "change": "Corrected Dec. 18: the headline was about Dec. 7 while the first bullet still previewed the Dec. 14 Amendment 3 vote in future tense. The bullet now reports the Dec. 14 outcome as reported \u2014 the 21% cut tabled, the three-tier ranking approved 4\u20131, and the citizens committee approved in principle \u2014 citing the Dec. 14 agenda (item 8.b) and FlaglerLive (Dec. 15) until minutes post. The next and cardNext fields no longer point to Dec. 14 as upcoming."
+  "item": "Bunnell Commission Chambers card (facility 6) — Dec. 14 outcome",
+  "change": "Corrected Dec. 18: this item still described the Dec. 14 meeting as upcoming, and a bullet still said the Nov. 23 minutes were “expected to be approved Dec. 14.” The headline and first bullet now report the outcome as reported by Flagler County Buzz (Kim Hunt, Dec. 15) — the stormwater ordinance tabled 3–2 and Steve Alexander hired as interim city attorney for January–March 2027 — citing the Dec. 14 agenda until minutes post. Next meeting is Dec. 28 at 7 p.m."
  },
  {
   "date": "2026-12-18",
-  "item": "Emergency Operations Center card (facility 21) \u2014 mosquito spraying dates",
+  "item": "Emergency Operations Center card (facility 21) — mosquito spraying dates",
   "change": "Corrected Dec. 18: the Dec. 10 bullet said the county gave no dates for aerial spraying, and the Dec. 14 mosquito board meeting and Dec. 15 mitigation meeting were still written as upcoming. The county's Dec. 16 release sets nightly spraying starting Dec. 17 through at least Dec. 19; the bullet, headline, next and cardNext now carry those dates, and the two meetings are written in past tense."
  },
  {
   "date": "2026-12-18",
-  "item": "Bunnell Police Department card (facility 25) \u2014 accused person named",
+  "item": "Bunnell Police Department card (facility 25) — accused person named",
   "change": "Corrected Dec. 18: this item named a private individual who is accused but not convicted of a crime, which our standards do not allow. The name has been removed from the card, next and cardNext fields; the charges remain attributed to Bunnell police and the jail record."
+ },
+ {
+  "date": "2026-12-19",
+  "item": "Government Services Building card (facility 1) — animal shelter amount and next meeting",
+  "change": "Corrected Dec. 19: the Dec. 18 joint workshop was still written as upcoming, and an earlier bullet cited a city presentation listing the shelter request as \"$500,000 awarded FY2026.\" The workshop packet's appropriation documents show the 2026-27 state budget (Ch. 2026-232) funds the shelter at $250,000, not vetoed; $500,000 was the amount Palm Coast asked for. The bullet now reports the workshop as held, with the outcome to follow minutes or video, and next/cardNext point to Jan. 11 and Jan. 25, 2027."
+ },
+ {
+  "date": "2026-12-19",
+  "item": "Palm Coast City Hall card (facility 3) — next field",
+  "change": "Corrected Dec. 19: the next and cardNext fields still listed the Dec. 18 joint workshop with the County Commission as upcoming. The workshop was held Dec. 18; the fields now note that Dec. 15 minutes and video had not posted as of Dec. 19 and that tallies are as reported."
+ },
+ {
+  "date": "2026-12-19",
+  "item": "Flagler County Fire Rescue card (facility 46) — Amendment 3 citizens committee",
+  "change": "Corrected Dec. 19: the next field said the Amendment 3 citizens committee \"comes up Dec. 14.\" That meeting has passed; on Dec. 14 the commission approved a seven-member committee in principle, with members to be named Jan. 11, 2027, as reported until minutes post."
  }
 ]
