@@ -3,8 +3,8 @@
   "source": "FDLE MEPIC",
   "sourceUrl": "https://mepic.fdle.state.fl.us/AllCurrentAlerts.asp",
   "tipLine": "FDLE 1-888-FL-MISSING (1-888-356-4774)",
-  "alertsCheckedAt": "2026-12-21T06:13:25.064Z",
-  "rosterCheckedAt": "2026-12-20T13:08:46.819Z",
+  "alertsCheckedAt": "2026-12-21T12:42:14.963Z",
+  "rosterCheckedAt": "2026-12-21T12:42:14.963Z",
   "alerts": [],
   "roster": [],
   "neighbors": {
@@ -75,12 +75,12 @@
       }
     ]
   },
-  "checkedAt": "2026-12-21T06:13:25.064Z",
-  "checkedAtET": "Dec 21, 2026, 1:13 AM ET",
-  "neighborsCheckedAt": "2026-12-20T13:08:46.819Z",
+  "checkedAt": "2026-12-21T12:42:14.963Z",
+  "checkedAtET": "Dec 21, 2026, 7:42 AM ET",
+  "neighborsCheckedAt": "2026-12-21T12:42:14.963Z",
   "neighborsCheckedAtByCounty": {
-    "Volusia": "2026-12-20T13:08:48.881Z",
-    "St. Johns": "2026-12-20T13:08:49.185Z",
-    "Putnam": "2026-12-20T13:08:49.507Z"
+    "Volusia": "2026-12-21T12:42:17.610Z",
+    "St. Johns": "2026-12-21T12:42:18.073Z",
+    "Putnam": "2026-12-21T12:42:18.651Z"
   }
 }
