@@ -6,3 +6,16 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Cross-Origin-Opener-Policy: same-origin
   Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://unpkg.com https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://basemaps.cartocdn.com https://*.basemaps.cartocdn.com; connect-src 'self' https://publicdocket.coastalenterprises386.workers.dev https://fce-forms.coastalenterprises386.workers.dev https://otr-push.coastalenterprises386.workers.dev https://cloudflareinsights.com; frame-src https://flaglercoastalenterprises.substack.com https://www.youtube.com https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'
+
+# Private paths: noindex (Dec. 21, 2026). Deploy worker also 404s these
+# paths on the custom domain; this file records the same intent.
+/budget-research/*
+  X-Robots-Tag: noindex, nofollow
+/scripts/*
+  X-Robots-Tag: noindex, nofollow
+/data/leads/*
+  X-Robots-Tag: noindex, nofollow
+/README.md
+  X-Robots-Tag: noindex, nofollow
+/extract-data.js
+  X-Robots-Tag: noindex, nofollow

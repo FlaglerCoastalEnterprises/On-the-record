@@ -207,7 +207,7 @@
     }).catch(function () { return []; }));
     jobs.push(fetchJson("/data/projects.json").then(recordsFromProjects).catch(function () { return []; }));
     jobs.push(fetchJson("/data/pins.json").then(recordsFromPins).catch(function () { return []; }));
-    jobs.push(fetchJson("https://publicdocket.coastalenterprises386.workers.dev/data/meetings.json")
+    jobs.push(fetchJson("https://publicdocket.flaglercoastalenterprises.com/data/meetings.json")
       .then(recordsFromMeetings).catch(function () { return []; }));
     return Promise.all(jobs).then(function (parts) {
       var index = BUDGET_RECORDS.slice();

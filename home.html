@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Home — On The Record</title><link rel="canonical" href="https://ontherecord.flaglercoastalenterprises.com/#/home"><meta http-equiv="refresh" content="0; url=/#/home"><script>location.replace("/#/home");</script></head><body><p><a href="/#/home">Home — On The Record</a></p><nav class="tabbar" id="tabBar" aria-label="Quick navigation">
+<a class="tab" data-tab="home" href="/#/home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.2 12 3l9 8.2"/><path d="M5.2 9.8V21h13.6V9.8"/><path d="M9.5 21v-6h5v6"/></svg><span>Home</span></a>
+<a class="tab" data-tab="week" href="/#/week"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>This Week</span></a>
+<a class="tab" data-tab="ledger" href="/ledger"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5z"/><path d="M8.5 3v18M12 8h4M12 12h4"/></svg><span>Ledger</span></a>
+<a class="tab" data-tab="map" href="/map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.2S5 15.6 5 10a7 7 0 1 1 14 0c0 5.6-7 11.2-7 11.2z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Map</span></a>
+<button class="tab" id="nsMoreBtn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nsMoreSheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>More</span></button>
+</nav>
+<div class="ns-more-sheet" id="nsMoreSheet" hidden>
+<a href="/#/archive">Archive</a>
+<a href="/#/newsletter">Newsletter</a>
+<a href="/missing-children.html">Missing Children</a>
+<a href="/library.html">Library</a>
+<a href="/money-trail.html">Where it goes — money trail</a>
+</div>
+<!-- nav-scroll-dec22: tabs always + scroll spot preservation -->
+<style id="nav-scroll-dec22-css">
+/* Tabs ALWAYS: every width, every page, solid bar (no backdrop-filter = no iOS smear class) */
+.tabbar{position:fixed!important;left:0!important;right:0!important;bottom:0!important;z-index:2000!important;
+  display:flex!important;align-items:stretch!important;justify-content:center!important;
+  background:#0A2342!important;border-top:2px solid #E8B84B!important;
+  height:calc(66px + env(safe-area-inset-bottom))!important;
+  padding:0 0 env(safe-area-inset-bottom)!important;margin:0!important;
+  backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transform:none!important}
+.tabbar .tab{flex:1 1 0;max-width:152px;min-height:64px;display:flex!important;flex-direction:column;align-items:center;justify-content:center;
+  gap:3px;color:#B9C9E2!important;text-decoration:none!important;background:transparent;border:0;cursor:pointer;
+  font:600 12px/1.1 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:.05em;white-space:nowrap;padding:6px 2px;text-transform:uppercase}
+.tabbar .tab svg{width:22px;height:22px;flex:0 0 auto}
+.tabbar .tab.active{color:#E8B84B!important}
+.tabbar .tab.active svg{width:48px;height:26px;padding:2px 12px;background:rgba(232,184,75,.18);border-radius:999px;box-sizing:border-box}
+body{padding-bottom:calc(82px + env(safe-area-inset-bottom))!important}
+.ns-more-sheet{position:fixed;left:0;right:0;bottom:calc(66px + env(safe-area-inset-bottom));z-index:1999;background:#FFFDF6;
+  border-top:2px solid #0A2342;padding:10px 16px 14px;box-shadow:0 -8px 24px rgba(4,16,31,.25)}
+.ns-more-sheet[hidden]{display:none!important}
+.ns-more-sheet a{display:flex;align-items:center;min-height:52px;color:#0A2342;text-decoration:none;
+  font:600 17px/1.2 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;border-bottom:1px solid #E8DCC2}
+.ns-more-sheet a:last-child{border-bottom:0}
+@media print{.tabbar,.ns-more-sheet{display:none!important}body{padding-bottom:0!important}}
+</style>
+<script id="nav-scroll-dec22-js">
+(function(){
+"use strict";
+var KEY="otr-scroll-spots-v1", MAXAGE=30*60*1000;
+try{ if("scrollRestoration" in history) history.scrollRestoration="manual"; }catch(e){}
+function load(){ try{ return JSON.parse(sessionStorage.getItem(KEY)||"{}"); }catch(e){ return {}; } }
+function store(m){ try{ sessionStorage.setItem(KEY,JSON.stringify(m)); }catch(e){} }
+/* Snapshot BEFORE the SPA's own scrollTo(0) can overwrite the saved spot. */
+var spots=load();
+var file=(location.pathname.split("/").pop()||"index.html").toLowerCase();
+var isIndex=(file===""||file==="index.html"||file==="home.html");
+function pageKey(){
+  if(isIndex){
+    var h=location.hash||"";
+    if(h.indexOf("#/")===0){ var v=h.slice(2).split("/")[0].split("?")[0]; return "index:"+(v||"home"); }
+    return "index:home";
+  }
+  return file.replace(/\.html$/,"");
+}
+var suppressUntil=Date.now()+700, userMoved=false;
+["wheel","touchmove","keydown"].forEach(function(ev){
+  addEventListener(ev,function(){ userMoved=true; },{passive:true});
+});
+var saveTimer=null;
+function save(){
+  if(Date.now()<suppressUntil) return;
+  var k=pageKey(); if(k==="index:map") return;
+  spots[k]={y:Math.round(window.scrollY||0),t:Date.now()}; store(spots);
+}
+addEventListener("scroll",function(){
+  if(saveTimer) return;
+  saveTimer=setTimeout(function(){ saveTimer=null; save(); },120);
+},{passive:true});
+addEventListener("pagehide",save);
+document.addEventListener("visibilitychange",function(){ if(document.hidden) save(); });
+function restore(){
+  var k=pageKey(); if(k==="index:map") return;
+  var s=spots[k]; if(!s||!s.y||Date.now()-s.t>MAXAGE) return;
+  if(userMoved) return;
+  suppressUntil=Date.now()+500;
+  window.scrollTo({top:s.y,behavior:"auto"});
+}
+/* Restore after SPA render settles; retry once for late layout (fonts/images). */
+[60,300,650].forEach(function(ms){ setTimeout(restore,ms); });
+addEventListener("hashchange",function(){
+  userMoved=false; suppressUntil=Date.now()+250;
+  setTimeout(restore,160); setTimeout(restore,420); markActive();
+});
+/* Save the spot the instant a tab/link is tapped, before navigation. */
+document.addEventListener("click",function(e){
+  var a=e.target.closest&&e.target.closest("a,button"); if(!a) return;
+  var tab=a.closest&&a.closest(".tabbar .tab");
+  if(tab&&tab.classList.contains("active")&&tab.tagName==="A"){
+    /* Tapping the tab you're already on = back to top, spot cleared. */
+    e.preventDefault(); delete spots[pageKey()]; store(spots);
+    userMoved=true; window.scrollTo({top:0,behavior:"smooth"}); return;
+  }
+  suppressUntil=0; save();
+},true);
+/* Standalone More sheet (SPA index keeps its own sheet). */
+var moreBtn=document.getElementById("nsMoreBtn"), sheet=document.getElementById("nsMoreSheet");
+if(moreBtn&&sheet){
+  moreBtn.addEventListener("click",function(){
+    var open=sheet.hidden; sheet.hidden=!open;
+    moreBtn.setAttribute("aria-expanded",open?"true":"false");
+  });
+  document.addEventListener("click",function(e){
+    if(!sheet.hidden&&!sheet.contains(e.target)&&e.target!==moreBtn&&!moreBtn.contains(e.target)) sheet.hidden=true;
+  });
+}
+function markActive(){
+  var k=pageKey(), map={"index:home":"home","index:week":"week","ledger":"ledger","money-trail":"ledger","index:map":"map"};
+  var want=map[k]||"more";
+  document.querySelectorAll(".tabbar .tab[data-tab]").forEach(function(t){
+    t.classList.toggle("active",t.getAttribute("data-tab")===want);
+  });
+  var mb=document.getElementById("tabMoreBtn")||moreBtn;
+  if(mb) mb.classList.toggle("active",want==="more");
+}
+markActive();
+window.__nsSpots=function(){ return JSON.parse(JSON.stringify(spots)); };
+})();
+</script>
+</body></html>

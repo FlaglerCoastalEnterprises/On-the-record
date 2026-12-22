@@ -366,7 +366,7 @@
   }
 
   /* ---------- Wave 1: sponsor tiers + exact disclosure ----------
-     Canonical source: ~/workspace/flagler-coastal/canonical-facts.md
+     Canonical source: the canonical facts record
      (Sponsor program, unified Dec. 4, 2026). No other rates exist.
      Exact disclosure, everywhere: "Sponsors never influence what we
      publish. Every sponsored spot is labeled."
@@ -511,7 +511,7 @@
           }
         }
       } catch (e) {}
-      var PD = "https://publicdocket.coastalenterprises386.workers.dev";
+      var PD = "https://publicdocket.flaglercoastalenterprises.com";
       Promise.all([
         fetch(PD + "/data/meetings.json").then(function (r) { return r.json(); }).catch(function () { return null; }),
         fetch(PD + "/data/bodies.json").then(function (r) { return r.json(); }).catch(function () { return null; })

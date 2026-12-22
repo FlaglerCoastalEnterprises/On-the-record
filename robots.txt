@@ -1,4 +1,63 @@
-User-agent: *
-Allow: /
+# On The Record — public pages open to search and AI assistants.
+# Published Dec. 21, 2026 on Jetmir verdict: explicit allow for
+# Google-Extended/Gemini and AI search/agent fetchers; private paths closed.
+# Preview workers.dev host stays noindex at the worker.
+# No Allow lines: everything not disallowed is allowed (probe-verified).
 
-Sitemap: https://on-the-record.coastalenterprises386.workers.dev/sitemap.xml
+User-agent: *
+Disallow: /budget-research/
+Disallow: /scripts/
+Disallow: /data/leads/
+Disallow: /README.md
+Disallow: /extract-data.js
+
+User-agent: Google-Extended
+Disallow: /budget-research/
+Disallow: /scripts/
+Disallow: /data/leads/
+Disallow: /README.md
+Disallow: /extract-data.js
+
+User-agent: OAI-SearchBot
+Disallow: /budget-research/
+Disallow: /scripts/
+Disallow: /data/leads/
+Disallow: /README.md
+Disallow: /extract-data.js
+
+User-agent: ChatGPT-User
+Disallow: /budget-research/
+Disallow: /scripts/
+Disallow: /data/leads/
+Disallow: /README.md
+Disallow: /extract-data.js
+
+User-agent: Claude-SearchBot
+Disallow: /budget-research/
+Disallow: /scripts/
+Disallow: /data/leads/
+Disallow: /README.md
+Disallow: /extract-data.js
+
+User-agent: Claude-User
+Disallow: /budget-research/
+Disallow: /scripts/
+Disallow: /data/leads/
+Disallow: /README.md
+Disallow: /extract-data.js
+
+User-agent: PerplexityBot
+Disallow: /budget-research/
+Disallow: /scripts/
+Disallow: /data/leads/
+Disallow: /README.md
+Disallow: /extract-data.js
+
+User-agent: Perplexity-User
+Disallow: /budget-research/
+Disallow: /scripts/
+Disallow: /data/leads/
+Disallow: /README.md
+Disallow: /extract-data.js
+
+Sitemap: https://ontherecord.flaglercoastalenterprises.com/sitemap.xml
